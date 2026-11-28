@@ -23,11 +23,40 @@
     }
   ],
   "planos": [
-    {"clave": "pixabay:259546", "desde": 0.0, "hasta": 6.0, "nota": "Un macaco acicala la espalda de otro, esp 6"},
-    {"clave": "pixabay:259546", "desde": 6.0, "hasta": 12.0, "nota": "Continúa el acicalamiento"},
-    {"clave": "pixabay:259546", "desde": 12.0, "hasta": 15.0, "nota": "Última escena del clip"}
+    {
+      "clave": "pixabay:259546",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "nota": "Un macaco acicala la espalda de otro, esp 6"
+    },
+    {
+      "clave": "pixabay:259546",
+      "desde": 6.0,
+      "hasta": 12.0,
+      "nota": "Continúa el acicalamiento"
+    },
+    {
+      "clave": "pixabay:259546",
+      "desde": 12.0,
+      "hasta": 15.0,
+      "nota": "Última escena del clip"
+    }
   ],
   "titulo": "Por Qué Se Acicalan Los Macacos Japoneses 🐒",
   "descripcion": "El acicalamiento de los macacos japoneses no es solo higiene: quita parásitos y refuerza los lazos del grupo (Primate Info Net, Universidad de Wisconsin; Universidad de Kioto) y en hembras salvajes de Yakushima reduce el rascado, indicador de tensión, aunque no en los machos (Universidad de Portsmouth).",
-  "etiquetas": ["macaco japonés", "acicalamiento", "primates", "animales", "curiosidades"]
+  "etiquetas": [
+    "macaco japonés",
+    "acicalamiento",
+    "primates",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=0dkrX_1erZ8",
+    "fecha": "2026-11-29T16:00Z",
+    "subido": "2026-11-28T12:25Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
