@@ -23,11 +23,40 @@
     }
   ],
   "planos": [
-    {"clave": "wikimedia:62023396", "desde": 0.0, "hasta": 4.0, "nota": "Erizo europeo en el jardín, esp 6"},
-    {"clave": "pexels:855279", "desde": 0.0, "hasta": 6.0, "nota": "Erizo explora la hierba de un jardín, esp 4"},
-    {"clave": "pixabay:145053", "desde": 0.0, "hasta": 4.0, "nota": "Erizo sobre la hojarasca"}
+    {
+      "clave": "wikimedia:62023396",
+      "desde": 0.0,
+      "hasta": 4.0,
+      "nota": "Erizo europeo en el jardín, esp 6"
+    },
+    {
+      "clave": "pexels:855279",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "nota": "Erizo explora la hierba de un jardín, esp 4"
+    },
+    {
+      "clave": "pixabay:145053",
+      "desde": 0.0,
+      "hasta": 4.0,
+      "nota": "Erizo sobre la hojarasca"
+    }
   ],
   "titulo": "Erizo Contra Puercoespín: Dos Animales, Dos Defensas 🦔",
   "descripcion": "Erizo y puercoespín no son parientes cercanos: las púas del puercoespín se sueltan con facilidad y las espinas del erizo no, y mientras el erizo se enrolla, el puercoespín levanta y abre las púas (Animal Diversity Web; Discover Wildlife).",
-  "etiquetas": ["erizo", "puercoespín", "comparativa", "animales", "curiosidades"]
+  "etiquetas": [
+    "erizo",
+    "puercoespín",
+    "comparativa",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=6wKChP-tKjc",
+    "fecha": "2026-11-29T20:00Z",
+    "subido": "2026-11-28T16:41Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
