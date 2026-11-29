@@ -16,14 +16,58 @@
     }
   ],
   "planos": [
-    {"clave": "pixabay:81448", "desde": 0.0, "hasta": 2.0, "nota": "el mapache baja por el tronco mirando abajo"},
-    {"clave": "pixabay:81448", "desde": 9.0, "hasta": 12.0, "nota": "asoma entre los troncos mirando a cámara"},
-    {"clave": "pexels:32087341", "desde": 5.0, "hasta": 8.0, "nota": "primer plano del antifaz"},
-    {"clave": "pexels:32087341", "desde": 8.0, "hasta": 11.0, "nota": "husmea en el suelo"},
-    {"clave": "pexels:32087341", "desde": 13.0, "hasta": 16.0, "nota": "cola anillada y movimiento"},
-    {"clave": "wikimedia:28875190", "desde": 0.0, "hasta": 8.0, "nota": "explora las rocas"}
+    {
+      "clave": "pixabay:81448",
+      "desde": 0.0,
+      "hasta": 2.0,
+      "nota": "el mapache baja por el tronco mirando abajo"
+    },
+    {
+      "clave": "pixabay:81448",
+      "desde": 9.0,
+      "hasta": 12.0,
+      "nota": "asoma entre los troncos mirando a cámara"
+    },
+    {
+      "clave": "pexels:32087341",
+      "desde": 5.0,
+      "hasta": 8.0,
+      "nota": "primer plano del antifaz"
+    },
+    {
+      "clave": "pexels:32087341",
+      "desde": 8.0,
+      "hasta": 11.0,
+      "nota": "husmea en el suelo"
+    },
+    {
+      "clave": "pexels:32087341",
+      "desde": 13.0,
+      "hasta": 16.0,
+      "nota": "cola anillada y movimiento"
+    },
+    {
+      "clave": "wikimedia:28875190",
+      "desde": 0.0,
+      "hasta": 8.0,
+      "nota": "explora las rocas"
+    }
   ],
   "titulo": "Mapache: ¿cómo baja de un árbol de cabeza?",
   "descripcion": "Los mapaches pueden bajar de un árbol con la cabeza por delante porque giran las patas traseras hacia atrás y se agarran con las uñas a la corteza.",
-  "etiquetas": ["mapache", "animales", "curiosidades", "fauna", "naturaleza"]
+  "etiquetas": [
+    "mapache",
+    "animales",
+    "curiosidades",
+    "fauna",
+    "naturaleza"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=VSs3vR_5Pow",
+    "fecha": "2026-11-30T20:00Z",
+    "subido": "2026-11-29T17:06Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
