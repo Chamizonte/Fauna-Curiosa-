@@ -1,0 +1,20 @@
+{
+  "id": "20261129-3-morsa-oso-polar",
+  "formato": "comparativa",
+  "animal": "morsa",
+  "gancho_pantalla": "Morsa contra oso polar",
+  "guion": "Morsa contra oso polar: ¿quién pesa más? Un oso polar macho adulto pesa entre trescientos y ochocientos kilos. Es uno de los gigantes del Ártico. Y mide más de dos metros de largo. Ahora, la morsa. Un macho puede llegar a los mil quinientos kilos. Casi el doble que el oso más pesado. En el Ártico, el peso pesado es la morsa. ¿Quién pesa más? La morsa.",
+  "datos": [
+    {"afirmacion": "Un oso polar macho adulto pesa unos 300-800 kg; mide unos 2,2-2,4 m de cuerpo (7,25-8 pies).", "fuentes": ["https://animaldiversity.org/accounts/Ursus_maritimus/", "https://www.nationalgeographic.com/animals/mammals/facts/polar-bear"], "verificado": true, "nota": "NatGeo da 900-1.600 libras (≈410-725 kg) en general; ADW 300-800 kg para machos. Se usa el rango amplio de ADW y se dice «entre»."},
+    {"afirmacion": "Una morsa macho pesa hasta 1.200-1.500 kg (hembras 600-850 kg); la especie llega a 1,5 toneladas.", "fuentes": ["https://animaldiversity.org/accounts/Odobenus_rosmarus/", "https://www.nationalgeographic.com/animals/mammals/facts/walrus"], "verificado": true}
+  ],
+  "planos": [
+    {"clave": "pexels:1628215", "desde": 5.0, "hasta": 9.0, "nota": "colonia de morsas apiñadas, plano de arranque"},
+    {"clave": "pexels:1628215", "desde": 20.0, "hasta": 24.0, "nota": "morsas apiñadas sobre la roca"},
+    {"clave": "inaturalist:314800637", "desde": 0.0, "hasta": 3.0, "nota": "foto de tres morsas mirando a cámara"},
+    {"clave": "pexels:1628215", "desde": 40.0, "hasta": 44.0, "nota": "morsas apiñadas, ganadora"}
+  ],
+  "titulo": "Morsa contra oso polar: ¿quién pesa más? 🦭",
+  "descripcion": "Un oso polar macho adulto pesa entre 300 y 800 kg; una morsa macho puede llegar a 1.200-1.500 kg. La morsa gana por peso, y por mucho.\n\n#morsa #osopolar #animales #curiosidades #artico",
+  "etiquetas": ["morsa", "oso polar", "comparativa", "animales", "ártico"]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "20261129-2-jabali",
+  "formato": "por_que",
+  "animal": "jabalí",
+  "gancho_pantalla": "¿Por qué los jabatos llevan rayas?",
+  "guion": "¿Por qué los jabatos llevan rayas? Nacen con el pelaje claro y listado, y es un camuflaje: les ayuda a mezclarse con la hierba y el bosque. Las rayas no duran. Se van desvaneciendo durante los primeros meses, hacia los seis meses empiezan a cambiar de color y al cumplir un año ya lucen el pelo oscuro de adulto. Un disfraz de bebé: por eso los jabatos llevan rayas.",
+  "datos": [
+    {"afirmacion": "Las crías de jabalí tienen rayas sobre un pelaje caramelo que les ayudan a camuflarse entre hierba y bosque.", "fuentes": ["https://www.nationalgeographic.com/animals/mammals/facts/wild-boar", "https://skansen.se/en/wild-boar"], "verificado": true},
+    {"afirmacion": "Las rayas se desvanecen durante los primeros meses; hacia los seis meses empiezan a cambiar de color y alcanzan el color oscuro adulto hacia el año.", "fuentes": ["https://www.nationalgeographic.com/animals/mammals/facts/wild-boar", "https://skansen.se/en/wild-boar"], "verificado": true, "nota": "La edad exacta de pérdida de las rayas varía según fuentes (4-6 meses); se dice «primeros meses» y «hacia los seis meses» el cambio de color."}
+  ],
+  "planos": [
+    {"clave": "pixabay:24804", "desde": 3.0, "hasta": 7.0, "nota": "jabatos rayados, gancho"},
+    {"clave": "pixabay:24804", "desde": 7.0, "hasta": 11.0, "nota": "rayas del pelaje"},
+    {"clave": "pixabay:24804", "desde": 11.0, "hasta": 15.0, "nota": "más jabatos"},
+    {"clave": "pixabay:24804", "desde": 19.0, "hasta": 22.0, "nota": "segunda escena de jabatos"},
+    {"clave": "pixabay:103364", "desde": 0.0, "hasta": 4.0, "nota": "jabalíes adultos de pelo oscuro"}
+  ],
+  "titulo": "¿Por qué los jabatos llevan rayas? 🐗",
+  "descripcion": "Las crías de jabalí nacen con un pelaje listado que funciona como camuflaje entre la hierba y el bosque. Las rayas se desvanecen en los primeros meses y hacia el año ya tienen el color oscuro de adulto.\n\n#jabalí #jabato #animales #curiosidades #fauna",
+  "etiquetas": ["jabalí", "jabato", "animales", "curiosidades", "camuflaje"]
+}
