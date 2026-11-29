@@ -24,11 +24,40 @@
     }
   ],
   "planos": [
-    {"clave": "wikimedia:62023396", "desde": 0.0, "hasta": 5.0, "nota": "Erizo europeo en el jardín, esp 6"},
-    {"clave": "pixabay:145053", "desde": 0.0, "hasta": 5.0, "nota": "Erizo sobre la hojarasca"},
-    {"clave": "pexels:855279", "desde": 0.0, "hasta": 6.0, "nota": "Erizo en la hierba del jardín"}
+    {
+      "clave": "wikimedia:62023396",
+      "desde": 0.0,
+      "hasta": 5.0,
+      "nota": "Erizo europeo en el jardín, esp 6"
+    },
+    {
+      "clave": "pixabay:145053",
+      "desde": 0.0,
+      "hasta": 5.0,
+      "nota": "Erizo sobre la hojarasca"
+    },
+    {
+      "clave": "pexels:855279",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "nota": "Erizo en la hierba del jardín"
+    }
   ],
   "titulo": "¿Beben Leche Los Erizos? 🦔",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: no deben beberla. Los erizos son intolerantes a la lactosa, y la RSPCA recomienda no dejarles ni leche ni pan en el jardín. La idea de que tomaban leche de las vacas era una creencia antigua (RSPCA, Woodland Trust).",
-  "etiquetas": ["erizo", "leche", "verdad o mentira", "animales", "curiosidades"]
+  "etiquetas": [
+    "erizo",
+    "leche",
+    "verdad o mentira",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=aiy1l4-S6DM",
+    "fecha": "2026-11-30T16:00Z",
+    "subido": "2026-11-29T12:53Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
