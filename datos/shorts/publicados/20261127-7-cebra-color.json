@@ -24,11 +24,40 @@
     }
   ],
   "planos": [
-    {"clave": "pexels:5146631", "desde": 0.0, "hasta": 6.0, "nota": "Cebra rodando en el polvo, pelaje rayado visible, esp 6"},
-    {"clave": "pexels:7421701", "desde": 0.0, "hasta": 5.0, "nota": "Cebra en el camino, esp 6"},
-    {"clave": "pexels:5146631", "desde": 20.0, "hasta": 26.0, "nota": "Otro tramo del revolcón"}
+    {
+      "clave": "pexels:5146631",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "nota": "Cebra rodando en el polvo, pelaje rayado visible, esp 6"
+    },
+    {
+      "clave": "pexels:7421701",
+      "desde": 0.0,
+      "hasta": 5.0,
+      "nota": "Cebra en el camino, esp 6"
+    },
+    {
+      "clave": "pexels:5146631",
+      "desde": 20.0,
+      "hasta": 26.0,
+      "nota": "Otro tramo del revolcón"
+    }
   ],
   "titulo": "¿Es Una Cebra Negra Con Rayas Blancas? 🦓",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: lo más probable es que la cebra sea negra con rayas blancas: su piel es negra bajo el pelaje y las rayas blancas son pelos sin pigmento. Aún no se sabe del todo cómo se forma el patrón (National Geographic, The Tech Museum).",
-  "etiquetas": ["cebra", "rayas", "verdad o mentira", "animales", "curiosidades"]
+  "etiquetas": [
+    "cebra",
+    "rayas",
+    "verdad o mentira",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=b51NOAoEq6M",
+    "fecha": "2026-11-30T12:00Z",
+    "subido": "2026-11-29T09:09Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
