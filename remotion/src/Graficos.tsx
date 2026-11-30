@@ -1,8 +1,8 @@
 import React from "react";
-import { AbsoluteFill, interpolate, OffthreadVideo, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { loadFont } from "@remotion/google-fonts/Montserrat";
 // @ts-ignore (sin tipos)
-import { geoMercator, geoNaturalEarth1, geoPath } from "d3-geo";
+import { geoEquirectangular, geoMercator, geoNaturalEarth1, geoPath } from "d3-geo";
 // @ts-ignore (sin tipos)
 import { feature } from "topojson-client";
 // @ts-ignore (datos de Natural Earth, dominio público)
@@ -19,11 +19,21 @@ export type Grafico =
       comparar?: { etiqueta: string; valor: number }[] }
   | { tipo: "comparativa"; titulo: string; unidad?: string; items: { nombre: string; valor: number; nota?: string }[] }
   | { tipo: "linea_tiempo"; titulo: string; eventos: { fecha: string; texto: string }[]; destacado?: number }
-  | { tipo: "mapa"; titulo?: string; puntos: { nombre: string; lat: number; lon: number }[]; rutas?: number[][]; mundo?: boolean }
+  | { tipo: "mapa"; titulo?: string; puntos: { nombre: string; lat: number; lon: number }[]; rutas?: number[][]; mundo?: boolean;
+      // relieve real (NASA), recortado por cf/relieve.py en proyección equirectangular
+      relieve?: { src: string; oeste: number; este: number; norte: number; sur: number } }
+  | { tipo: "cuadro"; busqueda: string; describe?: string; src?: string; foco_x?: number; pie?: string; titulo?: string }
   | { tipo: "lista"; titulo: string; puntos: string[] }
   | { tipo: "proceso"; titulo: string; pasos: string[] }
   | { tipo: "cita"; texto: string; autor: string; obra?: string }
   | { tipo: "titular"; texto: string; subtitulo?: string };
+
+// Efectos de sonido propios (remotion/public/sfx, generados con ffmpeg: sin licencias de terceros)
+export const Sfx: React.FC<{ s: "whoosh" | "pop" | "impacto" | "tic" | "trazo" | "capitulo"; en?: number; vol?: number }> = ({ s, en = 0, vol = 0.35 }) => (
+  <Sequence from={Math.max(0, Math.round(en))} layout="none">
+    <Audio src={staticFile(`sfx/${s}.wav`)} volume={vol} />
+  </Sequence>
+);
 
 const AMARILLO = "#FFD60A";
 const VERDE = "#7CF29A";
@@ -81,6 +91,7 @@ const Cifra: React.FC<{ g: Extract<Grafico, { tipo: "cifra" }>; frames: number }
   const maximo = Math.max(g.valor, ...comparar.map((c) => c.valor));
   return (
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", paddingBottom: ABAJO, fontFamily }}>
+      <Sfx s="impacto" en={Math.min(frames * 0.45, 75)} vol={0.45} />
       <div style={{ transform: `scale(${0.7 + 0.3 * e})`, opacity: e, display: "flex", alignItems: "baseline", gap: 26 }}>
         {g.prefijo ? <span style={{ fontSize: 90, fontWeight: 800, color: TEXTO_SUAVE }}>{g.prefijo}</span> : null}
         <span style={{ fontSize: 260, fontWeight: 900, color: AMARILLO, lineHeight: 1, textShadow: "0 18px 60px rgba(0,0,0,0.6)" }}>
@@ -123,6 +134,7 @@ const Comparativa: React.FC<{ g: Extract<Grafico, { tipo: "comparativa" }>; fram
       <Titulo texto={g.titulo} />
       <div style={{ position: "absolute", top: 210, left: 110, right: 110, bottom: ABAJO + 20, display: "flex",
                     flexDirection: "column", justifyContent: "center", gap: Math.max(18, 70 - n * 8) }}>
+        {g.items.map((_, k) => <Sfx key={`s${k}`} s="pop" en={aparicion(k, n, frames)} vol={0.3} />)}
         {g.items.map((it, k) => {
           const ini = aparicion(k, n, frames);
           const p = interpolate(f, [ini, ini + 28], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp",
@@ -158,6 +170,7 @@ const LineaTiempo: React.FC<{ g: Extract<Grafico, { tipo: "linea_tiempo" }>; fra
       <svg width={1920} height={1080} style={{ position: "absolute" }}>
         <line x1={x0} y1={y} x2={x0 + (x1 - x0) * progreso} y2={y} stroke="rgba(255,255,255,0.55)" strokeWidth={6} strokeLinecap="round" />
       </svg>
+      {g.eventos.map((_, k) => <Sfx key={`s${k}`} s="pop" en={aparicion(k, n, frames)} vol={0.3} />)}
       {g.eventos.map((ev, k) => {
         const x = n === 1 ? (x0 + x1) / 2 : x0 + ((x1 - x0) * k) / (n - 1);
         const ini = aparicion(k, n, frames);
@@ -189,7 +202,7 @@ const Mapa: React.FC<{ g: Extract<Grafico, { tipo: "mapa" }>; frames: number }> 
   // encuadre: los puntos con margen (mínimo ~30º de ancho); o el mundo entero
   let proj: any;
   if (g.mundo || g.puntos.length === 0) {
-    proj = geoNaturalEarth1().fitExtent([[80, 140], [W - 80, H - 20]], { type: "Sphere" });
+    proj = (g.relieve ? geoEquirectangular() : geoNaturalEarth1()).fitExtent([[80, 140], [W - 80, H - 20]], { type: "Sphere" });
   } else {
     const lons = g.puntos.map((p) => p.lon), lats = g.puntos.map((p) => p.lat);
     const cx = (Math.min(...lons) + Math.max(...lons)) / 2, cy = (Math.min(...lats) + Math.max(...lats)) / 2;
@@ -197,7 +210,7 @@ const Mapa: React.FC<{ g: Extract<Grafico, { tipo: "mapa" }>; frames: number }> 
     const dy = Math.max(18, (Math.max(...lats) - Math.min(...lats)) * 1.6) / 2;
     // las esquinas como puntos (un polígono depende del sentido de giro en d3 y puede salir "todo menos la caja")
     const caja = { type: "MultiPoint", coordinates: [[cx - dx, cy - dy], [cx + dx, cy + dy], [cx - dx, cy + dy], [cx + dx, cy - dy]] };
-    proj = geoMercator().fitExtent([[120, 160], [W - 120, H - 40]], caja);
+    proj = (g.relieve ? geoEquirectangular() : geoMercator()).fitExtent([[120, 160], [W - 120, H - 40]], caja);
   }
   const camino = geoPath(proj);
   const zoom = interpolate(f, [0, frames], [1.0, 1.06], { extrapolateRight: "clamp" });
@@ -211,8 +224,19 @@ const Mapa: React.FC<{ g: Extract<Grafico, { tipo: "mapa" }>; frames: number }> 
             <path d="M0,0 L10,5 L0,10 z" fill={AMARILLO} />
           </marker>
         </defs>
+        {g.relieve ? (() => {
+          const [ax, ay] = proj([g.relieve.oeste, g.relieve.norte]);
+          const [bx, by] = proj([g.relieve.este, g.relieve.sur]);
+          return (
+            <>
+              <image href={staticFile(g.relieve.src)} x={ax} y={ay} width={bx - ax} height={by - ay} preserveAspectRatio="none" />
+              <rect x={0} y={0} width={W} height={1080} fill="rgba(6,10,8,0.28)" />
+            </>
+          );
+        })() : null}
         {PAISES.map((p: any, i: number) => (
-          <path key={i} d={camino(p) || ""} fill="#22312a" stroke="#3d5a4b" strokeWidth={1.2} />
+          <path key={i} d={camino(p) || ""} fill={g.relieve ? "none" : "#22312a"}
+                stroke={g.relieve ? "rgba(255,255,255,0.45)" : "#3d5a4b"} strokeWidth={g.relieve ? 1.4 : 1.2} />
         ))}
         {(g.rutas || []).map(([a, b], k) => {
           if (!pts[a] || !pts[b]) return null;
@@ -239,6 +263,8 @@ const Mapa: React.FC<{ g: Extract<Grafico, { tipo: "mapa" }>; frames: number }> 
           );
         })}
       </svg>
+      {pts.map((_, k) => <Sfx key={`sp${k}`} s="pop" en={aparicion(k, n, frames)} vol={0.3} />)}
+      {(g.rutas || []).map(([a, b], k) => <Sfx key={`sr${k}`} s="trazo" en={aparicion(Math.max(a, b), n, frames) + 10} vol={0.35} />)}
       {pts.map(([x, y], k) => {
         const e = spring({ frame: f - aparicion(k, n, frames) - 6, fps: 30, config: { damping: 14 } });
         return (
@@ -263,6 +289,7 @@ const Lista: React.FC<{ g: Extract<Grafico, { tipo: "lista" }>; frames: number }
       <Titulo texto={g.titulo} />
       <div style={{ position: "absolute", top: 220, left: 160, right: 160, bottom: ABAJO + 20, display: "flex",
                     flexDirection: "column", justifyContent: "center", gap: 34 }}>
+        {g.puntos.map((_, k) => <Sfx key={`s${k}`} s="pop" en={aparicion(k, n, frames)} vol={0.3} />)}
         {g.puntos.map((t, k) => {
           const e = spring({ frame: f - aparicion(k, n, frames), fps: 30, config: { damping: 15 } });
           return (
@@ -287,6 +314,7 @@ const Proceso: React.FC<{ g: Extract<Grafico, { tipo: "proceso" }>; frames: numb
       <Titulo texto={g.titulo} />
       <div style={{ position: "absolute", top: 200, left: 0, right: 0, bottom: ABAJO, display: "flex", alignItems: "center",
                     justifyContent: "center", gap: 20 }}>
+        {g.pasos.map((_, k) => <Sfx key={`s${k}`} s="pop" en={aparicion(k, n, frames)} vol={0.3} />)}
         {g.pasos.map((t, k) => {
           const e = spring({ frame: f - aparicion(k, n, frames), fps: 30, config: { damping: 15 } });
           return (
@@ -302,6 +330,36 @@ const Proceso: React.FC<{ g: Extract<Grafico, { tipo: "proceso" }>; frames: numb
           );
         })}
       </div>
+    </AbsoluteFill>
+  );
+};
+
+// ---------- cuadro antiguo con movimiento de cámara ----------
+// La cámara se acerca despacio al foco (lo importante del cuadro) y se desplaza un poco:
+// el cuadro se «recorre» como en un documental. Viñeta y tono cálido; pie con el autor.
+const Cuadro: React.FC<{ g: Extract<Grafico, { tipo: "cuadro" }>; frames: number }> = ({ g, frames }) => {
+  const f = useCurrentFrame();
+  const t = interpolate(f, [0, frames], [0, 1], { extrapolateRight: "clamp" });
+  const fx = Math.min(0.8, Math.max(0.2, g.foco_x ?? 0.5));
+  const zoom = 1.06 + 0.18 * t;
+  const deriva = (0.5 - fx) * 6 * t; // se desliza hacia el foco
+  const pie = useEntrada(20);
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#0b0f0d", overflow: "hidden" }}>
+      {g.src ? (
+        <Img src={staticFile(g.src)} style={{ width: "100%", height: "100%", objectFit: "cover",
+             objectPosition: `${fx * 100}% 45%`, transformOrigin: `${fx * 100}% 45%`,
+             transform: `scale(${zoom}) translateX(${deriva}%)`,
+             filter: "sepia(0.12) contrast(1.08) saturate(1.05)" }} />
+      ) : null}
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.6) 100%)" }} />
+      {g.titulo ? <Titulo texto={g.titulo} /> : null}
+      {g.pie ? (
+        <div style={{ position: "absolute", left: 110, bottom: ABAJO + 10, fontFamily, fontSize: 26, fontWeight: 600,
+                      fontStyle: "italic", color: TEXTO_SUAVE, opacity: 0.85 * pie, textShadow: "0 2px 10px rgba(0,0,0,0.9)" }}>
+          {g.pie}
+        </div>
+      ) : null}
     </AbsoluteFill>
   );
 };
@@ -329,6 +387,7 @@ const Titular: React.FC<{ g: Extract<Grafico, { tipo: "titular" }> }> = ({ g }) 
   const s = useEntrada(8 + palabras.length * 4);
   return (
     <AbsoluteFill style={{ fontFamily, alignItems: "center", justifyContent: "center", paddingBottom: ABAJO }}>
+      <Sfx s="impacto" en={palabras.length * 4 + 4} vol={0.35} />
       <div style={{ maxWidth: 1600, textAlign: "center", fontSize: 108, fontWeight: 900, lineHeight: 1.05, textTransform: "uppercase" }}>
         {palabras.map((w, k) => {
           const e = spring({ frame: f - k * 4, fps: 30, config: { damping: 13 } });
@@ -361,10 +420,12 @@ export const PlanoGrafico: React.FC<{ g: Grafico; frames: number; fondo?: string
     case "lista": cuerpo = <Lista g={g} frames={frames} />; break;
     case "proceso": cuerpo = <Proceso g={g} frames={frames} />; break;
     case "cita": cuerpo = <Cita g={g} />; break;
+    case "cuadro": cuerpo = <Cuadro g={g} frames={frames} />; break;
     default: cuerpo = <Titular g={g as Extract<Grafico, { tipo: "titular" }>} />;
   }
   return (
     <AbsoluteFill>
+      <Sfx s="whoosh" en={0} vol={0.4} />
       <Fondo fondo={fondo} frames={frames} />
       <AbsoluteFill style={{ opacity: salida }}>{cuerpo}</AbsoluteFill>
     </AbsoluteFill>

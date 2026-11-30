@@ -19,7 +19,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from . import esquemas, voz
+from . import esquemas, relieve, voz
 from .montaje_short import PUBLICO, REMOTION, SALIDA, musica, recortar_plano
 from .util import descargar, log, run, sondear
 
@@ -99,12 +99,33 @@ def grafico_de(s):
     v = s.get("visual") or {}
     tipo = v.get("tipo", "video")
     if tipo == "grafico":
-        return v["grafico"]
+        g = v["grafico"]
+        if g.get("tipo") == "cuadro" and not g.get("imagen"):   # no se encontró cuadro que encaje
+            return s.get("respaldo") or {"tipo": "titular", "texto": g.get("titulo") or s.get("rotulo")
+                                         or " ".join(s["narracion"].split()[:6])}
+        return g
     if tipo in ("mapa", "texto"):  # tipos antiguos: un titular con el rótulo
         return {"tipo": "titular", "texto": s.get("rotulo") or v.get("describe", "")}
     if not s.get("planos") and s.get("respaldo"):
         return s["respaldo"]
     return None
+
+
+def preparar_grafico(g, i, tmp):
+    """Deja en render/ lo que la animación necesita (el cuadro o el relieve del mapa)."""
+    if g.get("tipo") == "cuadro":
+        dst = PUBLICO / f"cuadro{i}.jpg"
+        descargar(g["imagen"]["url"], tmp / f"cuadro{i}")
+        run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp / f"cuadro{i}"), "-vf", "scale='min(3840,iw)':-2",
+             "-q:v", "3", str(dst)])
+        return {**g, "src": f"render/{dst.name}", "foco_x": g["imagen"].get("foco_x", 0.5),
+                "pie": g.get("pie") or g["imagen"].get("autor", "")[:80]}
+    if g.get("tipo") == "mapa":
+        try:
+            return {**g, "relieve": relieve.recorte(g, i, PUBLICO, tmp)}
+        except Exception as e:  # sin relieve el mapa sale igual, con el fondo plano
+            log(f"  mapa {i} sin relieve: {type(e).__name__}: {str(e)[:120]}")
+    return g
 
 
 def planos(b, limites, tmp, dibujados=None):
@@ -120,6 +141,7 @@ def planos(b, limites, tmp, dibujados=None):
         dur = max(0.5, fin - ini)
         g = grafico_de(s)
         if g:
+            g = preparar_grafico(g, i, tmp)
             out.append({"grafico": g, "duracion": round(dur, 3), **({"fondo": fondo} if fondo else {})})
             continue
         p = (s.get("planos") or [None])[0] or ultimo
@@ -194,6 +216,10 @@ def montar(brief_path):
     voz_mp3, limites, palabras = locucion(b, tmp)
     duracion = round(limites[-1][1], 2)
     log(f"  duración: {duracion / 60:.1f} min")
+    # tiempos de cada escena en el vídeo: cf.retencion los cruza con la curva de retención
+    for s, (ini, fin) in zip(b["escenas"], limites):
+        s["t"] = [round(ini, 2), round(fin, 2)]
+    Path(brief_path).write_text(json.dumps(b, ensure_ascii=False, indent=2), encoding="utf-8")
     dibujados = esquemas.renderizar(b, voz_mp3, limites, PUBLICO, tmp)
     lista_planos = planos(b, limites, tmp, dibujados)
     cubiertas = {j for a, (_, z, _) in dibujados.items() for j in range(a, z + 1)}

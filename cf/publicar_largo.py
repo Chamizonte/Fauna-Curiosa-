@@ -16,7 +16,7 @@ import json
 import sys
 
 from .montaje_largo import montar
-from .util import DATOS, env, log
+from .util import sondear, DATOS, env, log
 
 PEND = DATOS / "largos" / "pendientes"
 PUBL = DATOS / "largos" / "publicados"
@@ -47,7 +47,8 @@ def descripcion(b, capitulos):
         lineas += ["📚 Fuentes:"] + [f"• {u}" for u in fuentes[:25]] + [""]
     creditos = []
     for s in b["escenas"]:
-        for p in s.get("planos", []):
+        cuadro = ((s.get("visual") or {}).get("grafico") or {}).get("imagen")
+        for p in s.get("planos", []) + ([cuadro] if cuadro else []):
             if p["atribucion"] not in creditos:
                 creditos.append(p["atribucion"])
     if creditos:
@@ -102,12 +103,14 @@ def main():
     b = json.loads(f.read_text(encoding="utf-8"))
     log(f"Vídeo largo: {f.name} — {b['titulo']}")
     mp4, mini, capitulos = montar(f)
+    b = json.loads(f.read_text(encoding="utf-8"))   # el montaje guarda los tiempos de cada escena
     if a.no_subir:
         log("Montado sin subir (--no-subir).")
         return
     url = subir(mp4, mini, b, descripcion(b, capitulos), programar=not a.ya)
     log(f"✅ Subido: {url} ({'público ya' if a.ya else 'programado para ' + a.fecha + ' ' + HORA_PUBLICACION})")
     b["publicacion"] = {"url": url, "subido": dt.datetime.utcnow().isoformat(timespec="minutes") + "Z",
+                        "duracion": round(sondear(mp4)["duracion"], 1),
                         "programado": None if a.ya else f"{a.fecha}T{HORA_PUBLICACION}"}
     PUBL.mkdir(parents=True, exist_ok=True)
     (PUBL / f.name).write_text(json.dumps(b, ensure_ascii=False, indent=2), encoding="utf-8")

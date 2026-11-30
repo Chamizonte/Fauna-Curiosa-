@@ -21,6 +21,10 @@ Objetivo: **40–60 % de las escenas son animaciones** (mínimo 30 %, lo exige e
 resto, clips que muestren lo que se cuenta. Si dudas de que exista un clip gratuito de algo
 («un elefante con armadura en una batalla», «el parto de una elefanta»), es animación.
 
+**Elige el tema por lo que busca la gente**: `trabajo/demanda.txt` trae las sugerencias del buscador
+de YouTube («el animal más peligroso del mundo», «cómo cazan los lobos»…). El título tiene que
+parecerse a una de esas búsquedas, sin mentir.
+
 **Elige el tema también por el material**: si del animal casi no hay vídeo bueno en Pexels,
 Pixabay o Wikimedia, el vídeo quedará pobre. Mejor temas con acción grabable (caza, crías,
 migraciones, comportamiento) o temas de historia/ciencia que se cuenten con animaciones.
@@ -60,6 +64,11 @@ Textos cortos: se leen mientras habla la voz. Todo dato que aparezca va en `dato
 | `proceso` | cómo funciona algo, pasos de una táctica o de un ciclo | `titulo`, `pasos`: 2–5 frases cortas |
 | `cita` | lo que dijo una fuente histórica o un científico | `texto`, `autor`, `obra` |
 | `titular` | una idea fuerte en grande (también como respaldo) | `texto` (máx. 8 palabras), `subtitulo` |
+| `cuadro` | historia: un cuadro o grabado antiguo de dominio público, recorrido con la cámara | `busqueda` (en inglés, como en Wikimedia: «Battle of Zama painting»), `describe` (qué tiene que verse), `titulo`?, `pie`? (autor y año). Si no aparece uno que encaje, sale el `respaldo` de la escena: ponle uno. |
+
+Los mapas llevan automáticamente el relieve real de la Tierra (fotos de la NASA) debajo de las
+fronteras: úsalos para dónde vive un animal, rutas, migraciones y batallas.
+Cada animación lleva sus efectos de sonido (no hay que pedirlos).
 
 Ejemplos:
 ```json

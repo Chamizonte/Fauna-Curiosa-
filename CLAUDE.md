@@ -31,6 +31,9 @@ Este repositorio produce y publica automáticamente:
   la voz, con animación de respaldo) → material en el explorador nocturno (solo entra un clip si
   la visión dice que encaja, 7/10) → `largo-publicar.yml` (dos días antes, sube programado para
   revisarlo en YouTube Studio). Los esquemas de Explainroo (`cf/esquemas.py`) ya no se usan.
+  Extras: efectos de sonido propios (`remotion/public/sfx`), cuadros antiguos de dominio público con
+  movimiento de cámara (animación `cuadro`), mapas sobre el relieve de la NASA (`cf/relieve.py`),
+  temas según lo que busca la gente (`cf/demanda.py`) y retención de largos anteriores (`cf/retencion.py`).
 - `spikes/`: pruebas de riesgo técnicas.
 - Material: no se usa YouTube (bloqueado desde Actions).
 

@@ -33,6 +33,22 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Qué busca la gente en YouTube (para elegir tema)
+        continue-on-error: true
+        run: |
+          mkdir -p trabajo
+          pip install -q requests
+          python -m cf.demanda > trabajo/demanda.txt || true
+          head -40 trabajo/demanda.txt
+      - name: Retención de los largos anteriores (dónde se va la gente)
+        continue-on-error: true
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          pip install -q -r requirements-v2.txt
+          python -m cf.retencion
       - name: Preparar el encargo
         id: encargo
         run: |
@@ -57,12 +73,13 @@ jobs:
             tema="${{ github.event.inputs.tema }}"
             if [ -n "$tema" ]; then echo "Tema pedido: $tema"
             else
-              plan=$(ls planes/*.json 2>/dev/null | head -1)
-              if [ -n "$plan" ]; then
-                echo "plan=$plan" >> "$GITHUB_OUTPUT"
-                echo "Tema: el del borrador $plan (título y narración de la v1, úsalo como punto de partida, verifica todo)"
-              else echo "Tema: elígelo tú (fauna, con material visual fácil de encontrar)"; fi
+              echo "Tema: elígelo tú con trabajo/demanda.txt (lo que busca la gente en YouTube). Puedes partir"
+              echo "de un borrador de planes/ si tiene demanda (ponlo en el campo \"plan_origen\" del brief),"
+              echo "o de una búsqueda frecuente que encaje con el canal y tenga material visual fácil de encontrar."
+              echo "Borradores disponibles:"; ls planes/*.json 2>/dev/null || echo "(ninguno)"
             fi
+            echo; echo "Retención de los últimos largos (aprende de dónde se fue la gente):"
+            for r in $(ls -t datos/largos/retencion/*.txt 2>/dev/null | head -3); do cat "$r"; echo; done
             echo; echo "Vídeos largos ya publicados (no repetir):"
             ls datos/largos/publicados planes/_hechos 2>/dev/null
             echo; echo "Animales con material en la biblioteca de shorts:"
@@ -80,9 +97,12 @@ jobs:
 
             1. Lee CLAUDE.md y las skills .claude/skills/guion-largos-curiosa-fauna/SKILL.md y
                .claude/skills/verificacion-fauna/SKILL.md, y sigue sus reglas al pie de la letra.
-            2. Lee trabajo/encargo_largo.txt (fecha, tema y lo ya publicado). Si el tema viene de un
-               borrador de planes/, léelo: es solo un punto de partida, reescríbelo con la estructura
-               de la skill y verifica cada dato.
+            2. Lee trabajo/encargo_largo.txt (fecha, tema y lo ya publicado) y trabajo/demanda.txt (lo que
+               la gente busca en YouTube). Elige un tema con demanda: el título tiene que parecerse a algo
+               que la gente busca («el animal más peligroso del mundo», «cómo cazan los lobos»…), sin
+               mentir. Si encargo_largo.txt trae la retención de largos anteriores, evita lo que hizo
+               irse a la gente (tipo de escena, ritmo, temas) y repite lo que retuvo. Si partes de un borrador de planes/, léelo (solo es un punto de partida: reescríbelo
+               con la estructura de la skill y verifica cada dato) y pon su ruta en "plan_origen".
             3. Investiga con WebSearch y WebFetch. Cada dato, 2 fuentes independientes abiertas y leídas,
                de DOMINIOS distintos (dos páginas de la misma web cuentan como una sola). Si un dato
                solo tiene una fuente, no lo uses.
@@ -141,7 +161,8 @@ jobs:
           git add datos/largos
           git diff --cached --quiet && { echo "::error::Claude no escribió el guion"; exit 1; }
           plan="${{ steps.encargo.outputs.plan }}"
-          [ -n "$plan" ] && mkdir -p planes/_hechos && git mv "$plan" planes/_hechos/
+          [ -z "$plan" ] && plan=$(python -c "import json,glob;print(next((json.load(open(f,encoding='utf-8')).get('plan_origen','') for f in glob.glob('datos/largos/pendientes/${{ steps.encargo.outputs.fecha }}'.replace('-','')+'-*.json')),''))" 2>/dev/null)
+          [ -n "$plan" ] && [ -f "$plan" ] && mkdir -p planes/_hechos && git mv "$plan" planes/_hechos/
           git commit -m "Guion de vídeo largo para ${{ steps.encargo.outputs.fecha }}"
           for i in 1 2 3 4 5; do
             git pull --rebase origin "${GITHUB_REF_NAME}" && git push && break
