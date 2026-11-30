@@ -21,7 +21,7 @@ import requests
 
 from .util import DATOS
 
-FORMATOS = ["momento", "por_que", "comparativa", "mito"]   # «tarjeta» se retiró: la sustituye «momento»
+FORMATOS = ["momento", "mito"]   # 2026-11-30: por visitas se quedan estos dos (tarjeta, por_que y comparativa retirados)
 PUBL = DATOS / "shorts" / "publicados"
 EDAD = dt.timedelta(days=7)
 MIN_MEDIDOS = 3

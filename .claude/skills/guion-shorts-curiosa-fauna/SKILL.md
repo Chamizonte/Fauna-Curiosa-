@@ -1,6 +1,6 @@
 ---
 name: guion-shorts-curiosa-fauna
-description: Escribe los guiones (briefs JSON) de los Shorts de Curiosa Fauna a partir de la biblioteca de momentos verificada. Usar en la sala de redacción semanal o cuando se pida escribir, revisar o mejorar un short del canal. Cubre los cuatro formatos de la prueba A/B (momento, por_que, comparativa, mito), el gancho, la estructura, el estilo en español de España y el formato exacto del brief que consume cf/montaje_short.py.
+description: Escribe los guiones (briefs JSON) de los Shorts de Curiosa Fauna a partir de la biblioteca de momentos verificada. Usar en la sala de redacción semanal o cuando se pida escribir, revisar o mejorar un short del canal. Cubre los dos formatos (momento y mito), el gancho, la estructura, el estilo en español de España y el formato exacto del brief que consume cf/montaje_short.py.
 ---
 
 # Guiones de Shorts — Curiosa Fauna
@@ -40,11 +40,15 @@ los planos elegidos.
    (en `mito`, la recompensa es la duda: se responde en comentarios y en la descripción).
 4. **Bucle**: la última frase conecta con la primera para invitar a volver a verlo.
 
-## Los cuatro formatos (prueba A/B: el reparto lo da trabajo/reparto.txt)
+## Los dos formatos (decidido el 2026-11-30 con las visitas: el reparto lo da trabajo/reparto.txt)
+Visitas medianas de los primeros 52 shorts: `momento` 1.271 (los 6 por encima de 1.100, máx. 3.088),
+`mito` 1.017 (y el que más «me gusta» por visita, 2,2 %), `por_que` 979, `comparativa` 978, `tarjeta` 561.
+Desde ahora solo se escriben `momento` y `mito`. `por_que` y `comparativa` quedan retirados (no escribas
+guiones nuevos en esos formatos); su descripción se deja abajo como referencia.
 | formato | nombre en el canal | gancho en pantalla | estructura |
 |---|---|---|---|
-| `por_que` | ¿Sabías que…? con voz | «¿Por qué…?» / «¿Cómo…?» sobre algo que se VE | pregunta → explicación en 2 pasos → giro final |
-| `comparativa` | Comparativa | «X contra Y» / «3 animales que…» | presentación rápida → criterio concreto → ganador sorprendente |
+| `por_que` (RETIRADO) | ¿Sabías que…? con voz | «¿Por qué…?» / «¿Cómo…?» sobre algo que se VE | pregunta → explicación en 2 pasos → giro final |
+| `comparativa` (RETIRADO) | Comparativa | «X contra Y» / «3 animales que…» | presentación rápida → criterio concreto → ganador sorprendente |
 | `mito` | ¿Verdad o mentira? (pregunta abierta) | la afirmación como reto, sin decir «mito» | afirmación → pistas a favor y en contra → pregunta al espectador SIN respuesta |
 | `momento` | Un solo momento (sin voz, 6-12 s) | «¿Sabías que…?» o lo que pasa: «La garza se traga un pez entero» | el clip más espectacular, entero, con un cartel de 12-30 palabras que explica lo que se ve |
 
