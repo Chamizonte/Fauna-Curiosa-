@@ -19,7 +19,7 @@ TIPOS = {"video", "foto", "grafico", "mapa", "texto", "esquema"}
 GRAFICOS = {
     "cifra": ["valor", "texto"], "comparativa": ["titulo", "items"], "linea_tiempo": ["titulo", "eventos"],
     "mapa": ["puntos"], "lista": ["titulo", "puntos"], "proceso": ["titulo", "pasos"],
-    "cita": ["texto", "autor"], "titular": ["texto"],
+    "cita": ["texto", "autor"], "titular": ["texto"], "cuadro": ["busqueda", "describe"],
 }
 MIN_GRAFICOS = 0.3   # al menos el 30 % de las escenas son animaciones (el resto, clips que encajen)
 

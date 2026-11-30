@@ -141,6 +141,33 @@ def wikimedia_fotos(consulta, maximo=20):
     return out[:maximo]
 
 
+def wikimedia_cuadros(consulta, maximo=15):
+    """Cuadros y grabados antiguos de DOMINIO PÚBLICO (para los vídeos largos de historia):
+    horizontales y grandes, para poder moverse por ellos con la cámara."""
+    r = get_json("https://commons.wikimedia.org/w/api.php", params={
+        "action": "query", "format": "json", "generator": "search",
+        "gsrsearch": f"{consulta} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 50,
+        "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 3000})
+    out = []
+    for p in r.get("query", {}).get("pages", {}).values():
+        ii = (p.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata") or {}
+        lic = tipo_licencia(meta.get("LicenseShortName", {}).get("value"))
+        w, h = int(ii.get("width") or 0), int(ii.get("height") or 0)
+        if lic != "dominio publico" or w < 1600 or w < h * 1.1 or ii.get("mime") not in ("image/jpeg", "image/png"):
+            continue
+        grande = ii.get("thumburl") or ii.get("url")
+        out.append(Candidato(
+            fuente="wikimedia", id=str(p.get("pageid")), url=grande,
+            url_escaneo=grande.replace("/3000px-", "/640px-") if "/3000px-" in grande else grande,
+            pagina=ii.get("descriptionurl") or "", titulo=p.get("title", "").removeprefix("File:"),
+            autor=_sin_html(meta.get("Artist", {}).get("value")) or "autor desconocido",
+            licencia=lic, duracion=0, ancho=w, alto=h, tipo="foto",
+            etiquetas=[_sin_html(meta.get("ImageDescription", {}).get("value"))[:300]],
+        ))
+    return sorted(out, key=lambda c: -c.ancho)[:maximo]
+
+
 def inaturalist(cientifico, maximo=20):
     """Fotos de observaciones de grado de investigación (especie confirmada por la comunidad)."""
     # taxon_id incluye las especies descendientes (taxon_name no: "Octopoda" daría 0)

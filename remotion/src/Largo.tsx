@@ -12,7 +12,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { loadFont } from "@remotion/google-fonts/Montserrat";
-import { Grafico, PlanoGrafico } from "./Graficos";
+import { Grafico, PlanoGrafico, Sfx } from "./Graficos";
 
 const { fontFamily } = loadFont("normal", { weights: ["600", "800", "900"] });
 
@@ -195,6 +195,7 @@ export const Largo: React.FC<PropsLargo> = (props) => {
       {props.capitulos.map((c, i) =>
         c.numero > 0 ? (
           <Sequence key={`k${i}`} from={fr(c.ini)} durationInFrames={fr(3)}>
+            <Sfx s="capitulo" vol={0.35} />
             <Capitulo titulo={c.titulo} numero={c.numero} frames={fr(3)} />
           </Sequence>
         ) : null,

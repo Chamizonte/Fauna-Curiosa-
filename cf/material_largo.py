@@ -89,6 +89,53 @@ def juzgar(c, visual, tmp):
     }, None
 
 
+def juzgar_cuadro(c, g, tmp):
+    """Un cuadro o grabado de dominio público para una escena «cuadro». Devuelve (imagen, motivo)."""
+    img = tmp / "c"
+    descargar(c.url_escaneo or c.url, img, max_mb=30)
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(img), "-vf", "scale='min(900,iw)':-2", str(tmp / "v.jpg")])
+    v = vision.juzgar((tmp / "v.jpg").read_bytes(), 1, "cuadro, grabado o ilustración antigua (no una foto)",
+                      "", f"{c.titulo}. {' '.join(c.etiquetas)[:200]}", foto=True, pedido=g.get("describe") or g["busqueda"])
+    if v.get("encaja", 0) < ENCAJA_MIN - 1:
+        return None, f"no encaja ({v.get('encaja')}): {v.get('descripcion', '')[:70]}"
+    return {"url": c.url, "atribucion": c.atribucion, "titulo": c.titulo, "autor": c.autor,
+            "foco_x": v.get("posicion_x", 0.5), "descripcion": v.get("descripcion", "")}, None
+
+
+def cuadros(b, path, max_total):
+    """Busca el cuadro de cada escena «cuadro» que aún no lo tenga. Devuelve llamadas de visión."""
+    examinados = 0
+    for i, s in enumerate(b["escenas"]):
+        g = (s.get("visual") or {}).get("grafico") or {}
+        if g.get("tipo") != "cuadro" or g.get("imagen") or s.get("sin_material") or examinados >= max_total:
+            continue
+        try:
+            cands = fuentes.wikimedia_cuadros(g["busqueda"])[:POR_ESCENA]
+        except Exception as e:
+            log(f"  [wikimedia_cuadros] no disponible: {type(e).__name__}")
+            continue
+        for c in cands:
+            tmp = Path(tempfile.mkdtemp())
+            try:
+                imagen, motivo = juzgar_cuadro(c, g, tmp)
+                examinados += 1
+            except Exception as e:
+                log(f"  ⚠️ escena {i}: cuadro {type(e).__name__}")
+                continue
+            finally:
+                shutil.rmtree(tmp, ignore_errors=True)
+            if imagen:
+                g["imagen"] = imagen
+                log(f"  🖼️ escena {i}: {imagen['titulo'][:70]}")
+                break
+            log(f"  ❌ escena {i}: cuadro {c.titulo[:40]} | {motivo}")
+        if not g.get("imagen") and cands:
+            s["sin_material"] = True   # sale su respaldo
+            log(f"  ➖ escena {i}: sin cuadro que encaje ({g['busqueda']})")
+        path.write_text(json.dumps(b, ensure_ascii=False, indent=2), encoding="utf-8")
+    return examinados
+
+
 def procesar(path, max_total):
     b = json.loads(path.read_text(encoding="utf-8"))
     cache, usados, examinados = {}, set(), 0
@@ -104,6 +151,7 @@ def procesar(path, max_total):
                   if s.get("visual", {}).get("tipo") == "esquema" and s["visual"].get("busqueda")
                   and not s.get("planos") and not s.get("sin_material")]
     log(f"{path.name}: {len(objetivos)} escenas sin material")
+    examinados += cuadros(b, path, max_total)
     for i, visual in objetivos:
         if examinados >= max_total:
             break
