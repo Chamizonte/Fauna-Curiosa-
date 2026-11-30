@@ -33,13 +33,52 @@
     }
   ],
   "planos": [
-    {"clave": "wikimedia:90991371", "desde": 17.0, "hasta": 21.0, "nota": "osos polares en la costa"},
-    {"clave": "pexels:35371254", "desde": 20.0, "hasta": 24.0, "nota": "oso polar sobre la nieve"},
-    {"clave": "wikimedia:90991371", "desde": 30.0, "hasta": 34.0, "nota": "osos polares junto al mar"},
-    {"clave": "pexels:35371254", "desde": 40.0, "hasta": 44.0, "nota": "oso polar sobre la nieve"},
-    {"clave": "wikimedia:90991371", "desde": 41.0, "hasta": 45.0, "nota": "cierre con osos polares"}
+    {
+      "clave": "wikimedia:90991371",
+      "desde": 17.0,
+      "hasta": 21.0,
+      "nota": "osos polares en la costa"
+    },
+    {
+      "clave": "pexels:35371254",
+      "desde": 20.0,
+      "hasta": 24.0,
+      "nota": "oso polar sobre la nieve"
+    },
+    {
+      "clave": "wikimedia:90991371",
+      "desde": 30.0,
+      "hasta": 34.0,
+      "nota": "osos polares junto al mar"
+    },
+    {
+      "clave": "pexels:35371254",
+      "desde": 40.0,
+      "hasta": 44.0,
+      "nota": "oso polar sobre la nieve"
+    },
+    {
+      "clave": "wikimedia:90991371",
+      "desde": 41.0,
+      "hasta": 45.0,
+      "nota": "cierre con osos polares"
+    }
   ],
   "titulo": "¿Hibernan los osos polares? Vota en comentarios",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: no todos. Solo las hembras preñadas se refugian en una guarida de nieve, donde paren a sus crías; el resto de osos polares sigue activo durante todo el invierno, según el Servicio de Pesca y Vida Silvestre de EE. UU. Y ni siquiera ese retiro es una hibernación profunda, como explica PBS Nature. #osopolar #hibernacion #animales #fauna #curiosidades #artico",
-  "etiquetas": ["oso polar", "hibernación", "animales", "curiosidades", "mito"]
+  "etiquetas": [
+    "oso polar",
+    "hibernación",
+    "animales",
+    "curiosidades",
+    "mito"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=D96GIex62iY",
+    "fecha": "2026-12-01T20:00Z",
+    "subido": "2026-11-30T17:17Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
