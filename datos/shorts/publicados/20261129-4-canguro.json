@@ -1,0 +1,43 @@
+{
+  "id": "20261129-4-canguro",
+  "formato": "momento",
+  "animal": "canguro",
+  "gancho_pantalla": "¿Sabías que…? Cría en la bolsa",
+  "texto_tarjeta": "Esta cría asoma desde la bolsa de su madre. En el canguro rojo, la cría no sale del todo hasta los **235 días** y sigue **mamando** hasta casi un **año**.",
+  "datos": [
+    {
+      "afirmacion": "En el canguro rojo la cría abandona la bolsa de forma permanente a unos 235 días y sigue mamando hasta cerca de los 12 meses.",
+      "fuentes": [
+        "https://australian.museum/learn/animals/mammals/red-kangaroo/",
+        "https://resourcelibrary.clevelandmetroparks.com/animals/202"
+      ],
+      "verificado": true,
+      "nota": "Dato de canguro rojo; el texto lo nombra expresamente y no afirma que el clip sea de esa especie. Otras fuentes dan 7-9 meses."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pexels:40176089",
+      "desde": 2.0,
+      "hasta": 10.0,
+      "nota": "cría asomando de la bolsa, esp 7"
+    }
+  ],
+  "titulo": "La Cría De Canguro Que Asoma De La Bolsa 🦘",
+  "descripcion": "Una cría de canguro asoma la cabeza desde el marsupio de su madre. En el canguro rojo, la cría sale definitivamente de la bolsa a los 235 días aproximadamente y sigue mamando hasta cerca de los 12 meses. En pocas palabras: la bolsa es su casa durante casi ocho meses.\n\n#canguro #cría #marsupial #animales #curiosidades #fauna",
+  "etiquetas": [
+    "canguro",
+    "cría",
+    "marsupial",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=fex1loGMkm8",
+    "fecha": "2026-12-02T20:00Z",
+    "subido": "2026-12-01T17:23Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
+}
