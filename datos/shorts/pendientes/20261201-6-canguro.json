@@ -1,0 +1,28 @@
+{
+  "id": "20261201-6-canguro",
+  "formato": "mito",
+  "animal": "canguro",
+  "gancho_pantalla": "Un canguro camina con cinco patas",
+  "guion": "Un canguro camina con cinco patas. Cuando va despacio, apoya las manos en el suelo y la cola empuja tanto como las otras cuatro extremidades juntas. Pero cuando se desplaza deprisa, salta con las dos patas traseras a la vez. ¿Cinco patas o cuatro? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "A baja velocidad el canguro rojo usa la cola como quinta extremidad, con una propulsión equivalente a la de las otras cuatro juntas (Biology Letters, 2014).",
+      "fuentes": ["https://www.sciencenews.org/blog/wild-things/red-kangaroos-tail-acts-fifth-leg", "https://www.discoverwildlife.com/animal-facts/can-kangaroos-walk-backwards"],
+      "verificado": true,
+      "nota": "El estudio es del canguro rojo; Discover Wildlife lo describe como locomoción pentápeda de los canguros terrestres."
+    },
+    {
+      "afirmacion": "Al saltar, las dos patas traseras se mueven a la vez.",
+      "fuentes": ["https://www.discoverwildlife.com/animal-facts/can-kangaroos-walk-backwards", "https://www.sciencenews.org/blog/wild-things/red-kangaroos-tail-acts-fifth-leg"],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:181314", "desde": 16.0, "hasta": 21.0, "nota": "hembra erguida con cría en la bolsa, esp 7 (tramo distinto del de otros guiones)"},
+    {"clave": "pexels:40176089", "desde": 8.0, "hasta": 12.0, "nota": "canguro erguido en el prado"},
+    {"clave": "pixabay:181314", "desde": 30.0, "hasta": 35.0, "nota": "otro tramo del mismo clip"}
+  ],
+  "titulo": "¿Camina Un Canguro Con Cinco Patas? 🦘",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: casi. Al ir despacio, el canguro rojo usa la cola como una quinta extremidad: según un estudio de 2014 en Biology Letters, aporta tanta propulsión como las otras cuatro juntas. Al ir rápido salta con las dos patas traseras a la vez y la cola solo ayuda a equilibrar. #canguro #animales #australia #curiosidades #fauna #shorts",
+  "etiquetas": ["canguro", "cola", "animales", "australia", "mito"]
+}

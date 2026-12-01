@@ -1,0 +1,21 @@
+{
+  "id": "20261201-3-buho",
+  "formato": "momento",
+  "animal": "búho",
+  "gancho_pantalla": "Un búho no mueve los ojos",
+  "texto_tarjeta": "Los ojos de un búho están **fijos** en sus cuencas y no giran como los nuestros. Por eso, para mirar a un lado, tiene que **girar la cabeza** entera.",
+  "datos": [
+    {
+      "afirmacion": "Los ojos del búho están fijos en sus cuencas y no rotan; para seguir algo gira la cabeza.",
+      "fuentes": ["https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees", "https://vetmed.illinois.edu/vetmed-wildlife-blog/owl-oddities/"],
+      "verificado": true,
+      "nota": "Se dice «fijos» (no «inmóviles») por prudencia: algunas fuentes admiten movimientos mínimos."
+    }
+  ],
+  "planos": [
+    {"clave": "wikimedia:176855258", "desde": 3.0, "hasta": 11.0, "nota": "dos búhos reales girando la cabeza el uno hacia el otro, esp 6"}
+  ],
+  "titulo": "El Búho Que No Puede Mover Los Ojos 🦉",
+  "descripcion": "Los búhos tienen los ojos fijos en las cuencas y no los rotan como nosotros. Para mirar a los lados giran la cabeza, y de ahí su fama de cuello flexible. En pocas palabras: no mueven los ojos, mueven toda la cabeza. #búho #animales #aves #ojos #curiosidades #fauna #shorts",
+  "etiquetas": ["búho", "ojos", "aves", "animales", "curiosidades"]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "20261201-1-cebra",
+  "formato": "momento",
+  "animal": "cebra",
+  "gancho_pantalla": "Una cebra a 64 km/h",
+  "texto_tarjeta": "Una cebra de llanura puede galopar a unos **64 kilómetros por hora**, la velocidad de un coche por una carretera **secundaria**.",
+  "datos": [
+    {
+      "afirmacion": "La cebra de llanura alcanza unos 64 km/h (40 mph) de velocidad máxima.",
+      "fuentes": ["https://sydneyzoo.com/animals/plains-zebra", "https://www.ifaw.org/international/animals/zebras"],
+      "verificado": true,
+      "nota": "Cifra de zoo y ONG (nivel B); otras fuentes dan entre 56 y 70 km/h, por eso se dice «unos»."
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:7421701", "desde": 2.0, "hasta": 10.0, "nota": "cebra corriendo por el camino, esp 6"}
+  ],
+  "titulo": "La Cebra Que Galopa a 64 km/h 🦓",
+  "descripcion": "La cebra de llanura puede galopar a unos 64 kilómetros por hora, según zoos y organizaciones de conservación; otras estimaciones van de 56 a 70 km/h. En pocas palabras: la cebra corre como un coche por carretera secundaria. #cebra #animales #sabana #velocidad #curiosidades #fauna #shorts",
+  "etiquetas": ["cebra", "velocidad", "animales", "sabana", "curiosidades"]
+}

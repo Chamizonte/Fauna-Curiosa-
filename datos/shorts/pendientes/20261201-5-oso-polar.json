@@ -1,0 +1,28 @@
+{
+  "id": "20261201-5-oso-polar",
+  "formato": "mito",
+  "animal": "oso polar",
+  "gancho_pantalla": "Un oso polar nada 700 km seguidos",
+  "guion": "Un oso polar puede nadar casi setecientos kilómetros sin parar. Los científicos les ponen collares con GPS para seguirlos. En seis años registraron cincuenta nados largos de veinte osas distintas. Pero la media de esos nados fue de unos ciento cincuenta kilómetros. ¿Setecientos kilómetros seguidos? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "Una osa polar con collar nadó unos 687 km seguidos durante nueve días (232 horas) en el mar de Beaufort, en 2008.",
+      "fuentes": ["https://www.usgs.gov/publications/consequences-long-distance-swimming-and-travel-over-deep-water-pack-ice-female-polar", "https://www.guinnessworldrecords.com/world-records/511347-longest-polar-bear-swim-distance"],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Entre 2004 y 2009 se identificaron 50 nados largos de 20 osas, de 53,7 a 687,1 km (media 154,2 km).",
+      "fuentes": ["https://www.usgs.gov/publications/long-distance-swimming-polar-bears-ursus-maritimus-southern-beaufort-sea-during-years", "https://zenodo.org/records/1235909"],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:35371254", "desde": 4.0, "hasta": 9.0, "nota": "oso polar jugando boca arriba en la nieve, esp 6"},
+    {"clave": "wikimedia:90991371", "desde": 14.0, "hasta": 18.0, "nota": "osos polares en la costa"},
+    {"clave": "wikimedia:90991371", "desde": 26.0, "hasta": 31.0, "nota": "otro tramo costero"},
+    {"clave": "pexels:35371254", "desde": 30.0, "hasta": 34.0, "nota": "oso polar levantándose"}
+  ],
+  "titulo": "¿Puede Un Oso Polar Nadar 700 Kilómetros Seguidos? 🐻‍❄️",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: sí, una osa con collar nadó unos 687 km seguidos durante nueve días en el mar de Beaufort (2008), el récord registrado. Pero es un caso extremo: entre 2004 y 2009 se registraron 50 nados largos de 20 osas y la media fue de 154 km. #osopolar #animales #artico #curiosidades #fauna #shorts",
+  "etiquetas": ["oso polar", "nadar", "ártico", "animales", "mito"]
+}
