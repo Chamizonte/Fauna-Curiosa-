@@ -1,0 +1,70 @@
+{
+  "id": "20261130-2-suricata",
+  "formato": "mito",
+  "animal": "suricata",
+  "gancho_pantalla": "Las suricatas hacen de niñeras",
+  "guion": "Las suricatas hacen de niñeras. En su grupo, los que no crían vigilan a los cachorros en la madriguera mientras el resto sale a buscar comida. Otros les llevan alimento. Pero hacerlo cuesta: quien más vigila pierde peso, y a veces pasa el día sin comer. ¿Niñeras de verdad o cada una a lo suyo? Cuéntalo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "Los ayudantes del grupo vigilan a las crías en la madriguera (babysitting) y les llevan comida (pupfeeding).",
+      "fuentes": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC152293/",
+        "https://www.cam.ac.uk/stories/meerkats"
+      ],
+      "verificado": true,
+      "nota": "Kalahari Meerkat Project."
+    },
+    {
+      "afirmacion": "Los ayudantes que más invierten pierden más peso, sobre todo vigilando; el que vigila puede pasar un día sin comer.",
+      "fuentes": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC152293/",
+        "https://www.cam.ac.uk/stories/meerkats"
+      ],
+      "verificado": true,
+      "nota": "PMC: pierden más peso y crecen más despacio; Cambridge: el que vigila pasa el día sin comer."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pixabay:120511",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "nota": "adultos agrupados con la cría asomando, esp 6"
+    },
+    {
+      "clave": "pixabay:120511",
+      "desde": 6.0,
+      "hasta": 12.0,
+      "nota": "adultos junto a la cría"
+    },
+    {
+      "clave": "wikimedia:150004673",
+      "desde": 5.0,
+      "hasta": 11.0,
+      "nota": "suricatas en vigilancia"
+    },
+    {
+      "clave": "pixabay:120511",
+      "desde": 12.0,
+      "hasta": 18.0,
+      "nota": "cierre con la cría"
+    }
+  ],
+  "titulo": "¿Hacen de niñeras las suricatas con crías ajenas? 🤔",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: sí. En las suricatas, los ayudantes del grupo vigilan a las crías y las alimentan, y les cuesta peso: el que vigila puede pasar el día sin comer. Fuentes: Kalahari Meerkat Project (Universidad de Cambridge) y estudio en PMC.\n\n#suricata #animales #curiosidades #fauna",
+  "etiquetas": [
+    "suricata",
+    "animales",
+    "curiosidades",
+    "fauna",
+    "mito"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=_SBFEw2iAbY",
+    "fecha": "2026-12-03T12:00Z",
+    "subido": "2026-12-02T12:39Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
+}
