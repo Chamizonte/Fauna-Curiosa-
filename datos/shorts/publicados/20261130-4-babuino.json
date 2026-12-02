@@ -1,0 +1,52 @@
+{
+  "id": "20261130-4-babuino",
+  "formato": "momento",
+  "animal": "babuino",
+  "gancho_pantalla": "Viaja a cuestas de su madre",
+  "texto_tarjeta": "Esta cría de babuino viaja **a cuestas** de su madre. Los primeros meses depende **por completo** de ella, y el destete llega hacia los **catorce meses**.",
+  "datos": [
+    {
+      "afirmacion": "La cría del babuino oliva depende por completo de su madre los primeros meses.",
+      "fuentes": [
+        "https://animaldiversity.org/accounts/Papio_anubis",
+        "https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-olive-baboon/"
+      ],
+      "verificado": true,
+      "nota": "ADW: completamente dependiente los primeros meses. Wisconsin PIN: la cría se agarra a la madre y luego monta en su espalda; las madres lo permiten durante el primer año."
+    },
+    {
+      "afirmacion": "El destete ocurre hacia los 14 meses (unos 420 días).",
+      "fuentes": [
+        "https://animaldiversity.org/accounts/Papio_anubis",
+        "https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-olive-baboon/"
+      ],
+      "verificado": true,
+      "nota": "ADW: destete hacia 420 días. Wisconsin: hacia el final del primer año, la lactancia cae a partir de los 10-12 meses. Margen entre fuentes: el texto dice 'hacia' y se refiere al babuino oliva; la tarjeta no afirma que el clip sea de esa especie."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pexels:15795093",
+      "desde": 2.0,
+      "hasta": 11.0,
+      "nota": "hembra caminando con la cría a cuestas, esp 6"
+    }
+  ],
+  "titulo": "La Cría De Babuino Que Viaja A Cuestas De Su Madre 🐒",
+  "descripcion": "Una cría de babuino viaja sobre la espalda de su madre. En el babuino oliva, la cría depende por completo de ella los primeros meses y el destete llega hacia los 14 meses (Animal Diversity Web, Univ. de Michigan; Primate Info Net, Univ. de Wisconsin). En pocas palabras: más de un año pegada a su madre.\n\n#babuino #cría #primates #animales #curiosidades #fauna",
+  "etiquetas": [
+    "babuino",
+    "cría",
+    "primates",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=km6lfr9Banc",
+    "fecha": "2026-12-03T20:00Z",
+    "subido": "2026-12-02T17:08Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
+}
