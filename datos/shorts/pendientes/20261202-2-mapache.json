@@ -1,0 +1,62 @@
+{
+  "id": "20261202-2-mapache",
+  "formato": "mito",
+  "animal": "mapache",
+  "gancho_pantalla": "Los mapaches lavan su comida",
+  "guion": "Los mapaches lavan la comida antes de comérsela. Hasta su nombre científico, lotor, alude a lavar. Sus patas delanteras tienen dedos muy sensibles, y mojarlas puede afinar el tacto. Algunos observadores dicen que lo hacen siempre que hay agua cerca. Otros, que nadie lo ha documentado en libertad. ¿Los mapaches lavan la comida de verdad? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "Su nombre científico (Procyon lotor) refleja la antigua creencia de que lavan la comida; donde hay agua suelen mojarla antes de comer, y esto puede mejorar su tacto.",
+      "fuentes": [
+        "https://pubs.ext.vt.edu/CNRE/cnre-148/cnre-148.html",
+        "https://nwf.org/Magazines/National-Wildlife/2014/AprilMay/Animals/Raccoons"
+      ],
+      "verificado": true,
+      "nota": "Virginia Tech: donde hay agua suelen mojar la comida, no es obligatorio, puede mejorar el tacto; sin agua comen la comida tal cual. NWF: patas delanteras de dedos muy sensibles."
+    },
+    {
+      "afirmacion": "Según NWF, los científicos nunca han documentado que laven la comida en libertad; los primeros observadores pudieron confundirlo con su costumbre de capturar presas acuáticas con las patas.",
+      "fuentes": [
+        "https://nwf.org/Magazines/National-Wildlife/2014/AprilMay/Animals/Raccoons",
+        "https://pubs.ext.vt.edu/CNRE/cnre-148/cnre-148.html"
+      ],
+      "verificado": true,
+      "nota": "Las dos fuentes difieren en matiz (VT dice que mojan la comida en libertad si hay agua; NWF que no se ha documentado lavado). Se presenta como discrepancia, sin resolver, para el formato mito."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pixabay:81448",
+      "desde": 9.0,
+      "hasta": 12.0,
+      "nota": "el mapache asoma y mira a cámara (esp 6)"
+    },
+    {
+      "clave": "pexels:32087341",
+      "desde": 5.0,
+      "hasta": 8.0,
+      "nota": "primer plano del antifaz"
+    },
+    {
+      "clave": "pexels:32087341",
+      "desde": 8.0,
+      "hasta": 11.0,
+      "nota": "husmea entre la vegetación"
+    },
+    {
+      "clave": "pexels:32087341",
+      "desde": 13.0,
+      "hasta": 16.0,
+      "nota": "cola anillada y movimiento"
+    },
+    {
+      "clave": "wikimedia:28875190",
+      "desde": 0.0,
+      "hasta": 8.0,
+      "nota": "explora las rocas con las patas"
+    }
+  ],
+  "titulo": "¿Lavan los mapaches su comida de verdad?",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: A medias. Donde hay agua, los mapaches suelen mojar la comida antes de comerla, pero no es obligatorio y no lo hacen para limpiarla: mojar sus patas, muy sensibles, puede mejorar el tacto. Su nombre científico, Procyon lotor, viene de la vieja creencia de que la lavaban. #mapache #animales #curiosidades #mitos #fauna",
+  "etiquetas": ["mapache", "animales", "curiosidades", "mito", "fauna", "naturaleza"]
+}

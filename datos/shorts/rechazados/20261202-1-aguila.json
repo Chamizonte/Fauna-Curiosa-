@@ -1,0 +1,38 @@
+{
+  "id": "20261202-1-aguila",
+  "formato": "momento",
+  "animal": "águila",
+  "gancho_pantalla": "¿Sabías que ve el doble de nítido?",
+  "texto_tarjeta": "Un águila tiene ojos **enormes** para el tamaño de su cabeza, y cada uno tiene **dos zonas** de visión nítida. Los humanos solo tenemos una.",
+  "datos": [
+    {
+      "afirmacion": "Las rapaces tienen ojos grandes en relación con su cabeza.",
+      "fuentes": [
+        "https://raptor.umn.edu/about-us/news/birds-eye-view",
+        "https://www.allaboutvision.com/eye-care/pets-animals/eagle-vision"
+      ],
+      "verificado": true,
+      "nota": "UMN: 'Raptors have large eyes relative to their head size'. AllAboutVision: los ojos del águila, del tamaño de los humanos, son enormes para un ave de unos 4,5 kg."
+    },
+    {
+      "afirmacion": "Las águilas tienen dos foveas (zonas de visión nítida) por ojo; el ojo humano tiene una.",
+      "fuentes": [
+        "https://www.allaboutvision.com/eye-care/pets-animals/eagle-vision",
+        "https://raptor.umn.edu/about-us/news/birds-eye-view"
+      ],
+      "verificado": true,
+      "nota": "AllAboutVision (cita a W. Hodos, Univ. de Maryland): dos foveas por ojo en águilas. UMN: las rapaces tienen 'una o incluso dos' foveas. Se afirma solo para águilas, sin generalizar a todas las rapaces."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pixabay:222030",
+      "desde": 0.0,
+      "hasta": 10.0,
+      "nota": "primer plano de la cabeza y el ojo del águila calva girando el rostro de perfil"
+    }
+  ],
+  "titulo": "Águila: Los Ojos Que Ven El Doble De Nítido 🦅",
+  "descripcion": "Los ojos de un águila son enormes para el tamaño de su cabeza y cada uno tiene dos foveas, las zonas de la retina donde la visión es más nítida. Los humanos solo tenemos una por ojo. En pocas palabras: dos zonas de visión nítida por ojo. #águila #águilacalva #animales #curiosidades #fauna #naturaleza #visión",
+  "etiquetas": ["águila", "águila calva", "animales", "curiosidades", "visión", "fauna"]
+}
