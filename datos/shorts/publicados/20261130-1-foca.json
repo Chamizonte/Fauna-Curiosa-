@@ -1,0 +1,61 @@
+{
+  "id": "20261130-1-foca",
+  "formato": "por_que",
+  "animal": "foca",
+  "gancho_pantalla": "¿Cómo nada si acaba de nacer?",
+  "guion": "Esta cría de foca chapotea como si llevara años en el agua. ¿Cómo lo hace? La foca común no tiene tiempo para aprender. Sus crías nacen preparadas: según NOAA, están listas para nadar a los pocos minutos de nacer. Otros centros hablan de una o dos horas. Aun así, es un arranque asombroso. ¿Te imaginas lanzarte al mar el primer día?",
+  "datos": [
+    {
+      "afirmacion": "Las crías de foca común pueden nadar a los pocos minutos u horas de nacer (NOAA: minutos; Aquarium of the Pacific: una o dos horas).",
+      "fuentes": [
+        "https://www.fisheries.noaa.gov/species/harbor-seal",
+        "https://www.aquariumofpacific.org/onlinelearningcenter/species/harbor_seal"
+      ],
+      "verificado": true,
+      "nota": "Las dos fuentes difieren en el plazo; el guion recoge ambos. Especie: foca común (Phoca vitulina); no se afirma que el clip lo sea."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pixabay:345091",
+      "desde": 0.0,
+      "hasta": 5.0,
+      "nota": "cría nadando y chapoteando, esp 6"
+    },
+    {
+      "clave": "pixabay:345091",
+      "desde": 5.0,
+      "hasta": 10.0,
+      "nota": "cría girando en la superficie"
+    },
+    {
+      "clave": "pixabay:345091",
+      "desde": 10.0,
+      "hasta": 15.0,
+      "nota": "cría nadando entre algas"
+    },
+    {
+      "clave": "pixabay:345091",
+      "desde": 15.0,
+      "hasta": 19.0,
+      "nota": "cierre, sigue jugando en el agua"
+    }
+  ],
+  "titulo": "¿Cómo nada una foca recién nacida? 🦭",
+  "descripcion": "Las crías de foca común pueden nadar a los pocos minutos de nacer según NOAA (una o dos horas según el Aquarium of the Pacific). Fuentes: NOAA Fisheries y Aquarium of the Pacific.\n\n#foca #cría #animales #curiosidades #fauna",
+  "etiquetas": [
+    "foca",
+    "cría",
+    "animales",
+    "curiosidades",
+    "fauna"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=HwvJXHIBHPM",
+    "fecha": "2026-12-03T08:00Z",
+    "subido": "2026-12-02T05:20Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
+}
