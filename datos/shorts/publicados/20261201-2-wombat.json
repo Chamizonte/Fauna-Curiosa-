@@ -7,15 +7,37 @@
   "datos": [
     {
       "afirmacion": "Los dientes del wombat, incisivos incluidos, no tienen raíz y crecen de forma continua para compensar el desgaste de una dieta de hierbas duras y fibrosas con sílice.",
-      "fuentes": ["https://www.wombania.com/wombats/wombat-teeth.htm", "https://www.britannica.com/animal/wombat"],
+      "fuentes": [
+        "https://www.wombania.com/wombats/wombat-teeth.htm",
+        "https://www.britannica.com/animal/wombat"
+      ],
       "verificado": true,
       "nota": "Wombania abierta y comprobada; Britannica describe los dientes de crecimiento continuo del wombat (comprobado vía búsqueda, la página dio 403)."
     }
   ],
   "planos": [
-    {"clave": "wikimedia:128231189", "desde": 0.0, "hasta": 10.0, "nota": "wombat comiendo hierba entre la nieve, esp 6"}
+    {
+      "clave": "wikimedia:128231189",
+      "desde": 0.0,
+      "hasta": 10.0,
+      "nota": "wombat comiendo hierba entre la nieve, esp 6"
+    }
   ],
   "titulo": "El Wombat Cuyos Dientes No Dejan De Crecer 🦷",
   "descripcion": "Los wombats tienen dientes sin raíz que crecen toda la vida. Es la forma de compensar el desgaste de comer hierbas duras y con mucho sílice, y los incisivos no son una excepción. En pocas palabras: comen tanto que sus dientes se renuevan sin parar. #wombat #animales #australia #dientes #curiosidades #fauna #shorts",
-  "etiquetas": ["wombat", "dientes", "animales", "australia", "curiosidades"]
+  "etiquetas": [
+    "wombat",
+    "dientes",
+    "animales",
+    "australia",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=iZ993_IHE9w",
+    "fecha": "2026-12-04T12:00Z",
+    "subido": "2026-12-03T08:13Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
 }
