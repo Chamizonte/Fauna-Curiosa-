@@ -7,23 +7,63 @@
   "datos": [
     {
       "afirmacion": "Las tortugas marinas tienen glándulas junto a los ojos que expulsan el exceso de sal; sus riñones no pueden eliminar mucha sal en la orina.",
-      "fuentes": ["https://oliveridleyproject.org/ufaqs/why-do-sea-turtles-cry", "https://www.sciencefocus.com/nature/why-do-sea-turtles-cry-when-they-lay-eggs/"],
+      "fuentes": [
+        "https://oliveridleyproject.org/ufaqs/why-do-sea-turtles-cry",
+        "https://www.sciencefocus.com/nature/why-do-sea-turtles-cry-when-they-lay-eggs/"
+      ],
       "verificado": true
     },
     {
       "afirmacion": "Producen esas lágrimas también en el mar, no solo al anidar.",
-      "fuentes": ["https://www.sciencefocus.com/nature/why-do-sea-turtles-cry-when-they-lay-eggs/", "https://www.livescience.com/planet-earth/this-is-the-cost-of-living-in-seawater-the-ingenious-and-to-us-heartbreaking-way-turtles-survive-the-salty-oceans"],
+      "fuentes": [
+        "https://www.sciencefocus.com/nature/why-do-sea-turtles-cry-when-they-lay-eggs/",
+        "https://www.livescience.com/planet-earth/this-is-the-cost-of-living-in-seawater-the-ingenious-and-to-us-heartbreaking-way-turtles-survive-the-salty-oceans"
+      ],
       "verificado": true,
       "nota": "Livescience cae con 403 al abrirla; contenido confirmado en el resumen de búsqueda."
     }
   ],
   "planos": [
-    {"clave": "wikimedia:152434818", "desde": 3.0, "hasta": 8.0, "nota": "tortuga marina nadando en el fondo, esp 6"},
-    {"clave": "pixabay:244754", "desde": 4.0, "hasta": 8.0, "nota": "tortuga planeando sobre el fondo"},
-    {"clave": "wikimedia:152434818", "desde": 30.0, "hasta": 35.0, "nota": "otro tramo del mismo clip"},
-    {"clave": "pexels:39501366", "desde": 0.0, "hasta": 5.0, "nota": "tortuga sobre el arrecife"}
+    {
+      "clave": "wikimedia:152434818",
+      "desde": 3.0,
+      "hasta": 8.0,
+      "nota": "tortuga marina nadando en el fondo, esp 6"
+    },
+    {
+      "clave": "pixabay:244754",
+      "desde": 4.0,
+      "hasta": 8.0,
+      "nota": "tortuga planeando sobre el fondo"
+    },
+    {
+      "clave": "wikimedia:152434818",
+      "desde": 30.0,
+      "hasta": 35.0,
+      "nota": "otro tramo del mismo clip"
+    },
+    {
+      "clave": "pexels:39501366",
+      "desde": 0.0,
+      "hasta": 5.0,
+      "nota": "tortuga sobre el arrecife"
+    }
   ],
   "titulo": "¿Lloran De Verdad Las Tortugas Marinas? 🐢",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: lloran, pero no de pena. Las tortugas marinas beben agua de mar y sus riñones no pueden eliminar tanta sal en la orina, así que tienen glándulas junto a los ojos que la expulsan en forma de líquido que parece lágrimas. Lo hacen también dentro del agua, no solo al poner huevos. #tortugamarina #animales #curiosidades #fauna #shorts",
-  "etiquetas": ["tortuga marina", "lágrimas", "animales", "curiosidades", "mito"]
+  "etiquetas": [
+    "tortuga marina",
+    "lágrimas",
+    "animales",
+    "curiosidades",
+    "mito"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=zmAaEF0vzqo",
+    "fecha": "2026-12-04T20:00Z",
+    "subido": "2026-12-03T16:51Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
