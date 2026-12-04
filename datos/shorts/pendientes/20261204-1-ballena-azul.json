@@ -1,0 +1,17 @@
+{
+  "id": "20261204-1-ballena-azul",
+  "formato": "momento",
+  "animal": "ballena azul",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "Esta ballena azul pertenece al **animal más grande** que ha existido jamás. Su **corazón** pesa unos 180 kilos, más o menos como un piano.",
+  "datos": [
+    {"afirmacion": "La ballena azul es el animal más grande que ha existido en la Tierra.", "fuentes": ["https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale", "https://www.nationalgeographic.com/animals/mammals/facts/blue-whale"], "verificado": true},
+    {"afirmacion": "El corazón de una ballena azul pesa unos 400 libras (≈180 kg); el mayor registrado, 440 libras, y su tamaño se compara con un piano.", "fuentes": ["https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale", "https://www.discoverwildlife.com/animal-facts/biggest-hearts-world"], "verificado": true, "nota": "Cifra aproximada ('unos'); Guinness da valores mayores, por eso se evita el récord."}
+  ],
+  "planos": [
+    {"clave": "pexels:19460372", "desde": 0.0, "hasta": 9.0, "nota": "Plano aéreo completo de la ballena azul nadando en aguas turquesas (esp 7)."}
+  ],
+  "titulo": "La Ballena Azul: El Animal Más Grande De La Historia 🐋",
+  "descripcion": "La ballena azul es el animal más grande que ha existido en la Tierra. Su corazón pesa unos 180 kilos (unos 400 libras según NOAA), comparable a un piano. En pocas palabras: el mayor animal de la historia tiene un corazón del peso de tres personas. #ballenaazul #ballena #animales #fauna #océano #curiosidades #naturaleza",
+  "etiquetas": ["ballena azul", "animales", "curiosidades", "océano", "fauna"]
+}
