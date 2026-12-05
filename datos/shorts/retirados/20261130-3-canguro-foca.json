@@ -1,0 +1,20 @@
+{
+  "id": "20261130-3-canguro-foca",
+  "formato": "comparativa",
+  "animal": "canguro",
+  "gancho_pantalla": "Canguro macho contra hembra",
+  "guion": "Canguro macho contra canguro hembra. Primera prueba: el tamaño. El macho rojo puede ser el doble de grande que ella. Punto para él. Segunda prueba: la paciencia. Ella lleva a su cría en la bolsa unos doscientos treinta y cinco días, casi ocho meses, hasta que sale para siempre. Punto para ella. Y el desempate es tuyo: ¿fuerza o paciencia?",
+  "datos": [
+    {"afirmacion": "El canguro rojo macho puede ser el doble de grande que la hembra.", "fuentes": ["https://australian.museum/learn/animals/mammals/red-kangaroo/", "https://resourcelibrary.clevelandmetroparks.com/animals/202"], "verificado": true, "nota": "Australian Museum: hembra hasta 39 kg, macho hasta 92 kg (aprox. el doble); Cleveland Metroparks: machos maduros pueden ser el doble de grandes que las hembras."},
+    {"afirmacion": "La cría del canguro rojo abandona la bolsa de forma permanente a los 235 días aproximadamente (casi ocho meses).", "fuentes": ["https://australian.museum/learn/animals/mammals/red-kangaroo/", "https://resourcelibrary.clevelandmetroparks.com/animals/202"], "verificado": true, "nota": "Australian Museum: 235 días; Cleveland Metroparks: unos 240 días en la bolsa."}
+  ],
+  "planos": [
+    {"clave": "pexels:40176089", "desde": 0.0, "hasta": 5.0, "nota": "hembra erguida con la cría asomando de la bolsa, esp 7"},
+    {"clave": "pixabay:181314", "desde": 0.0, "hasta": 5.0, "nota": "cría asomando de la bolsa"},
+    {"clave": "pexels:40176089", "desde": 6.0, "hasta": 11.5, "nota": "cría mirando al exterior, otro tramo"},
+    {"clave": "pixabay:181314", "desde": 10.0, "hasta": 15.0, "nota": "cría en la bolsa, otro tramo"}
+  ],
+  "titulo": "Canguro macho contra hembra: ¿quién gana? 🦘",
+  "descripcion": "El canguro rojo macho puede ser el doble de grande que la hembra, pero ella lleva a su cría en la bolsa unos 235 días hasta que sale para siempre. ¿Fuerza o paciencia? Fuentes: Australian Museum y Cleveland Metroparks.\n\n#canguro #canguroRojo #cría #animales #curiosidades #fauna",
+  "etiquetas": ["canguro", "canguro rojo", "cría", "animales", "curiosidades"]
+}
