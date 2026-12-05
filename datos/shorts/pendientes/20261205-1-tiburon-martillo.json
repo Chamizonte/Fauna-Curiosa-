@@ -1,0 +1,24 @@
+{
+  "id": "20261205-1-tiburon-martillo",
+  "formato": "momento",
+  "animal": "tiburón martillo",
+  "gancho_pantalla": "¿Sabías que esa cabeza es un detector?",
+  "texto_tarjeta": "Su cabeza de martillo es un **detector**: barre una zona más ancha y capta las señales **eléctricas** de presas escondidas en el fondo.",
+  "datos": [
+    {
+      "afirmacion": "La cabeza ensanchada (cefalofoil) del tiburón martillo es mejor detector electrosensorial de presas ocultas que una cabeza convencional: barre un área amplia sin perder sensibilidad.",
+      "fuentes": [
+        "https://sicb.org/?p=35160",
+        "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/sphyrna-lewini/"
+      ],
+      "verificado": true,
+      "nota": "Estudio de Kajiura (resumen SICB) comparando martillos juveniles con tiburones trozo; Florida Museum dice que la cabeza sirve para detectar presas ocultas. Se formula sin cifras ni especie concreta para ser prudentes."
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:27141937", "desde": 0.0, "hasta": 8.0, "nota": "Único clip de esp 6 sin short: martillo visto desde el aire, la cabeza se ve claramente"}
+  ],
+  "titulo": "El Tiburón Martillo Y Su Cabeza Detectora De Presas 🦈",
+  "descripcion": "La cabeza en forma de martillo del tiburón martillo no es un adorno: según estudios con tiburones martillo juveniles, funciona como un detector más eficaz de las señales eléctricas de presas escondidas que una cabeza normal, porque barre una zona más amplia. En pocas palabras: su cabeza es un radar. #tiburónmartillo #tiburones #animales #fauna #curiosidades #océano #shorts",
+  "etiquetas": ["tiburón martillo", "tiburones", "animales", "curiosidades", "océano"]
+}
