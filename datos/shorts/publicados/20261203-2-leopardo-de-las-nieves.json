@@ -1,0 +1,44 @@
+{
+  "id": "20261203-2-leopardo-de-las-nieves",
+  "formato": "momento",
+  "animal": "leopardo de las nieves",
+  "gancho_pantalla": "¿Sabías que no rugen?",
+  "texto_tarjeta": "Los leopardos de las nieves **no pueden rugir** como un león o un tigre. Se saludan con un **resoplido** suave, el «chuff», y también ronronean, maúllan o gruñen.",
+  "datos": [
+    {
+      "afirmacion": "El leopardo de las nieves no puede rugir por la fisiología de su garganta; emite un resoplido suave y no agresivo llamado «chuff», además de maullidos, gruñidos y sonidos parecidos al ronroneo.",
+      "fuentes": [
+        "https://snowleopard.org/snow-leopard-facts/behavior/",
+        "https://panthera.org/blog-post/which-big-cats-purr"
+      ],
+      "verificado": true,
+      "nota": "No se explica la causa anatómica exacta porque las fuentes difieren (hioides/laringe)."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pixabay:150376",
+      "desde": 1.0,
+      "hasta": 9.0,
+      "nota": "dos leopardos de las nieves se frotan y acicalan, esp 7"
+    }
+  ],
+  "titulo": "El Leopardo De Las Nieves Que No Sabe Rugir 🐆",
+  "descripcion": "Aunque pertenece al grupo de los grandes felinos, el leopardo de las nieves no puede rugir: la fisiología de su garganta no se lo permite. Para comunicarse usa un resoplido suave y amistoso llamado «chuff», y también maúlla, gruñe y emite sonidos parecidos al ronroneo. En pocas palabras: un gran felino que no ruge, resopla. #leopardodelasnieves #felinos #animales #curiosidades #fauna #montaña #shorts",
+  "etiquetas": [
+    "leopardo de las nieves",
+    "felinos",
+    "animales",
+    "curiosidades",
+    "rugido",
+    "fauna"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=4cqq6U24Xvk",
+    "fecha": "2026-12-06T08:00Z",
+    "subido": "2026-12-05T08:52Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
+}
