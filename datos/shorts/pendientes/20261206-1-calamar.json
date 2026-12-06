@@ -1,0 +1,31 @@
+{
+  "id": "20261206-1-calamar",
+  "formato": "momento",
+  "animal": "calamar",
+  "gancho_pantalla": "¿Sabías que tiene tres corazones?",
+  "texto_tarjeta": "Este calamar tiene **tres corazones** y su sangre es **azul**: dos corazones llevan la sangre a las branquias y el tercero la reparte por el cuerpo.",
+  "datos": [
+    {
+      "afirmacion": "Los calamares tienen tres corazones: dos branquiales (a las branquias) y uno sistémico (al resto del cuerpo).",
+      "fuentes": [
+        "https://www.tepapa.govt.nz/discover-collections/read-watch-play/colossal-squid/anatomy-colossal-squid/organs-colossal-squid",
+        "https://www.britannica.com/animal/cephalopod/Form-and-function"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Su sangre es azul porque usa hemocianina, una proteína con cobre, en vez de hemoglobina con hierro.",
+      "fuentes": [
+        "https://www.tepapa.govt.nz/discover-collections/read-watch-play/colossal-squid/anatomy-colossal-squid/organs-colossal-squid",
+        "https://www.nationalgeographic.com/animals/article/animal-blood-comes-in-a-rainbow-of-colors"
+      ],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:34310796", "desde": 0.0, "hasta": 8.0, "nota": "Único plano: el calamar nadando cerca del fondo; el cartel no señala ninguna acción que no se vea."}
+  ],
+  "titulo": "El Calamar Que Tiene Tres Corazones Y Sangre Azul 💙",
+  "descripcion": "Los calamares tienen tres corazones: dos bombean la sangre hacia las branquias y el tercero la reparte por el resto del cuerpo. Su sangre es azul porque transporta el oxígeno con hemocianina, una proteína con cobre, en lugar de la hemoglobina con hierro que tenemos nosotros. En pocas palabras: tres corazones y sangre azul. #calamar #cefalopodos #animales #curiosidades #fauna #oceano #sangreazul",
+  "etiquetas": ["calamar", "tres corazones", "sangre azul", "cefalópodos", "animales", "curiosidades"]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "20261206-2-sepia",
+  "formato": "momento",
+  "animal": "sepia flamígera",
+  "gancho_pantalla": "Una sepia que camina",
+  "texto_tarjeta": "La sepia flamígera prefiere **caminar** por el fondo en vez de nadar, y mientras avanza muestra **colores** intensos y cambiantes.",
+  "datos": [
+    {
+      "afirmacion": "La sepia flamígera (Metasepia pfefferi) suele caminar por el fondo marino en lugar de nadar.",
+      "fuentes": [
+        "https://www.sciencefriday.com/articles/this-cuttlefish-dazzles/",
+        "https://oceana.org/marine-life/flamboyant-cuttlefish/"
+      ],
+      "verificado": true,
+      "nota": "Oceana dice que prefiere caminar por el fondo arenoso o fangoso; Science Friday dice que se arrastra por el fondo sobre cuatro apéndices. No se afirma nada sobre toxicidad (no confirmada)."
+    },
+    {
+      "afirmacion": "Esta especie muestra patrones de colores intensos y cambiantes.",
+      "fuentes": [
+        "https://www.sciencefriday.com/articles/this-cuttlefish-dazzles/",
+        "https://www.sciencenews.org/article/flamboyant-cuttlefish-video-mating-defense-camouflage"
+      ],
+      "verificado": true,
+      "nota": "Cartel redactado de forma prudente: describe el color y el caminar, sin atribuir intención ni veneno."
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:277224", "desde": 0.0, "hasta": 9.0, "nota": "La sepia avanzando por el lecho con colores púrpura y amarillo; coincide con 'caminar' y 'color'."}
+  ],
+  "titulo": "La Sepia Que Camina Por El Fondo Del Mar 🦑",
+  "descripcion": "La sepia flamígera (Metasepia pfefferi) prefiere caminar por el fondo marino en vez de nadar, y muestra patrones de color muy llamativos. Vive en aguas poco profundas del Indopacífico. En pocas palabras: una sepia que anda en vez de nadar. #sepia #sepiaflamigera #cefalopodos #animales #curiosidades #oceano #fauna",
+  "etiquetas": ["sepia", "sepia flamígera", "cefalópodos", "animales", "curiosidades", "océano"]
+}
