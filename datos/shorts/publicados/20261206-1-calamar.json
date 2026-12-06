@@ -23,9 +23,29 @@
     }
   ],
   "planos": [
-    {"clave": "pexels:34310796", "desde": 0.0, "hasta": 8.0, "nota": "Único plano: el calamar nadando cerca del fondo; el cartel no señala ninguna acción que no se vea."}
+    {
+      "clave": "pexels:34310796",
+      "desde": 0.0,
+      "hasta": 8.0,
+      "nota": "Único plano: el calamar nadando cerca del fondo; el cartel no señala ninguna acción que no se vea."
+    }
   ],
   "titulo": "El Calamar Que Tiene Tres Corazones Y Sangre Azul 💙",
   "descripcion": "Los calamares tienen tres corazones: dos bombean la sangre hacia las branquias y el tercero la reparte por el resto del cuerpo. Su sangre es azul porque transporta el oxígeno con hemocianina, una proteína con cobre, en lugar de la hemoglobina con hierro que tenemos nosotros. En pocas palabras: tres corazones y sangre azul. #calamar #cefalopodos #animales #curiosidades #fauna #oceano #sangreazul",
-  "etiquetas": ["calamar", "tres corazones", "sangre azul", "cefalópodos", "animales", "curiosidades"]
+  "etiquetas": [
+    "calamar",
+    "tres corazones",
+    "sangre azul",
+    "cefalópodos",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=ZCXdhsvy-Ck",
+    "fecha": "2026-12-07T12:00Z",
+    "subido": "2026-12-06T08:42Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
 }
