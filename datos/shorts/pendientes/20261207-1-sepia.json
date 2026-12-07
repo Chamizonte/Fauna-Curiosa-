@@ -1,0 +1,24 @@
+{
+  "id": "20261207-1-sepia",
+  "formato": "momento",
+  "animal": "sepia",
+  "gancho_pantalla": "¿Sabías que esta sepia camina?",
+  "texto_tarjeta": "La sepia flamígera **camina** por el fondo marino en lugar de nadar, mientras su piel se tiñe de **púrpura y amarillo** intensos.",
+  "datos": [
+    {
+      "afirmacion": "La sepia flamígera suele preferir caminar (arrastrarse) por el fondo marino arenoso o fangoso en lugar de nadar.",
+      "fuentes": [
+        "https://www.sciencefriday.com/articles/this-cuttlefish-dazzles/",
+        "https://oceana.org/?p=15934"
+      ],
+      "verificado": true,
+      "nota": "No se afirma que camine solo con los brazos ni se habla de toxicidad: las fuentes no coinciden en ello."
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:277224", "desde": 0.0, "hasta": 9.0, "nota": "Sepia flamígera avanzando por el lecho marino con colores púrpura y amarillo"}
+  ],
+  "titulo": "La Sepia Que Camina Por El Fondo Del Mar 🦑",
+  "descripcion": "La sepia flamígera no siempre nada: según Science Friday y Oceana, suele preferir caminar por el fondo marino arenoso o fangoso, mientras exhibe colores muy vivos. En pocas palabras: esta sepia camina en vez de nadar. #sepia #sepiaflamigera #cefalopodos #animales #fondomarino #curiosidades",
+  "etiquetas": ["sepia", "sepia flamígera", "cefalópodos", "animales", "curiosidades"]
+}
