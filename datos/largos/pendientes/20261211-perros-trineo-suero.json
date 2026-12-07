@@ -5,174 +5,1132 @@
   "plan_origen": "planes/04_perros_trineo.json",
   "titulo": "Perros de trineo: la carrera del suero que salvó Nome (1925)",
   "descripcion": "En enero de 1925, la difteria amenazaba a Nome, en Alaska, y la medicina estaba muy lejos. Veinte mushers y más de 150 perros se pasaron el suero a través de la ventisca. Esta es la historia real de la carrera del suero y del perro que más corrió, que no es el que sale en la estatua.",
-  "etiquetas": ["perros de trineo", "Balto", "Togo", "carrera del suero", "Nome 1925", "Alaska", "husky", "Iditarod", "Leonhard Seppala", "historia animal", "documental", "animales"],
-  "miniatura": {"texto": "EL OTRO HÉROE", "busqueda": "siberian husky close up snow", "animal": "perro de trineo"},
+  "etiquetas": [
+    "perros de trineo",
+    "Balto",
+    "Togo",
+    "carrera del suero",
+    "Nome 1925",
+    "Alaska",
+    "husky",
+    "Iditarod",
+    "Leonhard Seppala",
+    "historia animal",
+    "documental",
+    "animales"
+  ],
+  "miniatura": {
+    "texto": "EL OTRO HÉROE",
+    "busqueda": "siberian husky close up snow",
+    "animal": "perro de trineo"
+  },
   "capitulos": [
-    {"titulo": "Introducción", "escena": 0},
-    {"titulo": "Un pueblo sin medicina", "escena": 4},
-    {"titulo": "El relevo de los veinte equipos", "escena": 11},
-    {"titulo": "Togo y el mar helado", "escena": 19},
-    {"titulo": "Balto contra la ventisca", "escena": 27},
-    {"titulo": "El héroe equivocado", "escena": 35},
-    {"titulo": "Lo que quedó", "escena": 42}
+    {
+      "titulo": "Introducción",
+      "escena": 0
+    },
+    {
+      "titulo": "Un pueblo sin medicina",
+      "escena": 4
+    },
+    {
+      "titulo": "El relevo de los veinte equipos",
+      "escena": 11
+    },
+    {
+      "titulo": "Togo y el mar helado",
+      "escena": 19
+    },
+    {
+      "titulo": "Balto contra la ventisca",
+      "escena": 27
+    },
+    {
+      "titulo": "El héroe equivocado",
+      "escena": 35
+    },
+    {
+      "titulo": "Lo que quedó",
+      "escena": 42
+    }
   ],
   "escenas": [
-    {"narracion": "Mil ochenta y cinco kilómetros de nieve, hielo y ventisca. Eso recorrieron unos perros de trineo en cinco días y medio para salvar a un pueblo entero. ¿Cómo es posible?",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "valor": 1085, "unidad": "km", "texto": "de Nenana a Nome, en relevo y con ventisca"}}},
-    {"narracion": "Esta es la historia real de la carrera del suero de mil novecientos veinticinco. Y es también la historia de un perro que corrió más que ninguno y que casi nadie recuerda.",
-     "visual": {"tipo": "video", "busqueda": "sled dog team running snow", "describe": "un equipo de perros de trineo corriendo por la nieve", "animal": "perro de trineo", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "La carrera del suero, 1925", "subtitulo": "Alaska"}},
-    {"narracion": "Y te adelanto algo: el perro que todo el mundo conoce no es el que más kilómetros hizo. Quédate hasta el final y lo verás.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "¿Quién fue el verdadero héroe?", "subtitulo": "Pista: no es el de la estatua"}}},
-    {"narracion": "Para entenderlo, hay que viajar a enero de mil novecientos veinticinco, a un rincón helado del extremo oeste de Alaska.",
-     "visual": {"tipo": "video", "busqueda": "arctic snowy landscape", "describe": "un paisaje nevado e inmenso del Ártico", "animal": "", "cientifico": ""},
-     "respaldo": {"tipo": "titular", "texto": "Alaska, enero de 1925", "subtitulo": "Un rincón helado del mundo"}},
-    {"narracion": "Todo empieza en Nome, un pueblo de la costa oeste de Alaska, junto al mar de Bering. Muy lejos de cualquier gran hospital.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "mapa", "titulo": "Alaska, 1925", "puntos": [{"nombre": "Anchorage", "lat": 61.22, "lon": -149.9}, {"nombre": "Nenana", "lat": 64.56, "lon": -149.09}, {"nombre": "Nome", "lat": 64.5, "lon": -165.41}], "rutas": []}}},
-    {"narracion": "Allí viven unas mil cuatrocientas personas. Y de pronto, los niños empiezan a enfermar de difteria, una enfermedad muy contagiosa.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "valor": 1400, "unidad": "vecinos", "prefijo": "unos", "texto": "tenía Nome en enero de 1925"}}},
-    {"narracion": "El médico del pueblo, el doctor Curtis Welch, ordena una cuarentena. Pero sabe que no basta: hace falta antitoxina, y rápido.",
-     "visual": {"tipo": "video", "busqueda": "snowy alaska town winter", "describe": "un pueblo pequeño cubierto de nieve en invierno", "animal": "", "cientifico": ""},
-     "respaldo": {"tipo": "titular", "texto": "Cuarentena en Nome", "subtitulo": "El doctor Welch pide antitoxina"}},
-    {"narracion": "Y el suero que tenía el hospital estaba caducado. El último barco había llegado antes de que se helara el mar de Bering, y no traía antitoxina.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "lista", "titulo": "Lo que le faltaba a Nome", "puntos": ["Suero útil: el del hospital, caducado", "El último barco ya se había ido", "El mar de Bering, helado"]}}},
-    {"narracion": "Con el mar helado, tampoco podía llegar nada por barco. El suero más cercano estaba en Anchorage, y tenía que llegar como fuera.",
-     "visual": {"tipo": "video", "busqueda": "frozen sea ice winter", "describe": "mar cubierto de hielo en invierno", "animal": "", "cientifico": ""},
-     "respaldo": {"tipo": "titular", "texto": "El mar, helado", "subtitulo": "Ningún barco podía llegar"}},
-    {"narracion": "¿Y un avión? En mil novecientos veinticinco, los pilotos de Alaska apenas empezaban a probar si los motores aguantaban el frío extremo.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "¿Y por qué no un avión?", "subtitulo": "Volar en invierno era una apuesta"}}},
-    {"narracion": "Además, las cabinas eran abiertas, y los intentos de volar el suero fracasaron. Así que se eligió lo más antiguo de todo: perros de trineo.",
-     "visual": {"tipo": "video", "busqueda": "vintage biplane snow", "describe": "un avioncito antiguo de cabina abierta sobre la nieve", "animal": "", "cientifico": ""},
-     "respaldo": {"tipo": "titular", "texto": "Los aviones no podían", "subtitulo": "Se eligió el trineo"}},
-    {"narracion": "El suero viajó en tren desde Anchorage hasta Nenana, donde se acababan las vías. De ahí hasta Nome quedaban seiscientas setenta y cuatro millas, unos mil ochenta y cinco kilómetros.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "proceso", "titulo": "El plan", "pasos": ["En tren: de Anchorage a Nenana", "En trineo: de Nenana a Nome", "Veinte equipos se pasan el suero"]}}},
-    {"narracion": "En Nenana, un empleado del ferrocarril entregó el paquete, envuelto en lona, al primer musher de la carrera.",
-     "visual": {"tipo": "video", "busqueda": "vintage steam train snow", "describe": "un tren antiguo de vapor en la nieve", "animal": "", "cientifico": ""},
-     "respaldo": {"tipo": "titular", "texto": "Nenana, 27 de enero", "subtitulo": "Empieza el relevo"}},
-    {"narracion": "Ningún equipo podía correr tanto de golpe. Así que se organizó un relevo: veinte mushers, los conductores de trineo, pasándose el paquete de mano en mano.",
-     "visual": {"tipo": "video", "busqueda": "dog sled team running", "describe": "un trineo de perros corriendo por un camino nevado", "animal": "perro de trineo", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "cifra", "valor": 20, "unidad": "mushers", "texto": "se pasaron el suero en relevo"}},
-    {"narracion": "Más de ciento cincuenta perros tirarían de los trineos a lo largo de toda la ruta. Cada equipo correría su tramo y entregaría el suero al siguiente.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "valor": 150, "prefijo": "más de", "unidad": "perros", "texto": "tiraron de los trineos en el relevo"}}},
-    {"narracion": "El primero en salir, ya de noche, fue Wild Bill Shannon, con nueve perros. Tenía por delante cincuenta y dos millas, unos ochenta y cuatro kilómetros.",
-     "visual": {"tipo": "video", "busqueda": "musher sled dogs night", "describe": "un conductor de trineo con su equipo de perros de noche en la nieve", "animal": "perro de trineo", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "Wild Bill Shannon", "subtitulo": "El primer musher, con nueve perros"}},
-    {"narracion": "Los termómetros llegaron a marcar cerca de cincuenta grados bajo cero, y el viento lo empeoraba todavía más. Imagina conducir toda la noche así.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "valor": 50, "prefijo": "−", "unidad": "°C", "texto": "marcó el termómetro, casi, en el peor momento"}}},
-    {"narracion": "Aquel primer tramo salió caro: Shannon había empezado con nueve perros y terminó con seis.",
-     "visual": {"tipo": "video", "busqueda": "tired husky resting snow", "describe": "un husky cansado descansando sobre la nieve", "animal": "husky", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "cifra", "valor": 3, "unidad": "perros", "texto": "menos tenía Shannon al terminar su tramo"}},
-    {"narracion": "Un momento: dos palabras que vas a oír mucho. El musher es quien conduce el trineo. Y el perro guía es el que va en cabeza y marca el rumbo del equipo.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "lista", "titulo": "Dos palabras clave", "puntos": ["Musher: quien conduce el trineo", "Perro guía: va en cabeza y marca el rumbo", "Equipo: los perros que tiran del trineo"]}}},
-    {"narracion": "Mientras el suero avanzaba hacia el oeste, desde Nome salió a su encuentro Leonhard Seppala, uno de los mushers del relevo, con su perro guía, Togo.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "mapa", "titulo": "Seppala sale a buscar el suero", "puntos": [{"nombre": "Nome", "lat": 64.5, "lon": -165.41}, {"nombre": "Golovin", "lat": 64.54, "lon": -163.03}, {"nombre": "Shaktoolik", "lat": 64.36, "lon": -161.15}], "rutas": [[0, 1], [1, 2]]}}},
-    {"narracion": "Togo tenía doce años. Era el perro que guiaba el equipo de Seppala: iba el primero y decidía por dónde pasaban.",
-     "visual": {"tipo": "video", "busqueda": "siberian husky portrait snow", "describe": "un husky siberiano de cerca en la nieve", "animal": "husky siberiano", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "Togo", "subtitulo": "Doce años, perro guía de Seppala"}},
-    {"narracion": "Entre ida y vuelta, el equipo de Togo recorrió unos cuatrocientos veinte kilómetros. Fue el tramo más largo de todo el relevo, muy por encima del resto.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "valor": 420, "prefijo": "unos", "unidad": "km", "texto": "recorrió el equipo de Togo, más que ningún otro"}}},
-    {"narracion": "Para ahorrar tiempo, Seppala tomó un atajo por el mar de Norton, una enorme bahía del mar de Bering cubierta de hielo inestable.",
-     "visual": {"tipo": "video", "busqueda": "dog sled crossing frozen sea", "describe": "un trineo de perros cruzando hielo marino", "animal": "perro de trineo", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "El atajo del mar de Norton", "subtitulo": "Hielo inestable"}},
-    {"narracion": "Lo cruzó de noche, con el viento de cara y una sensación térmica de unos sesenta y cinco grados bajo cero. Si el hielo cedía, perros, trineo y hombre caerían al agua.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "lista", "titulo": "El mar de Norton", "puntos": ["Hielo inestable", "Viento de cara", "Sensación de −65 °C"]}}},
-    {"narracion": "Seppala confió en su perro guía, y Togo llevó al equipo sano y salvo hasta la costa. Había salido bien el tramo más peligroso de toda la carrera.",
-     "visual": {"tipo": "video", "busqueda": "lead sled dog running snow", "describe": "un perro guía corriendo delante de un equipo de trineo", "animal": "perro de trineo", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "Togo guió al equipo", "subtitulo": "Sano y salvo hasta la costa"}},
-    {"narracion": "Después de Seppala, el suero pasó por más manos. Equipo tras equipo, bajo la noche y la ventisca, cada musher hacía su parte y entregaba el paquete.",
-     "visual": {"tipo": "video", "busqueda": "huskies running snowstorm", "describe": "huskies corriendo tirando de un trineo bajo la nieve", "animal": "husky", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "Equipo tras equipo", "subtitulo": "El suero seguía avanzando"}},
-    {"narracion": "Nadie corrió tantos kilómetros como Togo. Y aun así, el nombre que dio la vuelta al mundo fue otro. ¿Cuál?",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "Nadie corrió más que Togo", "subtitulo": "Pero el mundo aplaudió a otro perro"}}},
-    {"narracion": "El suero llegó a manos de Gunnar Kaasen, que conducía los últimos kilómetros hasta Nome. Su perro guía era un husky negro llamado Balto.",
-     "visual": {"tipo": "video", "busqueda": "black husky portrait", "describe": "un husky negro de cerca", "animal": "husky", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "Gunnar Kaasen y Balto", "subtitulo": "Los últimos kilómetros hasta Nome"}},
-    {"narracion": "Kaasen salió con trece perros y más de ochenta kilómetros por delante, en plena ventisca.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "valor": 13, "unidad": "perros", "texto": "tiraban del trineo de Kaasen"}}},
-    {"narracion": "La tormenta era tan fuerte que el camino se perdía bajo la nieve, y Kaasen dependía de que Balto no se desviara.",
-     "visual": {"tipo": "video", "busqueda": "blizzard snow storm wind", "describe": "una ventisca con nieve arrastrada por el viento", "animal": "", "cientifico": ""},
-     "respaldo": {"tipo": "titular", "texto": "Ventisca", "subtitulo": "El camino se borraba"}},
-    {"narracion": "Entonces una ráfaga volcó el trineo, y el paquete con el suero salió despedido a la nieve, en plena oscuridad.",
-     "visual": {"tipo": "video", "busqueda": "sled overturned snow", "describe": "un trineo volcado en la nieve", "animal": "", "cientifico": ""},
-     "respaldo": {"tipo": "titular", "texto": "El trineo volcó", "subtitulo": "El suero, perdido en la nieve"}},
-    {"narracion": "Kaasen buscó a gatas, con las manos desnudas, hasta dar con el paquete. Siguió adelante, y en la madrugada del dos de febrero de mil novecientos veinticinco el trineo entró en Nome.",
-     "visual": {"tipo": "video", "busqueda": "hands digging in snow", "describe": "unas manos buscando en la nieve", "animal": "", "cientifico": ""},
-     "respaldo": {"tipo": "titular", "texto": "2 de febrero de 1925", "subtitulo": "El suero llega a Nome"}},
-    {"narracion": "Habían pasado cinco días y medio desde que el suero salió de Nenana. Veinte mushers y más de ciento cincuenta perros lo habían conseguido.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "valor": 5.5, "decimales": 1, "unidad": "días", "texto": "tardó el suero en llegar a Nome"}}},
-    {"narracion": "En Nome, el suero se descongeló y se aplicó a la población. Unas tres semanas después, se levantó la cuarentena. El esfuerzo había valido la pena.",
-     "visual": {"tipo": "video", "busqueda": "vaccine vial syringe", "describe": "un vial de medicina junto a una jeringuilla", "animal": "", "cientifico": ""},
-     "respaldo": {"tipo": "titular", "texto": "El suero llegó a tiempo", "subtitulo": "Y la cuarentena se levantó"}},
-    {"narracion": "Pero la carrera también costó vidas entre los perros. Varios murieron por el frío y el esfuerzo, y también hay que recordarlos.",
-     "visual": {"tipo": "video", "busqueda": "husky resting snow tired", "describe": "un husky descansando agotado sobre la nieve", "animal": "husky", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "También murieron perros", "subtitulo": "Por el frío y el esfuerzo"}},
-    {"narracion": "Y ahora viene la parte injusta. El mundo entero se enteró del relevo, y la prensa dio el mérito a un solo perro: el que cruzó la meta.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "linea_tiempo", "titulo": "Del relevo a la fama", "eventos": [{"fecha": "27 ene 1925", "texto": "Shannon sale de Nenana"}, {"fecha": "2 feb 1925", "texto": "Kaasen y Balto llegan a Nome"}, {"fecha": "Dic 1925", "texto": "Estatua de Balto en Central Park"}, {"fecha": "1929", "texto": "Muere Togo"}], "destacado": 1}}},
-    {"narracion": "Balto protagonizó una película y recorrió Estados Unidos en una gira de varios meses. El gran público conoció su cara y no la de Togo.",
-     "visual": {"tipo": "video", "busqueda": "black husky close up", "describe": "un husky negro de cerca mirando a cámara", "animal": "husky", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "Balto, estrella", "subtitulo": "Película y gira por Estados Unidos"}},
-    {"narracion": "En diciembre de mil novecientos veinticinco se inauguró su estatua de bronce en Central Park, en Nueva York, donde sigue hoy.",
-     "visual": {"tipo": "video", "busqueda": "bronze dog statue park", "describe": "una estatua de bronce de un perro en un parque", "animal": "", "cientifico": ""},
-     "respaldo": {"tipo": "titular", "texto": "Central Park, 1925", "subtitulo": "La estatua de Balto"}},
-    {"narracion": "Seppala veía cómo el perro que había hecho el tramo más largo y más duro quedaba en un segundo plano. Y lo vivió con amargura.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "Togo, a la sombra", "subtitulo": "Seppala lo vivió con amargura"}}},
-    {"narracion": "Y había otro detalle curioso: Balto era un perro de carga al que se consideraba demasiado lento para competir. Kaasen lo eligió de guía, y la elección sorprendió.",
-     "visual": {"tipo": "video", "busqueda": "husky pulling sled snow", "describe": "un husky tirando de un trineo cargado en la nieve", "animal": "husky", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "Un perro de carga", "subtitulo": "Una elección que sorprendió"}},
-    {"narracion": "Comparemos: el primer tramo, ochenta y cuatro kilómetros. El último, con Balto, más de ochenta. Y el del equipo de Togo, cuatrocientos veinte.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "comparativa", "titulo": "Kilómetros recorridos", "unidad": "km", "items": [{"nombre": "Shannon (primer tramo)", "valor": 84}, {"nombre": "Balto (último tramo)", "valor": 85}, {"nombre": "Togo (equipo de Seppala)", "valor": 420}]}}},
-    {"narracion": "Aun así, Togo y Seppala recibieron mucha menos atención que Balto y Kaasen. Pero la historia, con el tiempo, fue poniendo cada cosa en su sitio.",
-     "visual": {"tipo": "video", "busqueda": "siberian husky running snow", "describe": "un husky siberiano corriendo por la nieve", "animal": "husky siberiano", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "Menos atención", "subtitulo": "Togo y Seppala"}},
-    {"narracion": "Togo murió en mil novecientos veintinueve, con dieciséis años.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "valor": 16, "unidad": "años", "texto": "tenía Togo cuando murió, en 1929"}}},
-    {"narracion": "Hoy su cuerpo conservado se exhibe en la sede de la carrera Iditarod, en Wasilla, Alaska.",
-     "visual": {"tipo": "video", "busqueda": "old husky resting", "describe": "un husky mayor descansando tranquilo", "animal": "husky", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "Togo, en Wasilla", "subtitulo": "Sede de la Iditarod"}},
-    {"narracion": "Balto acabó sus días en Cleveland, y su cuerpo conservado se expone allí, en el Museo de Historia Natural.",
-     "visual": {"tipo": "video", "busqueda": "natural history museum exhibit", "describe": "una sala de museo de historia natural con animales disecados", "animal": "", "cientifico": ""},
-     "respaldo": {"tipo": "titular", "texto": "Balto, en Cleveland", "subtitulo": "Museo de Historia Natural"}},
-    {"narracion": "Y cada marzo, desde mil novecientos setenta y tres, la carrera de trineos Iditarod une Anchorage con Nome por rutas que en parte ya recorrieron aquellos equipos.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "lista", "titulo": "La Iditarod", "puntos": ["Desde 1973", "Cada marzo", "De Anchorage a Nome", "Sigue parte de las rutas de 1925"]}}},
-    {"narracion": "Hoy los perros de trineo corren por deporte. En mil novecientos veinticinco corrieron porque no había otra manera de llegar a tiempo.",
-     "visual": {"tipo": "video", "busqueda": "sled dog race snow", "describe": "una carrera de perros de trineo en la nieve", "animal": "perro de trineo", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "Corrieron porque no había otra manera", "subtitulo": "Alaska, 1925"}},
-    {"narracion": "Y la carrera no la ganaron un solo perro ni un solo hombre. Fueron veinte equipos, y muchos de sus conductores eran indígenas de Alaska.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "lista", "titulo": "Un relevo de muchos", "puntos": ["20 mushers", "Más de 150 perros", "Muchos mushers eran indígenas de Alaska"]}}},
-    {"narracion": "Así que, ¿quién fue el héroe? Los veinte mushers y los más de ciento cincuenta perros que se pasaron el suero a través de la ventisca.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "El héroe fue el relevo entero", "subtitulo": "Con Togo y Balto a la cabeza"}}},
-    {"narracion": "Con un perro guía de doce años que cruzó el mar helado, y con otro que guió el último tramo en medio de la ventisca.",
-     "visual": {"tipo": "video", "busqueda": "huskies running snow night", "describe": "un equipo de huskies corriendo de noche por la nieve", "animal": "husky", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "Togo y Balto", "subtitulo": "Dos perros guía, un pueblo salvado"}},
-    {"narracion": "Si te ha gustado esta historia, suscríbete: en el canal hay más relatos de animales que cambiaron la historia, como los elefantes de guerra y los gatos a lo largo de los siglos.",
-     "visual": {"tipo": "video", "busqueda": "husky looking at camera snow", "describe": "un husky mirando a cámara en la nieve", "animal": "husky", "cientifico": "Canis lupus familiaris"},
-     "respaldo": {"tipo": "titular", "texto": "Curiosa Fauna", "subtitulo": "Animales que cambiaron la historia"}}
+    {
+      "narracion": "Mil ochenta y cinco kilómetros de nieve, hielo y ventisca. Eso recorrieron unos perros de trineo en cinco días y medio para salvar a un pueblo entero. ¿Cómo es posible?",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": 1085,
+          "unidad": "km",
+          "texto": "de Nenana a Nome, en relevo y con ventisca"
+        }
+      }
+    },
+    {
+      "narracion": "Esta es la historia real de la carrera del suero de mil novecientos veinticinco. Y es también la historia de un perro que corrió más que ninguno y que casi nadie recuerda.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "sled dog team running snow",
+        "describe": "un equipo de perros de trineo corriendo por la nieve",
+        "animal": "perro de trineo",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "La carrera del suero, 1925",
+        "subtitulo": "Alaska"
+      },
+      "sin_material": true
+    },
+    {
+      "narracion": "Y te adelanto algo: el perro que todo el mundo conoce no es el que más kilómetros hizo. Quédate hasta el final y lo verás.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "¿Quién fue el verdadero héroe?",
+          "subtitulo": "Pista: no es el de la estatua"
+        }
+      }
+    },
+    {
+      "narracion": "Para entenderlo, hay que viajar a enero de mil novecientos veinticinco, a un rincón helado del extremo oeste de Alaska.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "arctic snowy landscape",
+        "describe": "un paisaje nevado e inmenso del Ártico",
+        "animal": "",
+        "cientifico": ""
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Alaska, enero de 1925",
+        "subtitulo": "Un rincón helado del mundo"
+      },
+      "planos": [
+        {
+          "clave": "pexels:6878243",
+          "url": "https://videos.pexels.com/video-files/6878243/6878243-hd_1920_1080_30fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Yaroslav Shuraev en Pexels (https://www.pexels.com/video/an-aerial-footage-of-a-snow-covered-landscape-6878243/)",
+          "desde": 0.0,
+          "hasta": 11.24,
+          "duracion_clip": 11.0,
+          "posicion_x": 0.5,
+          "descripcion": "Vista panorámica de un vasto paisaje nevado con un cuerpo de agua parcialmente congelado y colinas al fondo durante el atardecer.",
+          "encaja": 9
+        }
+      ]
+    },
+    {
+      "narracion": "Todo empieza en Nome, un pueblo de la costa oeste de Alaska, junto al mar de Bering. Muy lejos de cualquier gran hospital.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "mapa",
+          "titulo": "Alaska, 1925",
+          "puntos": [
+            {
+              "nombre": "Anchorage",
+              "lat": 61.22,
+              "lon": -149.9
+            },
+            {
+              "nombre": "Nenana",
+              "lat": 64.56,
+              "lon": -149.09
+            },
+            {
+              "nombre": "Nome",
+              "lat": 64.5,
+              "lon": -165.41
+            }
+          ],
+          "rutas": []
+        }
+      }
+    },
+    {
+      "narracion": "Allí viven unas mil cuatrocientas personas. Y de pronto, los niños empiezan a enfermar de difteria, una enfermedad muy contagiosa.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": 1400,
+          "unidad": "vecinos",
+          "prefijo": "unos",
+          "texto": "tenía Nome en enero de 1925"
+        }
+      }
+    },
+    {
+      "narracion": "El médico del pueblo, el doctor Curtis Welch, ordena una cuarentena. Pero sabe que no basta: hace falta antitoxina, y rápido.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "snowy alaska town winter",
+        "describe": "un pueblo pequeño cubierto de nieve en invierno",
+        "animal": "",
+        "cientifico": ""
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Cuarentena en Nome",
+        "subtitulo": "El doctor Welch pide antitoxina"
+      },
+      "planos": [
+        {
+          "clave": "pexels:14460998",
+          "url": "https://videos.pexels.com/video-files/14460998/14460998-hd_1920_1080_30fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de 光曦 刘 en Pexels (https://www.pexels.com/video/town-in-mountains-in-winter-14460998/)",
+          "desde": 0.0,
+          "hasta": 32.3,
+          "duracion_clip": 32.0,
+          "posicion_x": 0.5,
+          "descripcion": "Vista aérea panorámica de un pueblo de montaña completamente cubierto por un manto de nieve en invierno.",
+          "encaja": 10
+        }
+      ]
+    },
+    {
+      "narracion": "Y el suero que tenía el hospital estaba caducado. El último barco había llegado antes de que se helara el mar de Bering, y no traía antitoxina.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "lista",
+          "titulo": "Lo que le faltaba a Nome",
+          "puntos": [
+            "Suero útil: el del hospital, caducado",
+            "El último barco ya se había ido",
+            "El mar de Bering, helado"
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "Con el mar helado, tampoco podía llegar nada por barco. El suero más cercano estaba en Anchorage, y tenía que llegar como fuera.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "frozen sea ice winter",
+        "describe": "mar cubierto de hielo en invierno",
+        "animal": "",
+        "cientifico": ""
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "El mar, helado",
+        "subtitulo": "Ningún barco podía llegar"
+      },
+      "planos": [
+        {
+          "clave": "pexels:10181302",
+          "url": "https://videos.pexels.com/video-files/10181302/10181302-hd_1920_1080_30fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de dabatepatvideos en Pexels (https://www.pexels.com/video/wood-covered-with-snow-in-the-beach-10181302/)",
+          "desde": 0.0,
+          "hasta": 12.78,
+          "duracion_clip": 13.0,
+          "posicion_x": 0.5,
+          "descripcion": "Un trozo de madera cubierto de nieve y hielo en una playa durante el invierno.",
+          "encaja": 7
+        }
+      ]
+    },
+    {
+      "narracion": "¿Y un avión? En mil novecientos veinticinco, los pilotos de Alaska apenas empezaban a probar si los motores aguantaban el frío extremo.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "¿Y por qué no un avión?",
+          "subtitulo": "Volar en invierno era una apuesta"
+        }
+      }
+    },
+    {
+      "narracion": "Además, las cabinas eran abiertas, y los intentos de volar el suero fracasaron. Así que se eligió lo más antiguo de todo: perros de trineo.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "vintage biplane snow",
+        "describe": "un avioncito antiguo de cabina abierta sobre la nieve",
+        "animal": "",
+        "cientifico": ""
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Los aviones no podían",
+        "subtitulo": "Se eligió el trineo"
+      },
+      "sin_material": true
+    },
+    {
+      "narracion": "El suero viajó en tren desde Anchorage hasta Nenana, donde se acababan las vías. De ahí hasta Nome quedaban seiscientas setenta y cuatro millas, unos mil ochenta y cinco kilómetros.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "proceso",
+          "titulo": "El plan",
+          "pasos": [
+            "En tren: de Anchorage a Nenana",
+            "En trineo: de Nenana a Nome",
+            "Veinte equipos se pasan el suero"
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "En Nenana, un empleado del ferrocarril entregó el paquete, envuelto en lona, al primer musher de la carrera.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "vintage steam train snow",
+        "describe": "un tren antiguo de vapor en la nieve",
+        "animal": "",
+        "cientifico": ""
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Nenana, 27 de enero",
+        "subtitulo": "Empieza el relevo"
+      },
+      "planos": [
+        {
+          "clave": "pexels:36253291",
+          "url": "https://videos.pexels.com/video-files/36253291/15374407_1920_1080_25fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Wolfgang Weiser en Pexels (https://www.pexels.com/video/historic-steam-train-in-snowy-landscape-36253291/)",
+          "desde": 0.0,
+          "hasta": 16.72,
+          "duracion_clip": 16.0,
+          "posicion_x": 0.5,
+          "descripcion": "Un tren antiguo de vapor circula por vías rodeadas de un paisaje nevado bajo un cielo azul despejado.",
+          "encaja": 10
+        }
+      ]
+    },
+    {
+      "narracion": "Ningún equipo podía correr tanto de golpe. Así que se organizó un relevo: veinte mushers, los conductores de trineo, pasándose el paquete de mano en mano.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "dog sled team running",
+        "describe": "un trineo de perros corriendo por un camino nevado",
+        "animal": "perro de trineo",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "cifra",
+        "valor": 20,
+        "unidad": "mushers",
+        "texto": "se pasaron el suero en relevo"
+      },
+      "sin_material": true
+    },
+    {
+      "narracion": "Más de ciento cincuenta perros tirarían de los trineos a lo largo de toda la ruta. Cada equipo correría su tramo y entregaría el suero al siguiente.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": 150,
+          "prefijo": "más de",
+          "unidad": "perros",
+          "texto": "tiraron de los trineos en el relevo"
+        }
+      }
+    },
+    {
+      "narracion": "El primero en salir, ya de noche, fue Wild Bill Shannon, con nueve perros. Tenía por delante cincuenta y dos millas, unos ochenta y cuatro kilómetros.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "musher sled dogs night",
+        "describe": "un conductor de trineo con su equipo de perros de noche en la nieve",
+        "animal": "perro de trineo",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Wild Bill Shannon",
+        "subtitulo": "El primer musher, con nueve perros"
+      },
+      "sin_material": true
+    },
+    {
+      "narracion": "Los termómetros llegaron a marcar cerca de cincuenta grados bajo cero, y el viento lo empeoraba todavía más. Imagina conducir toda la noche así.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": 50,
+          "prefijo": "−",
+          "unidad": "°C",
+          "texto": "marcó el termómetro, casi, en el peor momento"
+        }
+      }
+    },
+    {
+      "narracion": "Aquel primer tramo salió caro: Shannon había empezado con nueve perros y terminó con seis.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "tired husky resting snow",
+        "describe": "un husky cansado descansando sobre la nieve",
+        "animal": "husky",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "cifra",
+        "valor": 3,
+        "unidad": "perros",
+        "texto": "menos tenía Shannon al terminar su tramo"
+      },
+      "sin_material": true
+    },
+    {
+      "narracion": "Un momento: dos palabras que vas a oír mucho. El musher es quien conduce el trineo. Y el perro guía es el que va en cabeza y marca el rumbo del equipo.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "lista",
+          "titulo": "Dos palabras clave",
+          "puntos": [
+            "Musher: quien conduce el trineo",
+            "Perro guía: va en cabeza y marca el rumbo",
+            "Equipo: los perros que tiran del trineo"
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "Mientras el suero avanzaba hacia el oeste, desde Nome salió a su encuentro Leonhard Seppala, uno de los mushers del relevo, con su perro guía, Togo.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "mapa",
+          "titulo": "Seppala sale a buscar el suero",
+          "puntos": [
+            {
+              "nombre": "Nome",
+              "lat": 64.5,
+              "lon": -165.41
+            },
+            {
+              "nombre": "Golovin",
+              "lat": 64.54,
+              "lon": -163.03
+            },
+            {
+              "nombre": "Shaktoolik",
+              "lat": 64.36,
+              "lon": -161.15
+            }
+          ],
+          "rutas": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "Togo tenía doce años. Era el perro que guiaba el equipo de Seppala: iba el primero y decidía por dónde pasaban.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "siberian husky portrait snow",
+        "describe": "un husky siberiano de cerca en la nieve",
+        "animal": "husky siberiano",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Togo",
+        "subtitulo": "Doce años, perro guía de Seppala"
+      },
+      "sin_material": true
+    },
+    {
+      "narracion": "Entre ida y vuelta, el equipo de Togo recorrió unos cuatrocientos veinte kilómetros. Fue el tramo más largo de todo el relevo, muy por encima del resto.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": 420,
+          "prefijo": "unos",
+          "unidad": "km",
+          "texto": "recorrió el equipo de Togo, más que ningún otro"
+        }
+      }
+    },
+    {
+      "narracion": "Para ahorrar tiempo, Seppala tomó un atajo por el mar de Norton, una enorme bahía del mar de Bering cubierta de hielo inestable.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "dog sled crossing frozen sea",
+        "describe": "un trineo de perros cruzando hielo marino",
+        "animal": "perro de trineo",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "El atajo del mar de Norton",
+        "subtitulo": "Hielo inestable"
+      },
+      "planos": [
+        {
+          "clave": "pexels:11516995",
+          "url": "https://videos.pexels.com/video-files/11516995/11516995-hd_1920_1080_24fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Serg Alesenko en Pexels (https://www.pexels.com/video/aerial-footage-of-a-dog-sled-in-a-snow-field-11516995/)",
+          "desde": 0.0,
+          "hasta": 17.38,
+          "duracion_clip": 17.0,
+          "posicion_x": 0.5,
+          "descripcion": "Vista aérea cenital de un trineo de perros desplazándose sobre un campo nevado con múltiples huellas.",
+          "encaja": 8
+        }
+      ]
+    },
+    {
+      "narracion": "Lo cruzó de noche, con el viento de cara y una sensación térmica de unos sesenta y cinco grados bajo cero. Si el hielo cedía, perros, trineo y hombre caerían al agua.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "lista",
+          "titulo": "El mar de Norton",
+          "puntos": [
+            "Hielo inestable",
+            "Viento de cara",
+            "Sensación de −65 °C"
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "Seppala confió en su perro guía, y Togo llevó al equipo sano y salvo hasta la costa. Había salido bien el tramo más peligroso de toda la carrera.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "lead sled dog running snow",
+        "describe": "un perro guía corriendo delante de un equipo de trineo",
+        "animal": "perro de trineo",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Togo guió al equipo",
+        "subtitulo": "Sano y salvo hasta la costa"
+      },
+      "sin_material": true
+    },
+    {
+      "narracion": "Después de Seppala, el suero pasó por más manos. Equipo tras equipo, bajo la noche y la ventisca, cada musher hacía su parte y entregaba el paquete.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "huskies running snowstorm",
+        "describe": "huskies corriendo tirando de un trineo bajo la nieve",
+        "animal": "husky",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Equipo tras equipo",
+        "subtitulo": "El suero seguía avanzando"
+      }
+    },
+    {
+      "narracion": "Nadie corrió tantos kilómetros como Togo. Y aun así, el nombre que dio la vuelta al mundo fue otro. ¿Cuál?",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "Nadie corrió más que Togo",
+          "subtitulo": "Pero el mundo aplaudió a otro perro"
+        }
+      }
+    },
+    {
+      "narracion": "El suero llegó a manos de Gunnar Kaasen, que conducía los últimos kilómetros hasta Nome. Su perro guía era un husky negro llamado Balto.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "black husky portrait",
+        "describe": "un husky negro de cerca",
+        "animal": "husky",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Gunnar Kaasen y Balto",
+        "subtitulo": "Los últimos kilómetros hasta Nome"
+      }
+    },
+    {
+      "narracion": "Kaasen salió con trece perros y más de ochenta kilómetros por delante, en plena ventisca.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": 13,
+          "unidad": "perros",
+          "texto": "tiraban del trineo de Kaasen"
+        }
+      }
+    },
+    {
+      "narracion": "La tormenta era tan fuerte que el camino se perdía bajo la nieve, y Kaasen dependía de que Balto no se desviara.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "blizzard snow storm wind",
+        "describe": "una ventisca con nieve arrastrada por el viento",
+        "animal": "",
+        "cientifico": ""
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Ventisca",
+        "subtitulo": "El camino se borraba"
+      }
+    },
+    {
+      "narracion": "Entonces una ráfaga volcó el trineo, y el paquete con el suero salió despedido a la nieve, en plena oscuridad.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "sled overturned snow",
+        "describe": "un trineo volcado en la nieve",
+        "animal": "",
+        "cientifico": ""
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "El trineo volcó",
+        "subtitulo": "El suero, perdido en la nieve"
+      }
+    },
+    {
+      "narracion": "Kaasen buscó a gatas, con las manos desnudas, hasta dar con el paquete. Siguió adelante, y en la madrugada del dos de febrero de mil novecientos veinticinco el trineo entró en Nome.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "hands digging in snow",
+        "describe": "unas manos buscando en la nieve",
+        "animal": "",
+        "cientifico": ""
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "2 de febrero de 1925",
+        "subtitulo": "El suero llega a Nome"
+      }
+    },
+    {
+      "narracion": "Habían pasado cinco días y medio desde que el suero salió de Nenana. Veinte mushers y más de ciento cincuenta perros lo habían conseguido.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": 5.5,
+          "decimales": 1,
+          "unidad": "días",
+          "texto": "tardó el suero en llegar a Nome"
+        }
+      }
+    },
+    {
+      "narracion": "En Nome, el suero se descongeló y se aplicó a la población. Unas tres semanas después, se levantó la cuarentena. El esfuerzo había valido la pena.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "vaccine vial syringe",
+        "describe": "un vial de medicina junto a una jeringuilla",
+        "animal": "",
+        "cientifico": ""
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "El suero llegó a tiempo",
+        "subtitulo": "Y la cuarentena se levantó"
+      }
+    },
+    {
+      "narracion": "Pero la carrera también costó vidas entre los perros. Varios murieron por el frío y el esfuerzo, y también hay que recordarlos.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "husky resting snow tired",
+        "describe": "un husky descansando agotado sobre la nieve",
+        "animal": "husky",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "También murieron perros",
+        "subtitulo": "Por el frío y el esfuerzo"
+      }
+    },
+    {
+      "narracion": "Y ahora viene la parte injusta. El mundo entero se enteró del relevo, y la prensa dio el mérito a un solo perro: el que cruzó la meta.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "linea_tiempo",
+          "titulo": "Del relevo a la fama",
+          "eventos": [
+            {
+              "fecha": "27 ene 1925",
+              "texto": "Shannon sale de Nenana"
+            },
+            {
+              "fecha": "2 feb 1925",
+              "texto": "Kaasen y Balto llegan a Nome"
+            },
+            {
+              "fecha": "Dic 1925",
+              "texto": "Estatua de Balto en Central Park"
+            },
+            {
+              "fecha": "1929",
+              "texto": "Muere Togo"
+            }
+          ],
+          "destacado": 1
+        }
+      }
+    },
+    {
+      "narracion": "Balto protagonizó una película y recorrió Estados Unidos en una gira de varios meses. El gran público conoció su cara y no la de Togo.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "black husky close up",
+        "describe": "un husky negro de cerca mirando a cámara",
+        "animal": "husky",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Balto, estrella",
+        "subtitulo": "Película y gira por Estados Unidos"
+      }
+    },
+    {
+      "narracion": "En diciembre de mil novecientos veinticinco se inauguró su estatua de bronce en Central Park, en Nueva York, donde sigue hoy.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "bronze dog statue park",
+        "describe": "una estatua de bronce de un perro en un parque",
+        "animal": "",
+        "cientifico": ""
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Central Park, 1925",
+        "subtitulo": "La estatua de Balto"
+      }
+    },
+    {
+      "narracion": "Seppala veía cómo el perro que había hecho el tramo más largo y más duro quedaba en un segundo plano. Y lo vivió con amargura.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "Togo, a la sombra",
+          "subtitulo": "Seppala lo vivió con amargura"
+        }
+      }
+    },
+    {
+      "narracion": "Y había otro detalle curioso: Balto era un perro de carga al que se consideraba demasiado lento para competir. Kaasen lo eligió de guía, y la elección sorprendió.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "husky pulling sled snow",
+        "describe": "un husky tirando de un trineo cargado en la nieve",
+        "animal": "husky",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Un perro de carga",
+        "subtitulo": "Una elección que sorprendió"
+      }
+    },
+    {
+      "narracion": "Comparemos: el primer tramo, ochenta y cuatro kilómetros. El último, con Balto, más de ochenta. Y el del equipo de Togo, cuatrocientos veinte.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "comparativa",
+          "titulo": "Kilómetros recorridos",
+          "unidad": "km",
+          "items": [
+            {
+              "nombre": "Shannon (primer tramo)",
+              "valor": 84
+            },
+            {
+              "nombre": "Balto (último tramo)",
+              "valor": 85
+            },
+            {
+              "nombre": "Togo (equipo de Seppala)",
+              "valor": 420
+            }
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "Aun así, Togo y Seppala recibieron mucha menos atención que Balto y Kaasen. Pero la historia, con el tiempo, fue poniendo cada cosa en su sitio.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "siberian husky running snow",
+        "describe": "un husky siberiano corriendo por la nieve",
+        "animal": "husky siberiano",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Menos atención",
+        "subtitulo": "Togo y Seppala"
+      }
+    },
+    {
+      "narracion": "Togo murió en mil novecientos veintinueve, con dieciséis años.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "valor": 16,
+          "unidad": "años",
+          "texto": "tenía Togo cuando murió, en 1929"
+        }
+      }
+    },
+    {
+      "narracion": "Hoy su cuerpo conservado se exhibe en la sede de la carrera Iditarod, en Wasilla, Alaska.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "old husky resting",
+        "describe": "un husky mayor descansando tranquilo",
+        "animal": "husky",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Togo, en Wasilla",
+        "subtitulo": "Sede de la Iditarod"
+      }
+    },
+    {
+      "narracion": "Balto acabó sus días en Cleveland, y su cuerpo conservado se expone allí, en el Museo de Historia Natural.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "natural history museum exhibit",
+        "describe": "una sala de museo de historia natural con animales disecados",
+        "animal": "",
+        "cientifico": ""
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Balto, en Cleveland",
+        "subtitulo": "Museo de Historia Natural"
+      }
+    },
+    {
+      "narracion": "Y cada marzo, desde mil novecientos setenta y tres, la carrera de trineos Iditarod une Anchorage con Nome por rutas que en parte ya recorrieron aquellos equipos.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "lista",
+          "titulo": "La Iditarod",
+          "puntos": [
+            "Desde 1973",
+            "Cada marzo",
+            "De Anchorage a Nome",
+            "Sigue parte de las rutas de 1925"
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "Hoy los perros de trineo corren por deporte. En mil novecientos veinticinco corrieron porque no había otra manera de llegar a tiempo.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "sled dog race snow",
+        "describe": "una carrera de perros de trineo en la nieve",
+        "animal": "perro de trineo",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Corrieron porque no había otra manera",
+        "subtitulo": "Alaska, 1925"
+      }
+    },
+    {
+      "narracion": "Y la carrera no la ganaron un solo perro ni un solo hombre. Fueron veinte equipos, y muchos de sus conductores eran indígenas de Alaska.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "lista",
+          "titulo": "Un relevo de muchos",
+          "puntos": [
+            "20 mushers",
+            "Más de 150 perros",
+            "Muchos mushers eran indígenas de Alaska"
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "Así que, ¿quién fue el héroe? Los veinte mushers y los más de ciento cincuenta perros que se pasaron el suero a través de la ventisca.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "El héroe fue el relevo entero",
+          "subtitulo": "Con Togo y Balto a la cabeza"
+        }
+      }
+    },
+    {
+      "narracion": "Con un perro guía de doce años que cruzó el mar helado, y con otro que guió el último tramo en medio de la ventisca.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "huskies running snow night",
+        "describe": "un equipo de huskies corriendo de noche por la nieve",
+        "animal": "husky",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Togo y Balto",
+        "subtitulo": "Dos perros guía, un pueblo salvado"
+      }
+    },
+    {
+      "narracion": "Si te ha gustado esta historia, suscríbete: en el canal hay más relatos de animales que cambiaron la historia, como los elefantes de guerra y los gatos a lo largo de los siglos.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "husky looking at camera snow",
+        "describe": "un husky mirando a cámara en la nieve",
+        "animal": "husky",
+        "cientifico": "Canis lupus familiaris"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Curiosa Fauna",
+        "subtitulo": "Animales que cambiaron la historia"
+      }
+    }
   ],
   "datos": [
-    {"afirmacion": "El relevo cubrió 674 millas (unos 1.085 km) de Nenana a Nome con 20 mushers y más de 150 perros, en unos cinco días y medio.", "fuentes": ["https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod", "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html", "https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run"], "verificado": true},
-    {"afirmacion": "Nome tenía unos 1.400 habitantes en enero de 1925.", "fuentes": ["https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run", "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"], "verificado": true},
-    {"afirmacion": "Brote de difteria en Nome en enero de 1925; el doctor Curtis Welch ordenó una cuarentena y necesitaba antitoxina.", "fuentes": ["https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run", "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"], "verificado": true},
-    {"afirmacion": "El suero del hospital de Nome estaba caducado y el último barco llegó antes de que se helara el mar de Bering sin antitoxina.", "fuentes": ["https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane", "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html"], "verificado": true},
-    {"afirmacion": "En 1925 los aviones no podían llevar el suero: se desconocía el rendimiento de los motores en frío extremo, las cabinas eran abiertas y los intentos fracasaron.", "fuentes": ["https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run", "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane"], "verificado": true},
-    {"afirmacion": "El suero fue en tren de Anchorage a Nenana y desde allí en trineo; un empleado del ferrocarril lo entregó envuelto en lona a Shannon el 27 de enero de 1925.", "fuentes": ["https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run", "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"], "verificado": true},
-    {"afirmacion": "Wild Bill Shannon salió con nueve perros en un tramo de 52 millas hasta Tolovana y su equipo se redujo de nueve a seis perros.", "fuentes": ["https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run", "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane", "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"], "verificado": true, "nota": "52 millas = 83,7 km, redondeado a 84."},
-    {"afirmacion": "Las temperaturas llegaron a casi 50 °C bajo cero (54-60 °F bajo cero según la fuente).", "fuentes": ["https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html", "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane"], "verificado": true, "nota": "Se dice 'cerca de/casi cincuenta' porque las fuentes varían entre -48 y -51 °C."},
-    {"afirmacion": "Togo tenía unos 12 años y era el perro guía de Leonhard Seppala, que salió de Nome al encuentro del suero.", "fuentes": ["https://www.nps.gov/people/togo.htm", "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925", "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html"], "verificado": true},
-    {"afirmacion": "El equipo de Togo recorrió unas 261 millas (unos 420 km), el tramo más largo del relevo.", "fuentes": ["https://www.nps.gov/people/togo.htm", "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925"], "verificado": true, "nota": "Al Jazeera da 260 millas (418 km); VOA habla de 'más de 250 millas'."},
-    {"afirmacion": "Seppala tomó un atajo por el mar de Norton, de hielo inestable; cruzó de noche con viento de cara y sensación térmica de unos -65 °C (-85 °F).", "fuentes": ["https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod", "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925"], "verificado": true},
-    {"afirmacion": "Togo guió al equipo de Seppala sano y salvo hasta la costa tras cruzar el mar de Norton.", "fuentes": ["https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod", "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane"], "verificado": true},
-    {"afirmacion": "Gunnar Kaasen condujo el último tramo hasta Nome con Balto, un husky negro, y un equipo de 13 perros.", "fuentes": ["https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod", "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925"], "verificado": true},
-    {"afirmacion": "El tramo de Balto fue de unas 53-55 millas (más de 80 km).", "fuentes": ["https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod", "https://www.nps.gov/people/togo.htm"], "verificado": true, "nota": "53-55 millas = 85-88 km; en el gráfico se usa 85."},
-    {"afirmacion": "En la ventisca el trineo de Kaasen volcó y el suero cayó a la nieve; lo recuperó buscando con las manos desnudas.", "fuentes": ["https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane", "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"], "verificado": true},
-    {"afirmacion": "El suero llegó a Nome en la madrugada del 2 de febrero de 1925, tras unos cinco días y medio.", "fuentes": ["https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html", "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"], "verificado": true},
-    {"afirmacion": "El suero se descongeló y se aplicó a la población de Nome; la cuarentena se levantó unas tres semanas después.", "fuentes": ["https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run", "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"], "verificado": true},
-    {"afirmacion": "Murieron perros durante el relevo por frío y esfuerzo.", "fuentes": ["https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod", "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925"], "verificado": true, "nota": "History.com habla de cuatro perros muertos por exposición; Al Jazeera, de tres de Shannon. Se dice 'varios'."},
-    {"afirmacion": "Balto protagonizó una película y una gira de varios meses; su estatua de bronce se inauguró en Central Park en diciembre de 1925.", "fuentes": ["https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod", "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane", "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925"], "verificado": true},
-    {"afirmacion": "Balto era un perro de carga considerado demasiado lento para competir; su elección como guía sorprendió.", "fuentes": ["https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html", "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane"], "verificado": true},
-    {"afirmacion": "Seppala y Togo recibieron menos atención que Kaasen y Balto, y Seppala lo vivió con resentimiento.", "fuentes": ["https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod", "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html"], "verificado": true},
-    {"afirmacion": "Togo murió el 5 de diciembre de 1929 con 16 años y su cuerpo conservado se exhibe en la sede de la Iditarod en Wasilla.", "fuentes": ["https://www.nps.gov/people/togo.htm", "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"], "verificado": true},
-    {"afirmacion": "Balto pasó sus últimos días en Cleveland y su cuerpo conservado está en el Museo de Historia Natural de Cleveland.", "fuentes": ["https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod", "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html"], "verificado": true},
-    {"afirmacion": "La Iditarod se celebra cada marzo desde 1973, une Anchorage con Nome y sigue en parte rutas de 1925.", "fuentes": ["https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod", "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925"], "verificado": true, "nota": "VOA aclara que la Iditarod no se basa en la carrera del suero: se dice solo que sigue en parte las mismas rutas."},
-    {"afirmacion": "Muchos de los 20 mushers eran indígenas de Alaska.", "fuentes": ["https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html", "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane"], "verificado": true}
+    {
+      "afirmacion": "El relevo cubrió 674 millas (unos 1.085 km) de Nenana a Nome con 20 mushers y más de 150 perros, en unos cinco días y medio.",
+      "fuentes": [
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod",
+        "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html",
+        "https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Nome tenía unos 1.400 habitantes en enero de 1925.",
+      "fuentes": [
+        "https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run",
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Brote de difteria en Nome en enero de 1925; el doctor Curtis Welch ordenó una cuarentena y necesitaba antitoxina.",
+      "fuentes": [
+        "https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run",
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "El suero del hospital de Nome estaba caducado y el último barco llegó antes de que se helara el mar de Bering sin antitoxina.",
+      "fuentes": [
+        "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane",
+        "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "En 1925 los aviones no podían llevar el suero: se desconocía el rendimiento de los motores en frío extremo, las cabinas eran abiertas y los intentos fracasaron.",
+      "fuentes": [
+        "https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run",
+        "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "El suero fue en tren de Anchorage a Nenana y desde allí en trineo; un empleado del ferrocarril lo entregó envuelto en lona a Shannon el 27 de enero de 1925.",
+      "fuentes": [
+        "https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run",
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Wild Bill Shannon salió con nueve perros en un tramo de 52 millas hasta Tolovana y su equipo se redujo de nueve a seis perros.",
+      "fuentes": [
+        "https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run",
+        "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane",
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"
+      ],
+      "verificado": true,
+      "nota": "52 millas = 83,7 km, redondeado a 84."
+    },
+    {
+      "afirmacion": "Las temperaturas llegaron a casi 50 °C bajo cero (54-60 °F bajo cero según la fuente).",
+      "fuentes": [
+        "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html",
+        "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane"
+      ],
+      "verificado": true,
+      "nota": "Se dice 'cerca de/casi cincuenta' porque las fuentes varían entre -48 y -51 °C."
+    },
+    {
+      "afirmacion": "Togo tenía unos 12 años y era el perro guía de Leonhard Seppala, que salió de Nome al encuentro del suero.",
+      "fuentes": [
+        "https://www.nps.gov/people/togo.htm",
+        "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925",
+        "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "El equipo de Togo recorrió unas 261 millas (unos 420 km), el tramo más largo del relevo.",
+      "fuentes": [
+        "https://www.nps.gov/people/togo.htm",
+        "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925"
+      ],
+      "verificado": true,
+      "nota": "Al Jazeera da 260 millas (418 km); VOA habla de 'más de 250 millas'."
+    },
+    {
+      "afirmacion": "Seppala tomó un atajo por el mar de Norton, de hielo inestable; cruzó de noche con viento de cara y sensación térmica de unos -65 °C (-85 °F).",
+      "fuentes": [
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod",
+        "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Togo guió al equipo de Seppala sano y salvo hasta la costa tras cruzar el mar de Norton.",
+      "fuentes": [
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod",
+        "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Gunnar Kaasen condujo el último tramo hasta Nome con Balto, un husky negro, y un equipo de 13 perros.",
+      "fuentes": [
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod",
+        "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "El tramo de Balto fue de unas 53-55 millas (más de 80 km).",
+      "fuentes": [
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod",
+        "https://www.nps.gov/people/togo.htm"
+      ],
+      "verificado": true,
+      "nota": "53-55 millas = 85-88 km; en el gráfico se usa 85."
+    },
+    {
+      "afirmacion": "En la ventisca el trineo de Kaasen volcó y el suero cayó a la nieve; lo recuperó buscando con las manos desnudas.",
+      "fuentes": [
+        "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane",
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "El suero llegó a Nome en la madrugada del 2 de febrero de 1925, tras unos cinco días y medio.",
+      "fuentes": [
+        "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html",
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "El suero se descongeló y se aplicó a la población de Nome; la cuarentena se levantó unas tres semanas después.",
+      "fuentes": [
+        "https://www.gi.alaska.edu/alaska-science-forum/sled-dogs-were-lifesavers-serum-run",
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Murieron perros durante el relevo por frío y esfuerzo.",
+      "fuentes": [
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod",
+        "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925"
+      ],
+      "verificado": true,
+      "nota": "History.com habla de cuatro perros muertos por exposición; Al Jazeera, de tres de Shannon. Se dice 'varios'."
+    },
+    {
+      "afirmacion": "Balto protagonizó una película y una gira de varios meses; su estatua de bronce se inauguró en Central Park en diciembre de 1925.",
+      "fuentes": [
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod",
+        "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane",
+        "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Balto era un perro de carga considerado demasiado lento para competir; su elección como guía sorprendió.",
+      "fuentes": [
+        "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html",
+        "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Seppala y Togo recibieron menos atención que Kaasen y Balto, y Seppala lo vivió con resentimiento.",
+      "fuentes": [
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod",
+        "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Togo murió el 5 de diciembre de 1929 con 16 años y su cuerpo conservado se exhibe en la sede de la Iditarod en Wasilla.",
+      "fuentes": [
+        "https://www.nps.gov/people/togo.htm",
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Balto pasó sus últimos días en Cleveland y su cuerpo conservado está en el Museo de Historia Natural de Cleveland.",
+      "fuentes": [
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod",
+        "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "La Iditarod se celebra cada marzo desde 1973, une Anchorage con Nome y sigue en parte rutas de 1925.",
+      "fuentes": [
+        "https://www.history.com/articles/the-sled-dog-relay-that-inspired-the-iditarod",
+        "https://www.aljazeera.com/features/2025/2/1/the-alaskan-hero-dogs-who-prevented-a-diphtheria-epidemic-in-1925"
+      ],
+      "verificado": true,
+      "nota": "VOA aclara que la Iditarod no se basa en la carrera del suero: se dice solo que sigue en parte las mismas rutas."
+    },
+    {
+      "afirmacion": "Muchos de los 20 mushers eran indígenas de Alaska.",
+      "fuentes": [
+        "https://www.voanews.com/a/mushers-dogs-braved-alaska-winter-to-deliver-lifesaving-serum-100-years-ago-/7959204.html",
+        "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane"
+      ],
+      "verificado": true
+    }
   ]
 }
