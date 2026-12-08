@@ -20,17 +20,21 @@ def esp(r):
     return (r.get("vision") or {}).get("espectacularidad") or 0
 
 
-def usados():
-    """Clips que ya abren un short (primer plano de un guion pendiente o publicado)."""
+def usados(dias=30):
+    """Clips que ya abren un short pendiente o publicado en los últimos `dias` días
+    (pasado ese tiempo, un clip puede volver a abrir otro short)."""
+    import datetime as dt
+    limite = (dt.datetime.utcnow() - dt.timedelta(days=dias)).strftime("%Y-%m-%d")
     out = set()
     for d in ("pendientes", "publicados"):
         for f in (DATOS / "shorts" / d).glob("*.json"):
             try:
-                planos = json.loads(f.read_text(encoding="utf-8")).get("planos") or []
+                b = json.loads(f.read_text(encoding="utf-8"))
             except ValueError:
                 continue
-            if planos:
-                out.add(planos[0].get("clave"))
+            fecha = ((b.get("publicacion") or {}).get("fecha") or "9999")[:10]
+            if b.get("planos") and (d == "pendientes" or fecha >= limite):
+                out.add(b["planos"][0].get("clave"))
     return out
 
 

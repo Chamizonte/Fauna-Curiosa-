@@ -16,7 +16,7 @@ from .util import DATOS, leer_jsonl, log
 PEND = DATOS / "shorts" / "pendientes"
 RECH = DATOS / "shorts" / "rechazados"
 FORMATOS = {"por_que", "comparativa", "mito", "tarjeta", "momento"}
-ESP_MINIMA = 6   # nota de espectacularidad mínima del plano que abre el short (vídeo primero)
+ESP_MINIMA = 5   # nota mínima del plano que abre el short (con 6 la cola se quedó vacía el 8-dic: no quedaban clips)
 CAMPOS = ["id", "formato", "animal", "gancho_pantalla", "datos", "planos", "titulo", "descripcion", "etiquetas"]
 
 
