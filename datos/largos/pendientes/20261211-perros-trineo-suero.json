@@ -851,7 +851,8 @@
         "tipo": "titular",
         "texto": "Menos atención",
         "subtitulo": "Togo y Seppala"
-      }
+      },
+      "sin_material": true
     },
     {
       "narracion": "Togo murió en mil novecientos veintinueve, con dieciséis años.",
@@ -878,7 +879,21 @@
         "tipo": "titular",
         "texto": "Togo, en Wasilla",
         "subtitulo": "Sede de la Iditarod"
-      }
+      },
+      "planos": [
+        {
+          "clave": "pexels:39086744",
+          "url": "https://videos.pexels.com/video-files/39086744/16632557_1920_1080_30fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Frank Litschel en Pexels (https://www.pexels.com/video/serene-siberian-husky-relaxing-in-garden-39086744/)",
+          "desde": 0.0,
+          "hasta": 14.51,
+          "duracion_clip": 14.0,
+          "posicion_x": 0.55,
+          "descripcion": "Un husky siberiano mayor descansa tranquilamente tumbado sobre el césped de un jardín junto a hortensias.",
+          "encaja": 10
+        }
+      ]
     },
     {
       "narracion": "Balto acabó sus días en Cleveland, y su cuerpo conservado se expone allí, en el Museo de Historia Natural.",
@@ -893,7 +908,8 @@
         "tipo": "titular",
         "texto": "Balto, en Cleveland",
         "subtitulo": "Museo de Historia Natural"
-      }
+      },
+      "sin_material": true
     },
     {
       "narracion": "Y cada marzo, desde mil novecientos setenta y tres, la carrera de trineos Iditarod une Anchorage con Nome por rutas que en parte ya recorrieron aquellos equipos.",
@@ -924,7 +940,8 @@
         "tipo": "titular",
         "texto": "Corrieron porque no había otra manera",
         "subtitulo": "Alaska, 1925"
-      }
+      },
+      "sin_material": true
     },
     {
       "narracion": "Y la carrera no la ganaron un solo perro ni un solo hombre. Fueron veinte equipos, y muchos de sus conductores eran indígenas de Alaska.",
@@ -965,7 +982,8 @@
         "tipo": "titular",
         "texto": "Togo y Balto",
         "subtitulo": "Dos perros guía, un pueblo salvado"
-      }
+      },
+      "sin_material": true
     },
     {
       "narracion": "Si te ha gustado esta historia, suscríbete: en el canal hay más relatos de animales que cambiaron la historia, como los elefantes de guerra y los gatos a lo largo de los siglos.",
@@ -980,7 +998,8 @@
         "tipo": "titular",
         "texto": "Curiosa Fauna",
         "subtitulo": "Animales que cambiaron la historia"
-      }
+      },
+      "sin_material": true
     }
   ],
   "datos": [
