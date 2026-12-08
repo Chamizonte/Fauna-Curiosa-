@@ -538,7 +538,21 @@
         "tipo": "titular",
         "texto": "Equipo tras equipo",
         "subtitulo": "El suero seguía avanzando"
-      }
+      },
+      "planos": [
+        {
+          "clave": "pexels:6298719",
+          "url": "https://videos.pexels.com/video-files/6298719/6298719-hd_1920_1080_30fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Andrew Kota en Pexels (https://www.pexels.com/video/a-dog-running-in-the-snow-6298719/)",
+          "desde": 0.7,
+          "hasta": 9.98,
+          "duracion_clip": 10.0,
+          "posicion_x": 0.5,
+          "descripcion": "Un perro tipo husky equipado con arnés corre por un camino forestal nevado en perspectiva de primera persona.",
+          "encaja": 7
+        }
+      ]
     },
     {
       "narracion": "Nadie corrió tantos kilómetros como Togo. Y aun así, el nombre que dio la vuelta al mundo fue otro. ¿Cuál?",
@@ -564,7 +578,8 @@
         "tipo": "titular",
         "texto": "Gunnar Kaasen y Balto",
         "subtitulo": "Los últimos kilómetros hasta Nome"
-      }
+      },
+      "sin_material": true
     },
     {
       "narracion": "Kaasen salió con trece perros y más de ochenta kilómetros por delante, en plena ventisca.",
@@ -591,7 +606,21 @@
         "tipo": "titular",
         "texto": "Ventisca",
         "subtitulo": "El camino se borraba"
-      }
+      },
+      "planos": [
+        {
+          "clave": "pixabay:63281",
+          "url": "https://cdn.pixabay.com/video/2021/01/28/63281-505964213_large.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Simon en Pixabay (https://pixabay.com/videos/id-63281/)",
+          "desde": 0.0,
+          "hasta": 16.6,
+          "duracion_clip": 17.0,
+          "posicion_x": 0.5,
+          "descripcion": "Paisaje nevado con árboles y ventisca de nieve arrastrada por el viento.",
+          "encaja": 10
+        }
+      ]
     },
     {
       "narracion": "Entonces una ráfaga volcó el trineo, y el paquete con el suero salió despedido a la nieve, en plena oscuridad.",
@@ -606,7 +635,8 @@
         "tipo": "titular",
         "texto": "El trineo volcó",
         "subtitulo": "El suero, perdido en la nieve"
-      }
+      },
+      "sin_material": true
     },
     {
       "narracion": "Kaasen buscó a gatas, con las manos desnudas, hasta dar con el paquete. Siguió adelante, y en la madrugada del dos de febrero de mil novecientos veinticinco el trineo entró en Nome.",
@@ -621,7 +651,8 @@
         "tipo": "titular",
         "texto": "2 de febrero de 1925",
         "subtitulo": "El suero llega a Nome"
-      }
+      },
+      "sin_material": true
     },
     {
       "narracion": "Habían pasado cinco días y medio desde que el suero salió de Nenana. Veinte mushers y más de ciento cincuenta perros lo habían conseguido.",
@@ -649,7 +680,8 @@
         "tipo": "titular",
         "texto": "El suero llegó a tiempo",
         "subtitulo": "Y la cuarentena se levantó"
-      }
+      },
+      "sin_material": true
     },
     {
       "narracion": "Pero la carrera también costó vidas entre los perros. Varios murieron por el frío y el esfuerzo, y también hay que recordarlos.",
@@ -664,7 +696,21 @@
         "tipo": "titular",
         "texto": "También murieron perros",
         "subtitulo": "Por el frío y el esfuerzo"
-      }
+      },
+      "planos": [
+        {
+          "clave": "pexels:6054941",
+          "url": "https://videos.pexels.com/video-files/6054941/6054941-hd_1920_1080_24fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Andrew Kota en Pexels (https://www.pexels.com/video/a-husky-sitting-on-a-grass-field-6054941/)",
+          "desde": 0.0,
+          "hasta": 14.89,
+          "duracion_clip": 15.0,
+          "posicion_x": 0.5,
+          "descripcion": "Un perro husky (o malamute) se encuentra sentado sobre un campo con hierba parcialmente cubierto de nieve.",
+          "encaja": 7
+        }
+      ]
     },
     {
       "narracion": "Y ahora viene la parte injusta. El mundo entero se enteró del relevo, y la prensa dio el mérito a un solo perro: el que cruzó la meta.",
@@ -708,7 +754,8 @@
         "tipo": "titular",
         "texto": "Balto, estrella",
         "subtitulo": "Película y gira por Estados Unidos"
-      }
+      },
+      "sin_material": true
     },
     {
       "narracion": "En diciembre de mil novecientos veinticinco se inauguró su estatua de bronce en Central Park, en Nueva York, donde sigue hoy.",
@@ -723,7 +770,21 @@
         "tipo": "titular",
         "texto": "Central Park, 1925",
         "subtitulo": "La estatua de Balto"
-      }
+      },
+      "planos": [
+        {
+          "clave": "pexels:3999390",
+          "url": "https://videos.pexels.com/video-files/3999390/3999390-hd_1920_1080_24fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de K en Pexels (https://www.pexels.com/video/video-of-a-dog-statue-3999390/)",
+          "desde": 0.0,
+          "hasta": 23.38,
+          "duracion_clip": 23.0,
+          "posicion_x": 0.5,
+          "descripcion": "Se muestra una estatua de bronce de un perro en un entorno exterior, con un enfoque que alterna entre la figura completa y un detalle de su pata.",
+          "encaja": 10
+        }
+      ]
     },
     {
       "narracion": "Seppala veía cómo el perro que había hecho el tramo más largo y más duro quedaba en un segundo plano. Y lo vivió con amargura.",
@@ -749,7 +810,8 @@
         "tipo": "titular",
         "texto": "Un perro de carga",
         "subtitulo": "Una elección que sorprendió"
-      }
+      },
+      "sin_material": true
     },
     {
       "narracion": "Comparemos: el primer tramo, ochenta y cuatro kilómetros. El último, con Balto, más de ochenta. Y el del equipo de Togo, cuatrocientos veinte.",
