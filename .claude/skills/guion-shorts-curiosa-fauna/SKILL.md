@@ -18,7 +18,7 @@ El dato añade valor, pero el gancho es la imagen. Por eso el orden es siempre:
    salto; 6-8 acción clara; 3-5 el animal se mueve sin más). `«…»` resume lo que pasa.
 2. **Busca el dato que explica ESO** que se ve (por qué lo hace, cómo puede, qué récord es).
 3. **Escribe** alrededor del momento: el gancho en pantalla cuenta lo que está pasando.
-- El primer plano es SIEMPRE un vídeo con `esp` ≥ 5 (mejor 6+, ideal 8+: elige siempre el más alto que quede). Nunca una foto. El control
+- El primer plano es SIEMPRE un vídeo con `esp` ≥ 6 (mejor 8+). Nunca una foto. El control
   de calidad rechaza el guion si no.
 - Si el dato es fantástico pero ningún clip lo muestra, no sirve para un short.
 - Un clip que ya abre otro short no vuelve a abrir uno nuevo (la lista ya los quita).
