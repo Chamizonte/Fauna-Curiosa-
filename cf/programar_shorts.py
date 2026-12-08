@@ -76,6 +76,31 @@ def briefs():
     return [f for f in sorted(PEND.glob("*.json")) if not f.name.startswith("prueba-")]
 
 
+def formato_anterior(turno):
+    """Formato del último short programado antes de este turno (para alternar)."""
+    previos = []
+    for f in PUBL.glob("*.json"):
+        b = json.loads(f.read_text(encoding="utf-8"))
+        fecha = (b.get("publicacion") or {}).get("fecha")
+        if fecha and _utc(fecha) < turno:
+            previos.append((_utc(fecha), b.get("formato")))
+    return max(previos)[1] if previos else None
+
+
+def en_orden(turno):
+    """Guiones en el orden en que se prueban para este turno: primero los de un formato distinto
+    al del turno anterior, para que en el día se alternen (momento, mito, momento, mito)."""
+    lista = briefs()
+    antes = formato_anterior(turno)
+
+    def formato(f):
+        try:
+            return json.loads(f.read_text(encoding="utf-8")).get("formato")
+        except ValueError:
+            return None
+    return sorted(lista, key=lambda f: formato(f) == antes)   # estable: dentro de cada grupo, por nombre
+
+
 def cupo(ahora):
     return min(MAX_DIA_CUOTA - subidas_hoy(ahora), len(turnos_libres(ahora)), len(briefs()))
 
@@ -88,7 +113,7 @@ def programar_uno(ahora):
     if not libres or subidas_hoy(ahora) >= MAX_DIA_CUOTA:
         return False
     turno = libres[0]
-    for f in briefs():
+    for f in en_orden(turno):
         brief = json.loads(f.read_text(encoding="utf-8"))
         log(f"Turno {turno.astimezone(ES):%d/%m %H:%M} (España) → {f.name} ({brief['formato']}, {brief['animal']})")
         try:
