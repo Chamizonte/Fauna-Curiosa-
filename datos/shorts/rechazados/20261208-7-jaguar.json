@@ -1,0 +1,20 @@
+{
+  "id": "20261208-7-jaguar",
+  "formato": "mito",
+  "animal": "jaguar",
+  "gancho_pantalla": "Los jaguares odian el agua",
+  "guion": "Los jaguares odian el agua. Tienen fama de huir de mojarse, como cualquier gato. Pero viven en selvas atravesadas por ríos enormes. Y en una zona del Pantanal brasileño, casi la mitad de las muestras de excrementos analizadas llevaban restos de pez. ¿Odian el agua? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {"afirmacion": "Un jaguar fue registrado cruzando al menos 1,3 km de embalse en Brasil; un investigador de Panthera dice que no es raro porque los jaguares no ven los ríos como barreras.", "fuentes": ["https://www.smithsonianmag.com/smart-news/a-jaguar-in-brazil-makes-the-longest-recorded-swim-by-the-species-traversing-at-least-079-miles-through-water-180987384/", "https://www.livescience.com/animals/jaguars/jaguar-in-brazil-smashes-record-for-the-species-longest-documented-swim"], "verificado": true, "nota": "Dato de preprint no revisado; no se usa la cifra en el guion, solo en la respuesta con cautela."},
+    {"afirmacion": "En el Pantanal (Taiamã), restos de pez aparecieron en el 46 % de 138 muestras de excrementos de jaguar.", "fuentes": ["https://www.sciencenews.org/article/jaguars-brazil-wetland-huge-numbers-fish-hunt-play", "https://www.smithsonianmag.com/smart-news/a-jaguar-in-brazil-makes-the-longest-recorded-swim-by-the-species-traversing-at-least-079-miles-through-water-180987384/"], "verificado": true, "nota": "La segunda fuente solo respalda que los jaguares no tratan los ríos como barreras; el 46 % viene de Science News. Revisar si se exige segunda fuente del dato exacto."}
+  ],
+  "planos": [
+    {"clave": "pexels:19210129", "desde": 0.0, "hasta": 6.0, "nota": "jaguar tumbado boca arriba, plano abierto"},
+    {"clave": "pexels:19210129", "desde": 6.0, "hasta": 12.0, "nota": "gira ligeramente la cabeza"},
+    {"clave": "pexels:19210129", "desde": 12.0, "hasta": 18.0, "nota": "tramo final de la primera escena"},
+    {"clave": "pexels:19210129", "desde": 20.0, "hasta": 26.0, "nota": "segunda escena"}
+  ],
+  "titulo": "¿Odian El Agua Los Jaguares? 🐆",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: Falso. Los jaguares son buenos nadadores y no tratan los ríos como barreras. En una zona del Pantanal, el 46 % de 138 muestras de excrementos analizadas tenía restos de pez y en el 55 % había reptiles acuáticos como caimanes y tortugas. #jaguar #felinos #mitos #curiosidades #animales",
+  "etiquetas": ["jaguar", "agua", "mito", "felinos", "animales"]
+}

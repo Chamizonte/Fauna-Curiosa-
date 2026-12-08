@@ -1,0 +1,17 @@
+{
+  "id": "20261208-3-colibri",
+  "formato": "momento",
+  "animal": "colibrí",
+  "gancho_pantalla": "Lame néctar 14 veces por segundo",
+  "texto_tarjeta": "¿Sabías que un colibrí lame el néctar **entre 14 y 20 veces por segundo**? Su lengua funciona como una **bomba** diminuta, no como una pajita.",
+  "datos": [
+    {"afirmacion": "El colibrí lame el néctar unas 14 veces por segundo (Smithsonian) o 15-20 (Audubon).", "fuentes": ["https://www.smithsonianmag.com/smart-news/hummingbird-tongues-are-pumps-not-straws-180956338/", "https://www.audubon.org/news/video-hummingbirds-are-groove-tongued-wonders"], "verificado": true, "nota": "Las fuentes difieren; se da el rango 14-20."},
+    {"afirmacion": "La lengua del colibrí actúa como una pequeña bomba y el ciclo de captura dura menos de una décima de segundo.", "fuentes": ["https://www.smithsonianmag.com/smart-news/hummingbird-tongues-are-pumps-not-straws-180956338/", "https://today.uconn.edu/2015/08/hummingbirds-use-tiny-pumps-to-extract-nectar"], "verificado": true}
+  ],
+  "planos": [
+    {"clave": "pexels:30252364", "desde": 0.0, "hasta": 9.0, "nota": "el colibrí bebe del comedero y sale volando"}
+  ],
+  "titulo": "El Colibrí Que Lame 14 Veces Por Segundo 🐦",
+  "descripcion": "Un colibrí lame el néctar entre 14 y 20 veces por segundo, según las fuentes. Su lengua no funciona como una pajita sino como una pequeña bomba, y todo el ciclo de captura dura menos de una décima de segundo. En pocas palabras: bebe a lengüetazos ultrarrápidos. #colibri #aves #nectar #curiosidades #animales #fauna",
+  "etiquetas": ["colibrí", "aves", "néctar", "curiosidades", "animales"]
+}

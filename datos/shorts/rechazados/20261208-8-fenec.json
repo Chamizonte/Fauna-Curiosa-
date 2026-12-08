@@ -1,0 +1,20 @@
+{
+  "id": "20261208-8-fenec",
+  "formato": "mito",
+  "animal": "fénec",
+  "gancho_pantalla": "Un fénec vive sin beber agua",
+  "guion": "Un fénec puede vivir sin beber agua. Vive en el desierto, donde casi no hay agua libre. Su dieta incluye insectos, frutos, raíces y hojas jugosas. Aun así, bebe cuando encuentra agua, y a los fénecs de zoo siempre se les deja agua fresca a mano. ¿Puede vivir sin beber? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {"afirmacion": "Los fénecs en libertad pueden pasar largos periodos sin beber, obteniendo la humedad de insectos, frutos y hojas suculentas; beben si hay agua disponible.", "fuentes": ["https://ielc.libguides.com/sdzg/factsheets/fennec-fox/diet", "https://lafeber.com/vet/basic-information-sheet-fennec-fox/"], "verificado": true, "nota": "Lafeber dice «indefinidamente», San Diego Zoo «largos periodos»; se usa la versión prudente."},
+    {"afirmacion": "Los fénecs en cautividad deben tener agua fresca siempre disponible.", "fuentes": ["https://lafeber.com/vet/basic-information-sheet-fennec-fox/", "https://nationalzoo.si.edu/node/6915"], "verificado": true, "nota": "El National Zoo respalda que obtienen hidratación de la comida; la recomendación de agua en cautividad es de Lafeber."}
+  ],
+  "planos": [
+    {"clave": "pexels:3012470", "desde": 0.0, "hasta": 6.0, "nota": "fénec tumbado sobre paja comiendo un trozo de comida"},
+    {"clave": "pexels:3012470", "desde": 6.0, "hasta": 12.0, "nota": "mismo plano, otro tramo"},
+    {"clave": "pexels:3012470", "desde": 12.0, "hasta": 18.0, "nota": "otro tramo"},
+    {"clave": "pexels:3012470", "desde": 18.0, "hasta": 24.0, "nota": "cierre"}
+  ],
+  "titulo": "¿Puede Un Fénec Vivir Sin Beber Agua? 🦊",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: Casi. En libertad, el fénec puede pasar largos periodos sin beber porque obtiene la humedad de insectos, frutos y hojas suculentas, pero bebe cuando encuentra agua. En cautividad debe tener agua fresca siempre disponible. #fenec #zorro #desierto #mitos #curiosidades #animales",
+  "etiquetas": ["fénec", "desierto", "mito", "zorro", "animales"]
+}

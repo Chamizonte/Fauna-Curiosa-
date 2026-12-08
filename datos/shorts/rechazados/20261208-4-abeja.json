@@ -1,0 +1,16 @@
+{
+  "id": "20261208-4-abeja",
+  "formato": "momento",
+  "animal": "abeja",
+  "gancho_pantalla": "¿Sabías que llevan cestas?",
+  "texto_tarjeta": "¿Sabías que las abejas llevan el polen en **cestas**? Se llaman **corbículas** y están en sus patas traseras: ahí transportan el polen que recogen de flor en flor.",
+  "datos": [
+    {"afirmacion": "Las abejas melíferas tienen en las patas traseras unas estructuras llamadas corbículas, o cestas de polen.", "fuentes": ["https://www.nps.gov/foma/learn/nature/honeybees.htm", "https://www.fws.gov/story/2022-04/meet-bees-northeast"], "verificado": true, "nota": "FWS lo describe en abejorros (peinan el polen hacia las cestas de las patas traseras); NPS lo confirma en abejas melíferas."}
+  ],
+  "planos": [
+    {"clave": "pexels:16590273", "desde": 0.0, "hasta": 6.0, "nota": "abeja con polen en las patas traseras sobre flores blancas"}
+  ],
+  "titulo": "Las Abejas Llevan El Polen En Cestas 🐝",
+  "descripcion": "Las abejas melíferas tienen en las patas traseras unas estructuras llamadas corbículas, o cestas de polen. Ahí transportan el polen que recogen mientras van de flor en flor. En pocas palabras: llevan la compra en las patas. #abeja #abejas #polen #insectos #curiosidades #fauna",
+  "etiquetas": ["abeja", "polen", "insectos", "curiosidades", "animales"]
+}

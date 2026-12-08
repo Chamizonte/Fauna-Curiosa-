@@ -1,0 +1,20 @@
+{
+  "id": "20261208-5-camello",
+  "formato": "mito",
+  "animal": "camello",
+  "gancho_pantalla": "Los camellos guardan agua en la joroba",
+  "guion": "Los camellos guardan agua en sus jorobas. Pueden pasar mucho tiempo en el desierto sin beber, y casi todo el mundo lo explica con la joroba. Pero cuando un camello pasa hambre, esa joroba se encoge. ¿Guardan agua ahí dentro? ¿Verdad o mentira? Escríbelo en comentarios: ¿los camellos guardan agua en la joroba?",
+  "datos": [
+    {"afirmacion": "La joroba del camello almacena grasa, no agua; esa grasa se convierte en energía cuando escasean comida y agua.", "fuentes": ["https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html", "https://earthsky.org/earth/do-camels-store-water-in-there-humps"], "verificado": true},
+    {"afirmacion": "Cuando el camello pasa sin comer, la joroba se encoge.", "fuentes": ["https://earthsky.org/earth/do-camels-store-water-in-there-humps", "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html"], "verificado": true}
+  ],
+  "planos": [
+    {"clave": "pexels:27626040", "desde": 0.0, "hasta": 4.0, "nota": "camello (esp 6) para abrir"},
+    {"clave": "pexels:35667988", "desde": 0.0, "hasta": 5.0, "nota": "camello que se levanta"},
+    {"clave": "pexels:27626040", "desde": 5.0, "hasta": 9.0, "nota": "otro tramo del camello"},
+    {"clave": "pexels:35667988", "desde": 5.0, "hasta": 10.0, "nota": "camello en pie, se aprecia la joroba"}
+  ],
+  "titulo": "¿Guardan Agua Los Camellos En La Joroba? 🐪",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: Falso. La joroba del camello almacena grasa, no agua. Esa grasa es una reserva de energía para cuando escasean comida y agua, y por eso la joroba se encoge cuando el animal pasa hambre. #camello #desierto #mitos #curiosidades #animales",
+  "etiquetas": ["camello", "joroba", "mito", "desierto", "animales"]
+}

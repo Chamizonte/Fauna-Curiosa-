@@ -1,0 +1,20 @@
+{
+  "id": "20261208-6-gorila",
+  "formato": "mito",
+  "animal": "gorila",
+  "gancho_pantalla": "Los gorilas son vegetarianos",
+  "guion": "Los gorilas son vegetarianos. Su dieta se basa en hojas, tallos, frutos y raíces. Pero en un estudio en Camerún aparecieron restos de termitas en las heces de gorilas, y la ficha del zoo de San Diego cita unas veinte especies de invertebrados en su menú. ¿Vegetarianos del todo? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {"afirmacion": "Los gorilas occidentales de llanura son sobre todo herbívoros: fruta, hojas, tallos y raíces.", "fuentes": ["https://ielc.libguides.com/sdzg/factsheets/westernlowlandgorilla/diet", "https://www.ifaw.org/animals/western-lowland-gorillas"], "verificado": true},
+    {"afirmacion": "También comen invertebrados, sobre todo termitas y hormigas (unas 20 especies según San Diego Zoo); en el sureste de Camerún se halló ADN de termitas en heces de gorila.", "fuentes": ["https://ielc.libguides.com/sdzg/factsheets/westernlowlandgorilla/diet", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3967517"], "verificado": true, "nota": "Se refiere a gorilas occidentales; la respuesta de la descripción lo matiza."}
+  ],
+  "planos": [
+    {"clave": "pexels:20624465", "desde": 0.0, "hasta": 6.0, "nota": "gorila de espalda plateada comiendo hojas y pelando una rama"},
+    {"clave": "pexels:20624465", "desde": 12.0, "hasta": 18.0, "nota": "otro tramo del mismo gorila"},
+    {"clave": "pixabay:164517", "desde": 0.0, "hasta": 6.0, "nota": "gorila comiendo plantas en el prado"},
+    {"clave": "pixabay:164517", "desde": 8.0, "hasta": 14.0, "nota": "otro tramo del prado"}
+  ],
+  "titulo": "¿Son Vegetarianos Los Gorilas? 🦍",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: Casi, pero no del todo. Los gorilas occidentales comen sobre todo plantas, pero también invertebrados, principalmente termitas y hormigas. En un estudio en el sureste de Camerún se detectó ADN de termitas en sus heces. #gorila #primates #mitos #curiosidades #animales",
+  "etiquetas": ["gorila", "dieta", "mito", "primates", "animales"]
+}

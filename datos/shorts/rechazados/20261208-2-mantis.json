@@ -1,0 +1,16 @@
+{
+  "id": "20261208-2-mantis",
+  "formato": "momento",
+  "animal": "mantis religiosa",
+  "gancho_pantalla": "¿Sabías que gira la cabeza?",
+  "texto_tarjeta": "¿Sabías que la mantis religiosa **gira la cabeza** unos 180 grados? Una articulación flexible entre cabeza y tórax lo permite, y se considera el **único insecto** capaz de hacerlo.",
+  "datos": [
+    {"afirmacion": "La mantis puede girar la cabeza unos 180 grados gracias a una articulación flexible entre cabeza y tórax; se la describe como el único insecto que lo hace.", "fuentes": ["https://www.nationalgeographic.com/animals/invertebrates/facts/praying-mantis", "https://dec.ny.gov/nature/animals-fish-plants/insects-and-other-species/praying-and-chinese-mantises"], "verificado": true, "nota": "Lo de «único insecto» se repite en divulgación pero no hay estudio específico; se redacta con «se considera»."}
+  ],
+  "planos": [
+    {"clave": "wikimedia:197112913", "desde": 1.0, "hasta": 11.0, "nota": "la mantis gira la cabeza hacia la cámara"}
+  ],
+  "titulo": "La Mantis Que Gira La Cabeza 180 Grados 👀",
+  "descripcion": "La mantis religiosa puede girar la cabeza unos 180 grados gracias a una articulación flexible entre la cabeza y el tórax. Se la describe como el único insecto capaz de hacerlo, y eso le ayuda a localizar presas. En pocas palabras: mira por encima del hombro. #mantis #mantisreligiosa #insectos #curiosidades #animales #fauna",
+  "etiquetas": ["mantis religiosa", "mantis", "insectos", "curiosidades", "animales"]
+}

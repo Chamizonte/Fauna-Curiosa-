@@ -1,0 +1,16 @@
+{
+  "id": "20261208-1-aguila",
+  "formato": "momento",
+  "animal": "águila",
+  "gancho_pantalla": "¿El águila calva es calva?",
+  "texto_tarjeta": "¿Sabías que el águila calva no está calva? Su nombre viene de la palabra inglesa antigua **balde**, que significaba **blanco**, por las plumas blancas de su cabeza y su cola.",
+  "datos": [
+    {"afirmacion": "«Bald» en el nombre inglés del águila calva no significa sin pelo: viene de «balde» (blanco / de cabeza blanca), por el plumaje blanco de cabeza y cola.", "fuentes": ["https://www.audubon.org/magazine/10-fun-facts-about-bald-eagle", "https://www.nationalgeographic.com/animals/birds/facts/bald-eagle"], "verificado": true, "nota": "Audubon habla de inglés medio y NatGeo de inglés antiguo; el texto dice solo «palabra inglesa antigua»."}
+  ],
+  "planos": [
+    {"clave": "pixabay:222030", "desde": 1.5, "hasta": 9.5, "nota": "primer plano de la cabeza del águila calva girando el rostro de perfil"}
+  ],
+  "titulo": "El Águila Calva Que No Es Calva 🦅",
+  "descripcion": "El águila calva no está calva: su cabeza está cubierta de plumas blancas. El nombre inglés «bald» viene de una palabra antigua, «balde», que significaba blanco o de cabeza blanca, no sin pelo. En pocas palabras: calva, pero con plumas. #aguila #aguilacalva #aves #curiosidades #animales #fauna",
+  "etiquetas": ["águila calva", "águila", "aves", "curiosidades", "animales"]
+}
