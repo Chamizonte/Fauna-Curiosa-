@@ -57,6 +57,8 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          VECTEEZY_ACCOUNT_ID: ${{ secrets.VECTEEZY_ACCOUNT_ID }}
+          VECTEEZY_API_KEY: ${{ secrets.VECTEEZY_API_KEY }}
         run: |
           python -m cf.explorador \
             --animales "${{ github.event.inputs.animales }}" \

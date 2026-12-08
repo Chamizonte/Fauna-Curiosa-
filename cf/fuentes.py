@@ -39,6 +39,8 @@ class Candidato:
 
     @property
     def atribucion(self):
+        if self.fuente == "vecteezy":
+            return f"Vídeos de stock de Vecteezy ({self.pagina})"
         if self.fuente == "inaturalist":
             lic = "dominio público" if "dominio" in self.licencia else self.licencia
             return f"Foto de {self.autor} ({lic}), vía iNaturalist ({self.pagina})"
@@ -139,6 +141,63 @@ def wikimedia_fotos(consulta, maximo=20):
             etiquetas=[_sin_html(meta.get("ImageDescription", {}).get("value"))[:300]],
         ))
     return out[:maximo]
+
+
+VECTEEZY = "https://api.vecteezy.com/v2"
+VECTEEZY_LIMITE_MES = 470   # el plan gratuito da 500 descargas al mes: se deja margen
+
+
+def _vecteezy_cred():
+    return env("VECTEEZY_ACCOUNT_ID"), env("VECTEEZY_API_KEY")
+
+
+def vecteezy(consulta, maximo=30):
+    """Vídeos GRATUITOS de Vecteezy (licencia libre con atribución), sin IA, de 5 a 60 s.
+    Buscar no gasta descargas: para analizarlos se usa la vista previa (con marca de agua);
+    el archivo bueno se descarga solo al montar el short (cuenta para las 500 al mes)."""
+    cuenta, clave = _vecteezy_cred()
+    if not (cuenta and clave):
+        return []
+    r = get_json(f"{VECTEEZY}/{cuenta}/resources", headers={"Authorization": f"Bearer {clave}"}, params={
+        "term": consulta, "content_type": "video", "ai_generated": "false", "family_friendly": "true",
+        "duration": "5_60", "per_page": min(100, maximo), "sort_by": "relevance"})
+    out = []
+    for v in r.get("resources", []):
+        if not v.get("preview_url") or v.get("ai_generated"):
+            continue
+        dim = v.get("dimensions") or {}
+        out.append(Candidato(
+            fuente="vecteezy", id=str(v["id"]), url=f"vecteezy:{v['id']}", url_escaneo=v["preview_url"],
+            pagina=f"https://www.vecteezy.com/video/{v['id']}", titulo=v.get("title") or "",
+            autor="Vecteezy", licencia="Vecteezy Free License (con atribución)", duracion=0,
+            ancho=int(dim.get("width") or 0), alto=int(dim.get("height") or 0),
+            etiquetas=v.get("tags") or [],
+        ))
+    return out[:maximo]
+
+
+def vecteezy_url(recurso_id):
+    """URL temporal del archivo original. Cada llamada es una descarga del cupo mensual,
+    así que se lleva la cuenta en datos/shorts/vecteezy_descargas.json y se para antes del límite."""
+    import datetime as _dt
+    import json as _json
+    from .util import DATOS
+    cuenta, clave = _vecteezy_cred()
+    if not (cuenta and clave):
+        raise RuntimeError("Faltan VECTEEZY_ACCOUNT_ID / VECTEEZY_API_KEY")
+    f = DATOS / "shorts" / "vecteezy_descargas.json"
+    datos = _json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    mes = _dt.date.today().strftime("%Y-%m")
+    if datos.get(mes, 0) >= VECTEEZY_LIMITE_MES:
+        raise RuntimeError(f"Cupo de Vecteezy de {mes} agotado ({datos[mes]} descargas)")
+    r = get_json(f"{VECTEEZY}/{cuenta}/resources/{recurso_id}/download",
+                 headers={"Authorization": f"Bearer {clave}"}, params={"file_type": "mp4"})
+    datos[mes] = datos.get(mes, 0) + 1
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(_json.dumps(datos, indent=2), encoding="utf-8")
+    if not r.get("url"):
+        raise RuntimeError("Vecteezy no devolvió URL de descarga")
+    return r["url"]
 
 
 def wikimedia_cuadros(consulta, maximo=15):
@@ -282,8 +341,8 @@ def buscar(animal, por_fuente=20, fotos=True):
         if cient:
             consultas[inaturalist] = cient
     vistos = set()
-    pares = [(fn, q) for q in consultas_accion(animal) for fn in (pixabay, pexels)]
-    pares += list(consultas.items())
+    pares = [(fn, q) for q in consultas_accion(animal) for fn in (pixabay, pexels, vecteezy)]
+    pares += list(consultas.items()) + [(vecteezy, animal["en"])]
     for fn, q in pares:
         try:
             res = [c for c in fn(q, por_fuente) if c.clave not in vistos]

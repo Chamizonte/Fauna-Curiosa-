@@ -17,7 +17,7 @@ from collections import Counter
 from pathlib import Path
 
 from . import analisis, fuentes, vision
-from .util import DATOS, anadir_jsonl, descargar, leer_jsonl, log, run
+from .util import DATOS, anadir_jsonl, descargar, leer_jsonl, log, run, sondear
 
 BIB = DATOS / "biblioteca"
 MOMENTOS = BIB / "momentos.jsonl"
@@ -65,6 +65,10 @@ def examinar(c, animal, tmp):
     _proxy(original, proxy)
     tec = analisis.analizar(proxy)
     reg["tecnico"] = tec
+    if c.fuente == "vecteezy":   # la búsqueda gratuita no trae duración ni tamaño: se miden en la vista previa
+        info = sondear(original)
+        reg["duracion"] = round(tec["duracion"], 2)
+        reg["ancho"], reg["alto"] = reg["ancho"] or info["ancho"], reg["alto"] or info["alto"]
     if tec["movimiento"] < MOV_MINIMO:
         return {**reg, "motivo": f"casi estático (movimiento {tec['movimiento']})"}, False
 
@@ -72,6 +76,9 @@ def examinar(c, animal, tmp):
     tiempos = [d * f for f in (0.06, 0.22, 0.38, 0.54, 0.70, 0.88)]
     hoja = analisis.hoja_contacto(analisis.fotogramas(proxy, tiempos))
     contexto = f"{c.titulo}. {' '.join(c.etiquetas)[:250]}"
+    if c.fuente == "vecteezy":
+        contexto += (" (Es la VISTA PREVIA de Vecteezy: su marca de agua «Vecteezy» no sale en el vídeo final; "
+                     "no la cuentes como problema ni la tengas en cuenta para apto_para_short.)")
     v = vision.juzgar(hoja, 6, animal["es"], animal.get("cientifico", ""), contexto)
     v["tiempos_fotogramas"] = [round(t, 2) for t in tiempos]
     reg["vision"] = v
