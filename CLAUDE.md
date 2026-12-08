@@ -9,7 +9,7 @@ Este repositorio produce y publica automáticamente:
 1. **Coste cero extra.** Solo se paga Claude Pro y ElevenLabs Starter (30.000 créditos/mes, reservados para vídeos largos). No añadir servicios de pago.
 2. **Nada sin verificar.** Todo dato que se publique necesita al menos 2 fuentes fiables guardadas junto al guion (URL incluida).
 3. **El material manda.** Primero se reúne y describe el material visual; después se escribe sobre lo que de verdad se ve.
-4. **Licencias limpias.** Solo YouTube Creative Commons (CC BY), dominio público (NOAA, NPS, USFWS, NASA…), Wikimedia/Internet Archive con licencia compatible y Pexels/Pixabay. Nunca NC ni ND. Toda atribución obligatoria va en la descripción.
+4. **Licencias limpias.** Solo YouTube Creative Commons (CC BY), dominio público (NOAA, NPS, USFWS, NASA…), Wikimedia/Internet Archive con licencia compatible, Pexels/Pixabay y los vídeos gratuitos de Vecteezy (solo por su API oficial, sin IA, con atribución; 500 descargas/mes). Nunca NC ni ND. Toda atribución obligatoria va en la descripción.
 5. **Claude solo en tareas de criterio.** La producción diaria (descarga, montaje, render, subida) es código determinista en GitHub Actions y no usa Claude.
 6. **Cambios de código por PR.** Los agentes pueden editar `playbook.yaml` y datos, pero los cambios de código se proponen en un PR para revisión humana. Nunca auto-merge.
 

@@ -57,6 +57,9 @@ def descargar(url, destino, max_mb=400, intentos=5):
     dominio y espera creciente si responden 429 (Wikimedia lo hace)."""
     import requests
     destino = Path(destino)
+    if url.startswith("vecteezy:"):   # el archivo de Vecteezy se pide justo antes de descargarlo
+        from .fuentes import vecteezy_url
+        url = vecteezy_url(url.split(":", 1)[1])
     dominio = url.split("/")[2]
     # Si un servidor ya nos rechazó dos veces seguidas, no se insiste en esta ejecución
     # (cada intento fallido cuesta minutos de espera y minutos de Actions).

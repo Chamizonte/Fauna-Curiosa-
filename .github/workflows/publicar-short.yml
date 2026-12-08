@@ -56,6 +56,8 @@ jobs:
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # encuadre: dónde está el animal
+          VECTEEZY_ACCOUNT_ID: ${{ secrets.VECTEEZY_ACCOUNT_ID }}   # vídeos de Vecteezy: se descargan al montar
+          VECTEEZY_API_KEY: ${{ secrets.VECTEEZY_API_KEY }}
           PRIVACIDAD_YOUTUBE: public
         run: python -m cf.publicar_short
       - name: Guardar el registro de publicación
