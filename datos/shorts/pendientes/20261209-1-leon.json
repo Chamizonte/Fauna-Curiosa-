@@ -1,0 +1,24 @@
+{
+  "id": "20261209-1-leon",
+  "formato": "momento",
+  "animal": "león",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "La lengua de un león está cubierta de **espinas** huecas que miran hacia **atrás**, como las de un gato. Un estudio de 2018 analizó seis felinos.",
+  "datos": [
+    {
+      "afirmacion": "Un estudio (PNAS, 2018) analizó la lengua de seis felinos, león incluido; están cubiertas de espinas (papilas) huecas orientadas hacia atrás.",
+      "fuentes": [
+        "https://www.nationalgeographic.com/animals/article/understanding-cat-tongues-papillae",
+        "https://www.aip.org/inside-science/cat-tongues-help-wild-and-domestic-felines-keep-clean-and-cool"
+      ],
+      "verificado": true,
+      "nota": "No se afirma nada sobre raspar carne: ese uso no está medido. Paper original: Noel y Hu 2018, PNAS 115(49), no abierto por bloqueo del navegador; confirmado vía NatGeo y AIP."
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:34279082", "desde": 0.0, "hasta": 10.0, "nota": "León macho devorando un búfalo, esp 7, único clip nuevo con esp>=6"}
+  ],
+  "titulo": "La Lengua De Un León Es Una Lija De Espinas 🦁",
+  "descripcion": "La lengua de un león está cubierta de espinas huecas que miran hacia atrás. Un estudio de 2018 en PNAS las analizó en seis felinos: gato doméstico, lince rojo, puma, leopardo de las nieves, tigre y león. En pocas palabras: su lengua es una lija. #león #leones #felinos #animales #curiosidades #fauna #sabana",
+  "etiquetas": ["león", "lengua", "felinos", "animales", "curiosidades"]
+}
