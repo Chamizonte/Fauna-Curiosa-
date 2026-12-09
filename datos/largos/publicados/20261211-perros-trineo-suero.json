@@ -65,7 +65,11 @@
           "unidad": "km",
           "texto": "de Nenana a Nome, en relevo y con ventisca"
         }
-      }
+      },
+      "t": [
+        0.0,
+        14.27
+      ]
     },
     {
       "narracion": "Esta es la historia real de la carrera del suero de mil novecientos veinticinco. Y es también la historia de un perro que corrió más que ninguno y que casi nadie recuerda.",
@@ -81,7 +85,11 @@
         "texto": "La carrera del suero, 1925",
         "subtitulo": "Alaska"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        14.27,
+        26.97
+      ]
     },
     {
       "narracion": "Y te adelanto algo: el perro que todo el mundo conoce no es el que más kilómetros hizo. Quédate hasta el final y lo verás.",
@@ -92,7 +100,11 @@
           "texto": "¿Quién fue el verdadero héroe?",
           "subtitulo": "Pista: no es el de la estatua"
         }
-      }
+      },
+      "t": [
+        26.97,
+        36.04
+      ]
     },
     {
       "narracion": "Para entenderlo, hay que viajar a enero de mil novecientos veinticinco, a un rincón helado del extremo oeste de Alaska.",
@@ -121,6 +133,10 @@
           "descripcion": "Vista panorámica de un vasto paisaje nevado con un cuerpo de agua parcialmente congelado y colinas al fondo durante el atardecer.",
           "encaja": 9
         }
+      ],
+      "t": [
+        36.04,
+        44.52
       ]
     },
     {
@@ -149,7 +165,11 @@
           ],
           "rutas": []
         }
-      }
+      },
+      "t": [
+        44.52,
+        54.07
+      ]
     },
     {
       "narracion": "Allí viven unas mil cuatrocientas personas. Y de pronto, los niños empiezan a enfermar de difteria, una enfermedad muy contagiosa.",
@@ -162,7 +182,11 @@
           "prefijo": "unos",
           "texto": "tenía Nome en enero de 1925"
         }
-      }
+      },
+      "t": [
+        54.07,
+        65.1
+      ]
     },
     {
       "narracion": "El médico del pueblo, el doctor Curtis Welch, ordena una cuarentena. Pero sabe que no basta: hace falta antitoxina, y rápido.",
@@ -191,6 +215,10 @@
           "descripcion": "Vista aérea panorámica de un pueblo de montaña completamente cubierto por un manto de nieve en invierno.",
           "encaja": 10
         }
+      ],
+      "t": [
+        65.1,
+        76.74
       ]
     },
     {
@@ -206,7 +234,11 @@
             "El mar de Bering, helado"
           ]
         }
-      }
+      },
+      "t": [
+        76.74,
+        87.6
+      ]
     },
     {
       "narracion": "Con el mar helado, tampoco podía llegar nada por barco. El suero más cercano estaba en Anchorage, y tenía que llegar como fuera.",
@@ -235,6 +267,10 @@
           "descripcion": "Un trozo de madera cubierto de nieve y hielo en una playa durante el invierno.",
           "encaja": 7
         }
+      ],
+      "t": [
+        87.6,
+        98.05
       ]
     },
     {
@@ -246,7 +282,11 @@
           "texto": "¿Y por qué no un avión?",
           "subtitulo": "Volar en invierno era una apuesta"
         }
-      }
+      },
+      "t": [
+        98.05,
+        107.92
+      ]
     },
     {
       "narracion": "Además, las cabinas eran abiertas, y los intentos de volar el suero fracasaron. Así que se eligió lo más antiguo de todo: perros de trineo.",
@@ -262,7 +302,11 @@
         "texto": "Los aviones no podían",
         "subtitulo": "Se eligió el trineo"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        107.92,
+        119.23
+      ]
     },
     {
       "narracion": "El suero viajó en tren desde Anchorage hasta Nenana, donde se acababan las vías. De ahí hasta Nome quedaban seiscientas setenta y cuatro millas, unos mil ochenta y cinco kilómetros.",
@@ -277,7 +321,11 @@
             "Veinte equipos se pasan el suero"
           ]
         }
-      }
+      },
+      "t": [
+        119.23,
+        132.49
+      ]
     },
     {
       "narracion": "En Nenana, un empleado del ferrocarril entregó el paquete, envuelto en lona, al primer musher de la carrera.",
@@ -306,6 +354,10 @@
           "descripcion": "Un tren antiguo de vapor circula por vías rodeadas de un paisaje nevado bajo un cielo azul despejado.",
           "encaja": 10
         }
+      ],
+      "t": [
+        132.49,
+        140.15
       ]
     },
     {
@@ -323,7 +375,11 @@
         "unidad": "mushers",
         "texto": "se pasaron el suero en relevo"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        140.15,
+        152.08
+      ]
     },
     {
       "narracion": "Más de ciento cincuenta perros tirarían de los trineos a lo largo de toda la ruta. Cada equipo correría su tramo y entregaría el suero al siguiente.",
@@ -336,7 +392,11 @@
           "unidad": "perros",
           "texto": "tiraron de los trineos en el relevo"
         }
-      }
+      },
+      "t": [
+        152.08,
+        163.14
+      ]
     },
     {
       "narracion": "El primero en salir, ya de noche, fue Wild Bill Shannon, con nueve perros. Tenía por delante cincuenta y dos millas, unos ochenta y cuatro kilómetros.",
@@ -352,7 +412,11 @@
         "texto": "Wild Bill Shannon",
         "subtitulo": "El primer musher, con nueve perros"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        163.14,
+        175.33
+      ]
     },
     {
       "narracion": "Los termómetros llegaron a marcar cerca de cincuenta grados bajo cero, y el viento lo empeoraba todavía más. Imagina conducir toda la noche así.",
@@ -365,7 +429,11 @@
           "unidad": "°C",
           "texto": "marcó el termómetro, casi, en el peor momento"
         }
-      }
+      },
+      "t": [
+        175.33,
+        186.55
+      ]
     },
     {
       "narracion": "Aquel primer tramo salió caro: Shannon había empezado con nueve perros y terminó con seis.",
@@ -382,7 +450,11 @@
         "unidad": "perros",
         "texto": "menos tenía Shannon al terminar su tramo"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        186.55,
+        193.76
+      ]
     },
     {
       "narracion": "Un momento: dos palabras que vas a oír mucho. El musher es quien conduce el trineo. Y el perro guía es el que va en cabeza y marca el rumbo del equipo.",
@@ -397,7 +469,11 @@
             "Equipo: los perros que tiran del trineo"
           ]
         }
-      }
+      },
+      "t": [
+        193.76,
+        206.95
+      ]
     },
     {
       "narracion": "Mientras el suero avanzaba hacia el oeste, desde Nome salió a su encuentro Leonhard Seppala, uno de los mushers del relevo, con su perro guía, Togo.",
@@ -434,7 +510,11 @@
             ]
           ]
         }
-      }
+      },
+      "t": [
+        206.95,
+        218.37
+      ]
     },
     {
       "narracion": "Togo tenía doce años. Era el perro que guiaba el equipo de Seppala: iba el primero y decidía por dónde pasaban.",
@@ -450,7 +530,11 @@
         "texto": "Togo",
         "subtitulo": "Doce años, perro guía de Seppala"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        218.37,
+        227.35
+      ]
     },
     {
       "narracion": "Entre ida y vuelta, el equipo de Togo recorrió unos cuatrocientos veinte kilómetros. Fue el tramo más largo de todo el relevo, muy por encima del resto.",
@@ -463,7 +547,11 @@
           "unidad": "km",
           "texto": "recorrió el equipo de Togo, más que ningún otro"
         }
-      }
+      },
+      "t": [
+        227.35,
+        238.68
+      ]
     },
     {
       "narracion": "Para ahorrar tiempo, Seppala tomó un atajo por el mar de Norton, una enorme bahía del mar de Bering cubierta de hielo inestable.",
@@ -492,6 +580,10 @@
           "descripcion": "Vista aérea cenital de un trineo de perros desplazándose sobre un campo nevado con múltiples huellas.",
           "encaja": 8
         }
+      ],
+      "t": [
+        238.68,
+        248.29
       ]
     },
     {
@@ -507,7 +599,11 @@
             "Sensación de −65 °C"
           ]
         }
-      }
+      },
+      "t": [
+        248.29,
+        261.78
+      ]
     },
     {
       "narracion": "Seppala confió en su perro guía, y Togo llevó al equipo sano y salvo hasta la costa. Había salido bien el tramo más peligroso de toda la carrera.",
@@ -523,7 +619,11 @@
         "texto": "Togo guió al equipo",
         "subtitulo": "Sano y salvo hasta la costa"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        261.78,
+        272.21
+      ]
     },
     {
       "narracion": "Después de Seppala, el suero pasó por más manos. Equipo tras equipo, bajo la noche y la ventisca, cada musher hacía su parte y entregaba el paquete.",
@@ -552,6 +652,10 @@
           "descripcion": "Un perro tipo husky equipado con arnés corre por un camino forestal nevado en perspectiva de primera persona.",
           "encaja": 7
         }
+      ],
+      "t": [
+        272.21,
+        283.7
       ]
     },
     {
@@ -563,7 +667,11 @@
           "texto": "Nadie corrió más que Togo",
           "subtitulo": "Pero el mundo aplaudió a otro perro"
         }
-      }
+      },
+      "t": [
+        283.7,
+        293.46
+      ]
     },
     {
       "narracion": "El suero llegó a manos de Gunnar Kaasen, que conducía los últimos kilómetros hasta Nome. Su perro guía era un husky negro llamado Balto.",
@@ -579,7 +687,11 @@
         "texto": "Gunnar Kaasen y Balto",
         "subtitulo": "Los últimos kilómetros hasta Nome"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        293.46,
+        304.2
+      ]
     },
     {
       "narracion": "Kaasen salió con trece perros y más de ochenta kilómetros por delante, en plena ventisca.",
@@ -591,7 +703,11 @@
           "unidad": "perros",
           "texto": "tiraban del trineo de Kaasen"
         }
-      }
+      },
+      "t": [
+        304.2,
+        311.62
+      ]
     },
     {
       "narracion": "La tormenta era tan fuerte que el camino se perdía bajo la nieve, y Kaasen dependía de que Balto no se desviara.",
@@ -620,6 +736,10 @@
           "descripcion": "Paisaje nevado con árboles y ventisca de nieve arrastrada por el viento.",
           "encaja": 10
         }
+      ],
+      "t": [
+        311.62,
+        320.53
       ]
     },
     {
@@ -636,7 +756,11 @@
         "texto": "El trineo volcó",
         "subtitulo": "El suero, perdido en la nieve"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        320.53,
+        330.16
+      ]
     },
     {
       "narracion": "Kaasen buscó a gatas, con las manos desnudas, hasta dar con el paquete. Siguió adelante, y en la madrugada del dos de febrero de mil novecientos veinticinco el trineo entró en Nome.",
@@ -652,7 +776,11 @@
         "texto": "2 de febrero de 1925",
         "subtitulo": "El suero llega a Nome"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        330.16,
+        343.36
+      ]
     },
     {
       "narracion": "Habían pasado cinco días y medio desde que el suero salió de Nenana. Veinte mushers y más de ciento cincuenta perros lo habían conseguido.",
@@ -665,7 +793,11 @@
           "unidad": "días",
           "texto": "tardó el suero en llegar a Nome"
         }
-      }
+      },
+      "t": [
+        343.36,
+        353.8
+      ]
     },
     {
       "narracion": "En Nome, el suero se descongeló y se aplicó a la población. Unas tres semanas después, se levantó la cuarentena. El esfuerzo había valido la pena.",
@@ -681,7 +813,11 @@
         "texto": "El suero llegó a tiempo",
         "subtitulo": "Y la cuarentena se levantó"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        353.8,
+        366.35
+      ]
     },
     {
       "narracion": "Pero la carrera también costó vidas entre los perros. Varios murieron por el frío y el esfuerzo, y también hay que recordarlos.",
@@ -710,6 +846,10 @@
           "descripcion": "Un perro husky (o malamute) se encuentra sentado sobre un campo con hierba parcialmente cubierto de nieve.",
           "encaja": 7
         }
+      ],
+      "t": [
+        366.35,
+        376.53
       ]
     },
     {
@@ -739,7 +879,11 @@
           ],
           "destacado": 1
         }
-      }
+      },
+      "t": [
+        376.53,
+        387.42
+      ]
     },
     {
       "narracion": "Balto protagonizó una película y recorrió Estados Unidos en una gira de varios meses. El gran público conoció su cara y no la de Togo.",
@@ -755,7 +899,11 @@
         "texto": "Balto, estrella",
         "subtitulo": "Película y gira por Estados Unidos"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        387.42,
+        397.67
+      ]
     },
     {
       "narracion": "En diciembre de mil novecientos veinticinco se inauguró su estatua de bronce en Central Park, en Nueva York, donde sigue hoy.",
@@ -784,6 +932,10 @@
           "descripcion": "Se muestra una estatua de bronce de un perro en un entorno exterior, con un enfoque que alterna entre la figura completa y un detalle de su pata.",
           "encaja": 10
         }
+      ],
+      "t": [
+        397.67,
+        406.37
       ]
     },
     {
@@ -795,7 +947,11 @@
           "texto": "Togo, a la sombra",
           "subtitulo": "Seppala lo vivió con amargura"
         }
-      }
+      },
+      "t": [
+        406.37,
+        415.75
+      ]
     },
     {
       "narracion": "Y había otro detalle curioso: Balto era un perro de carga al que se consideraba demasiado lento para competir. Kaasen lo eligió de guía, y la elección sorprendió.",
@@ -811,7 +967,11 @@
         "texto": "Un perro de carga",
         "subtitulo": "Una elección que sorprendió"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        415.75,
+        428.69
+      ]
     },
     {
       "narracion": "Comparemos: el primer tramo, ochenta y cuatro kilómetros. El último, con Balto, más de ochenta. Y el del equipo de Togo, cuatrocientos veinte.",
@@ -836,7 +996,11 @@
             }
           ]
         }
-      }
+      },
+      "t": [
+        428.69,
+        441.21
+      ]
     },
     {
       "narracion": "Aun así, Togo y Seppala recibieron mucha menos atención que Balto y Kaasen. Pero la historia, con el tiempo, fue poniendo cada cosa en su sitio.",
@@ -852,7 +1016,11 @@
         "texto": "Menos atención",
         "subtitulo": "Togo y Seppala"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        441.21,
+        452.83
+      ]
     },
     {
       "narracion": "Togo murió en mil novecientos veintinueve, con dieciséis años.",
@@ -864,7 +1032,11 @@
           "unidad": "años",
           "texto": "tenía Togo cuando murió, en 1929"
         }
-      }
+      },
+      "t": [
+        452.83,
+        457.98
+      ]
     },
     {
       "narracion": "Hoy su cuerpo conservado se exhibe en la sede de la carrera Iditarod, en Wasilla, Alaska.",
@@ -893,6 +1065,10 @@
           "descripcion": "Un husky siberiano mayor descansa tranquilamente tumbado sobre el césped de un jardín junto a hortensias.",
           "encaja": 10
         }
+      ],
+      "t": [
+        457.98,
+        465.06
       ]
     },
     {
@@ -909,7 +1085,11 @@
         "texto": "Balto, en Cleveland",
         "subtitulo": "Museo de Historia Natural"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        465.06,
+        472.87
+      ]
     },
     {
       "narracion": "Y cada marzo, desde mil novecientos setenta y tres, la carrera de trineos Iditarod une Anchorage con Nome por rutas que en parte ya recorrieron aquellos equipos.",
@@ -925,7 +1105,11 @@
             "Sigue parte de las rutas de 1925"
           ]
         }
-      }
+      },
+      "t": [
+        472.87,
+        484.93
+      ]
     },
     {
       "narracion": "Hoy los perros de trineo corren por deporte. En mil novecientos veinticinco corrieron porque no había otra manera de llegar a tiempo.",
@@ -941,7 +1125,11 @@
         "texto": "Corrieron porque no había otra manera",
         "subtitulo": "Alaska, 1925"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        484.93,
+        493.66
+      ]
     },
     {
       "narracion": "Y la carrera no la ganaron un solo perro ni un solo hombre. Fueron veinte equipos, y muchos de sus conductores eran indígenas de Alaska.",
@@ -956,7 +1144,11 @@
             "Muchos mushers eran indígenas de Alaska"
           ]
         }
-      }
+      },
+      "t": [
+        493.66,
+        503.65
+      ]
     },
     {
       "narracion": "Así que, ¿quién fue el héroe? Los veinte mushers y los más de ciento cincuenta perros que se pasaron el suero a través de la ventisca.",
@@ -967,7 +1159,11 @@
           "texto": "El héroe fue el relevo entero",
           "subtitulo": "Con Togo y Balto a la cabeza"
         }
-      }
+      },
+      "t": [
+        503.65,
+        512.69
+      ]
     },
     {
       "narracion": "Con un perro guía de doce años que cruzó el mar helado, y con otro que guió el último tramo en medio de la ventisca.",
@@ -983,7 +1179,11 @@
         "texto": "Togo y Balto",
         "subtitulo": "Dos perros guía, un pueblo salvado"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        512.69,
+        521.12
+      ]
     },
     {
       "narracion": "Si te ha gustado esta historia, suscríbete: en el canal hay más relatos de animales que cambiaron la historia, como los elefantes de guerra y los gatos a lo largo de los siglos.",
@@ -999,7 +1199,11 @@
         "texto": "Curiosa Fauna",
         "subtitulo": "Animales que cambiaron la historia"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        521.12,
+        535.55
+      ]
     }
   ],
   "datos": [
@@ -1213,5 +1417,11 @@
       ],
       "verificado": true
     }
-  ]
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=KTcjTLYvGrc",
+    "subido": "2026-12-09T03:43Z",
+    "duracion": 535.7,
+    "programado": "2026-12-11T09:00:00Z"
+  }
 }
