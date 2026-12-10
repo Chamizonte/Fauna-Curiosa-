@@ -1,0 +1,24 @@
+{
+  "id": "20261210-1-salmon",
+  "formato": "momento",
+  "animal": "salmón",
+  "gancho_pantalla": "Un salmón escala una cascada",
+  "texto_tarjeta": "Un salmón no salta solo a base de cola: aprovecha la **ola** que forma el agua al pie de la cascada como **trampolín** para lanzarse hacia arriba.",
+  "datos": [
+    {
+      "afirmacion": "Los salmones saltan mejor cuando aprovechan la ola estacionaria al pie de la caída, que les ayuda a elevarse.",
+      "fuentes": [
+        "https://www.discoverwildlife.com/fish/how-do-salmon-make-it-upstream",
+        "https://www.pnnl.gov/publications/juvenile-coho-salmon-leaping-ability-and-behavior-experimental-culvert-test-bed"
+      ],
+      "verificado": true,
+      "nota": "PNNL (estudio con coho juvenil): el éxito del salto fue mayor en los peces que usaron el movimiento hacia delante de la ola estacionaria. Se redacta sin generalizar cifras."
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:11354883", "desde": 0.0, "hasta": 7.0, "nota": "Salmones saltando la cascada; es el momento entero."}
+  ],
+  "titulo": "El Salmón Que Escala Una Cascada Saltando 🐟",
+  "descripcion": "Los salmones remontan el río para desovar y, si hay una cascada, saltan. No lo hacen solo a fuerza de cola: se apoyan en la ola que se forma al pie de la caída para tomar impulso. En pocas palabras: el salmón usa la cascada como trampolín. #salmon #cascada #animales #fauna #naturaleza #curiosidades #migracion",
+  "etiquetas": ["salmón", "cascada", "salto", "animales", "curiosidades"]
+}
