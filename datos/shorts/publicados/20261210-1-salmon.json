@@ -16,9 +16,28 @@
     }
   ],
   "planos": [
-    {"clave": "pexels:11354883", "desde": 0.0, "hasta": 7.0, "nota": "Salmones saltando la cascada; es el momento entero."}
+    {
+      "clave": "pexels:11354883",
+      "desde": 0.0,
+      "hasta": 7.0,
+      "nota": "Salmones saltando la cascada; es el momento entero."
+    }
   ],
   "titulo": "El Salmón Que Escala Una Cascada Saltando 🐟",
   "descripcion": "Los salmones remontan el río para desovar y, si hay una cascada, saltan. No lo hacen solo a fuerza de cola: se apoyan en la ola que se forma al pie de la caída para tomar impulso. En pocas palabras: el salmón usa la cascada como trampolín. #salmon #cascada #animales #fauna #naturaleza #curiosidades #migracion",
-  "etiquetas": ["salmón", "cascada", "salto", "animales", "curiosidades"]
+  "etiquetas": [
+    "salmón",
+    "cascada",
+    "salto",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=ma5HRb0wYTU",
+    "fecha": "2026-12-10T16:00Z",
+    "subido": "2026-12-10T15:27Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
 }
