@@ -127,11 +127,11 @@ def musica():
 
 
 def numero_tarjeta():
-    """Número correlativo de la serie de tarjetas (#1, #2…)."""
+    """Número correlativo de la serie «¿Sabías que…?» (#1, #2…): tarjetas y momentos publicados."""
     n = 0
     for f in (DATOS / "shorts" / "publicados").glob("*.json"):
         try:
-            n += json.loads(f.read_text(encoding="utf-8")).get("formato") == "tarjeta"
+            n += json.loads(f.read_text(encoding="utf-8")).get("formato") in ("tarjeta", "momento")
         except ValueError:
             pass
     return n + 1
@@ -149,8 +149,10 @@ def montar_tarjeta(brief, bib, tmp):
         duracion = round(max(10.0, palabras / 3.0 + 3.0), 2)
     log(f"  duración de la {brief['formato']}: {duracion:.1f} s ({palabras} palabras, sin voz)")
     planos = preparar_planos(brief, bib, duracion, tmp, 1000, 760)  # ANCHO_MEDIA x ALTO_MEDIA de Tarjeta.tsx
-    numero = numero_tarjeta() if brief["formato"] == "tarjeta" else None
-    props = {"duracion": duracion, "titular": brief["gancho_pantalla"], "numero": numero,
+    numero = numero_tarjeta()
+    # el cartel de los momentos es siempre «¿Sabías que…? #N»: el dato va en el texto, no en el título
+    titular = "¿Sabías que…?" if brief["formato"] == "momento" else brief["gancho_pantalla"]
+    props = {"duracion": duracion, "titular": titular, "numero": numero,
              "texto": brief["texto_tarjeta"], "planos": planos, "musica": musica(), "volMusica": 0.45}
     return props, "Tarjeta"
 

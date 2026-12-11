@@ -16,7 +16,7 @@ from .util import DATOS, leer_jsonl, log
 PEND = DATOS / "shorts" / "pendientes"
 RECH = DATOS / "shorts" / "rechazados"
 FORMATOS = {"momento", "mito"}   # 2026-11-30: tarjeta, por_que y comparativa retirados
-ESP_MINIMA = 6   # nota de espectacularidad mínima del plano que abre el short (vídeo primero)
+ESP_MINIMA = {"momento": 6, "mito": 5}   # espectacularidad mínima del clip que abre el short
 CAMPOS = ["id", "formato", "animal", "gancho_pantalla", "datos", "planos", "titulo", "descripcion", "etiquetas"]
 
 
@@ -63,6 +63,27 @@ def senala_lo_que_no_se_ve(b, bib):
     return e
 
 
+def texto_momento(t):
+    """El texto de un «momento» se lee como una frase de verdad: empieza con la pregunta
+    «¿Sabías que…?» que lleva el dato, y sigue con frases completas que lo explican."""
+    e = []
+    if not t.startswith("¿Sabías que "):
+        e.append("momento: el texto debe empezar por «¿Sabías que …?» con el dato dentro de la pregunta")
+    elif "?" not in t[:160]:
+        e.append("momento: la pregunta «¿Sabías que …?» tiene que cerrarse (con «?») en la primera frase")
+    frases = [f for f in re.split(r"(?<=[.?!])\s+", t.strip()) if f]
+    if len(frases) < 2:
+        e.append("momento: después de la pregunta va al menos una frase que explique el dato")
+    cortas = [f for f in frases if len(f.split()) < 5]
+    if cortas:
+        e.append(f"momento: frase demasiado corta o suelta («{cortas[0]}»): junta las ideas en frases completas")
+    if re.search(r"\b(un|el) estudio de \d{4} (analizó|estudió)\b[^.]*\.$", t, re.I) and len(frases[-1].split()) < 9:
+        e.append("momento: no cierres con un dato de relleno sobre el estudio; cierra con lo más sorprendente")
+    if not t.rstrip().endswith((".", "!", "?")):
+        e.append("momento: el texto tiene que terminar en punto")
+    return e
+
+
 def errores(b, bib):
     tarjeta = b.get("formato") in ("tarjeta", "momento")   # sin voz: texto que se lee
     campos = CAMPOS + (["texto_tarjeta"] if tarjeta else ["guion"])
@@ -73,9 +94,11 @@ def errores(b, bib):
         e.append(f"formato desconocido: {b['formato']}")
     if tarjeta:
         n = len(texto_plano(b["texto_tarjeta"]).split())
-        lo, hi = (12, 30) if b["formato"] == "momento" else (30, 70)
+        lo, hi = (15, 40) if b["formato"] == "momento" else (30, 70)
         if not lo <= n <= hi:
             e.append(f"el texto de la {b['formato']} tiene {n} palabras ({lo}-{hi})")
+        if b["formato"] == "momento":
+            e += texto_momento(texto_plano(b["texto_tarjeta"]))
         if b["texto_tarjeta"].count("**") % 2:
             e.append("resaltado ** sin cerrar")
     else:
@@ -113,9 +136,19 @@ def errores(b, bib):
         if primero.get("tipo") == "foto":
             e.append("el primer plano es una foto: el short tiene que abrir con un vídeo en el que pase algo")
         nota = (primero.get("vision") or {}).get("espectacularidad")
-        if nota is not None and nota < ESP_MINIMA:
-            e.append(f"el primer plano es poco llamativo (espectacularidad {nota}, mínimo {ESP_MINIMA}): "
-                     f"abre con el momento más espectacular del animal")
+        minimo = ESP_MINIMA.get(b["formato"], 5)
+        if nota is not None and nota < minimo:
+            e.append(f"el primer plano es poco llamativo (espectacularidad {nota}, mínimo {minimo}): "
+                     f"elige otro de trabajo/top_momentos.txt")
+    # no repetir: el clip que abre no puede haber abierto otro short; el relleno, no en 30 días
+    from .biblioteca import relleno_reciente, uso_clips
+    aperturas, relleno = uso_clips(excluir_id=b.get("id"))
+    claves = [p.get("clave") for p in b["planos"]]
+    if claves and (claves[0] in aperturas or relleno_reciente(relleno, claves[0])):
+        e.append(f"el clip que abre ({claves[0]}) ya se ha usado en otro short: elige uno sin usar de trabajo/top_momentos.txt")
+    for c in set(claves[1:]):
+        if c in aperturas or relleno_reciente(relleno, c):
+            e.append(f"el clip {c} ya salió en otro short (abriéndolo o hace menos de 30 días): cámbialo")
     e += senala_lo_que_no_se_ve(b, bib)
     for p in b["planos"]:
         m = bib.get(p.get("clave"))

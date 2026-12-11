@@ -12,7 +12,7 @@ on:
       max_total:
         description: "Tope de clips a analizar con visión"
         required: false
-        default: "60"
+        default: "150"
 
 permissions:
   contents: write
@@ -24,7 +24,7 @@ concurrency:
 jobs:
   explorar:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
         with:
@@ -50,8 +50,8 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -m cf.espectacularidad
-      - name: Explorar
-        timeout-minutes: 40   # deja tiempo para guardar lo analizado aunque se corte
+      - name: Explorar el catálogo de animales (criba rápida + análisis de los mejores)
+        timeout-minutes: 150   # deja tiempo para guardar lo analizado aunque se corte
         continue-on-error: true   # si se corta por tiempo, lo analizado se guarda igual (no es un fallo)
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
@@ -60,9 +60,13 @@ jobs:
           VECTEEZY_ACCOUNT_ID: ${{ secrets.VECTEEZY_ACCOUNT_ID }}
           VECTEEZY_API_KEY: ${{ secrets.VECTEEZY_API_KEY }}
         run: |
-          python -m cf.explorador \
-            --animales "${{ github.event.inputs.animales }}" \
-            --nuevos 3 --fotos 1 --max-total "${{ github.event.inputs.max_total || '60' }}"
+          if [ -n "${{ github.event.inputs.animales }}" ]; then
+            # a mano, para un animal concreto: el explorador de siempre
+            python -m cf.explorador --animales "${{ github.event.inputs.animales }}" \
+              --nuevos 3 --fotos 1 --max-total "${{ github.event.inputs.max_total || '60' }}"
+          else
+            python -m cf.catalogo --max-analisis "${{ github.event.inputs.max_total || '150' }}" --max-criba 360
+          fi
       - name: Guardar la biblioteca en el repositorio
         if: always()   # se guarda lo analizado aunque la exploración falle o se corte
         run: |

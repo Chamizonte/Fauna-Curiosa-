@@ -32,6 +32,7 @@ class Candidato:
     etiquetas: list = field(default_factory=list)
     url_escaneo: str = ""   # versión ligera para analizar (Wikimedia ofrece 480p/360p)
     tipo: str = "video"     # "video" o "foto"
+    miniatura: str = ""     # imagen fija del vídeo (para la criba rápida del catálogo)
 
     @property
     def clave(self):
@@ -151,7 +152,7 @@ def _vecteezy_cred():
     return env("VECTEEZY_ACCOUNT_ID"), env("VECTEEZY_API_KEY")
 
 
-def vecteezy(consulta, maximo=30):
+def vecteezy(consulta, maximo=30, pagina=1):
     """Vídeos GRATUITOS de Vecteezy (licencia libre con atribución), sin IA, de 5 a 60 s.
     Buscar no gasta descargas: para analizarlos se usa la vista previa (con marca de agua);
     el archivo bueno se descarga solo al montar el short (cuenta para las 500 al mes)."""
@@ -160,7 +161,7 @@ def vecteezy(consulta, maximo=30):
         return []
     r = get_json(f"{VECTEEZY}/{cuenta}/resources", headers={"Authorization": f"Bearer {clave}"}, params={
         "term": consulta, "content_type": "video", "ai_generated": "false", "family_friendly": "true",
-        "duration": "5_60", "per_page": min(100, maximo), "sort_by": "relevance"})
+        "duration": "5_60", "per_page": min(100, maximo), "sort_by": "relevance", "page": pagina})
     out = []
     for v in r.get("resources", []):
         if not v.get("preview_url") or v.get("ai_generated"):
@@ -171,7 +172,7 @@ def vecteezy(consulta, maximo=30):
             pagina=f"https://www.vecteezy.com/video/{v['id']}", titulo=v.get("title") or "",
             autor="Vecteezy", licencia="Vecteezy Free License (con atribución)", duracion=0,
             ancho=int(dim.get("width") or 0), alto=int(dim.get("height") or 0),
-            etiquetas=v.get("tags") or [],
+            etiquetas=v.get("tags") or [], miniatura=v.get("thumbnail_2x_url") or v.get("thumbnail_url") or "",
         ))
     return out[:maximo]
 
@@ -264,12 +265,15 @@ def inaturalist(cientifico, maximo=20):
     return out
 
 
-def pixabay(consulta, maximo=30):
+def pixabay(consulta, maximo=30, pagina=1, categoria=None, orden="popular"):
     key = env("PIXABAY_API_KEY")
     if not key:
         return []
-    r = get_json("https://pixabay.com/api/videos/", params={
-        "key": key, "q": consulta, "per_page": min(200, maximo), "video_type": "film"})
+    params = {"key": key, "q": consulta, "per_page": max(3, min(200, maximo)), "video_type": "film",
+              "page": pagina, "order": orden, "safesearch": "true"}
+    if categoria:
+        params["category"] = categoria
+    r = get_json("https://pixabay.com/api/videos/", params=params)
     out = []
     for h in r.get("hits", []):
         v = h.get("videos", {})
@@ -281,16 +285,18 @@ def pixabay(consulta, maximo=30):
             titulo=h.get("tags", ""), autor=h.get("user", ""), licencia="Pixabay Content License",
             duracion=float(h.get("duration", 0)), ancho=mejor["width"], alto=mejor["height"],
             tamano_mb=round(mejor.get("size", 0) / 1e6, 1), etiquetas=h.get("tags", "").split(", "),
+            url_escaneo=(v.get("small") or v.get("tiny") or {}).get("url", ""),
+            miniatura=next((v[k].get("thumbnail") for k in ("small", "tiny", "medium") if v.get(k, {}).get("thumbnail")), ""),
         ))
     return out
 
 
-def pexels(consulta, maximo=30):
+def pexels(consulta, maximo=30, pagina=1):
     key = env("PEXELS_API_KEY")
     if not key:
         return []
     r = get_json("https://api.pexels.com/videos/search", headers={"Authorization": key},
-                 params={"query": consulta, "per_page": min(80, maximo)})
+                 params={"query": consulta, "per_page": min(80, maximo), "page": pagina})
     out = []
     for v in r.get("videos", []):
         archivos = [f for f in v.get("video_files", [])
@@ -303,6 +309,7 @@ def pexels(consulta, maximo=30):
             titulo=v.get("url", "").rstrip("/").split("/")[-1].replace("-", " "),
             autor=(v.get("user") or {}).get("name", ""), licencia="Pexels License",
             duracion=float(v.get("duration", 0)), ancho=f.get("width") or 0, alto=f.get("height") or 0,
+            url_escaneo=min(archivos, key=lambda x: x.get("width") or 9999)["link"], miniatura=v.get("image") or "",
         ))
     return out
 

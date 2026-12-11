@@ -60,10 +60,10 @@ jobs:
       - name: Cuántos guiones hacen falta
         id: cuantos
         run: |
-          # Se publican 4 al día: se mantiene un colchón de 12 guiones (3 días).
+          # Se publican 2 al día: se mantiene un colchón de 6 guiones (3 días), como mucho 4 por noche.
           pend=$(ls datos/shorts/pendientes | grep -v '^prueba-' | wc -l)
           n="${{ github.event.inputs.cantidad }}"
-          [ -z "$n" ] && n=$(( 12 - pend )) && [ "$n" -gt 8 ] && n=8
+          [ -z "$n" ] && n=$(( 6 - pend )) && [ "$n" -gt 4 ] && n=4
           [ "$n" -lt 0 ] && n=0
           if [ "${{ github.event_name }}" != "workflow_dispatch" ] && ls datos/shorts/pendientes datos/shorts/publicados | grep -q "^$(date -u +%Y%m%d)-"; then
             echo "La sala ya escribió hoy: no hace falta repetir"; n=0
