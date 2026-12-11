@@ -1,0 +1,38 @@
+{
+  "id": "20261211-2-lince-iberico",
+  "formato": "momento",
+  "animal": "lince ibérico",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "Un **lince ibérico** adulto necesita **un conejo al día**: en Doñana, entre el **75 y el 93 %** de lo que come son conejos.",
+  "datos": [
+    {
+      "afirmacion": "Un lince ibérico adulto necesita aproximadamente un conejo al día (las hembras con crías, unos tres).",
+      "fuentes": [
+        "https://wildcatconservation.org/wild-cats/eurasia/iberian-lynx/",
+        "https://en.wikipedia.org/wiki/Iberian_lynx",
+        "https://scienceinsights.org/what-does-the-iberian-lynx-eat/"
+      ],
+      "verificado": true,
+      "nota": "Wikipedia (cita a Ward 2004, informe para la Comisión Europea) y ScienceInsights confirman un conejo al día para un adulto; las hembras con crías, tres."
+    },
+    {
+      "afirmacion": "Los conejos suponen en torno al 75 % o más de la dieta del lince ibérico (75-93 % en Doñana); el lince es un especialista en conejo.",
+      "fuentes": [
+        "https://wildcatconservation.org/wild-cats/eurasia/iberian-lynx/",
+        "https://sciencedaily.com/releases/2011/07/110705081111.htm"
+      ],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pexels:28167731",
+      "desde": 2.0,
+      "hasta": 12.0,
+      "nota": "lince ibérico bebe en una charca con luz dorada; esp 6, cal 5"
+    }
+  ],
+  "titulo": "El Lince Ibérico Que Vive De Conejos 🐈",
+  "descripcion": "El lince ibérico es un especialista: la mayor parte de su dieta son conejos (entre el 75 y el 93 % en Doñana). Un adulto necesita en torno a un conejo al día, y una hembra con crías, unos tres. Por eso la caída de los conejos puso en peligro a la especie. En pocas palabras: sin conejos no hay linces. #lince #linceiberico #felinos #animales #curiosidades #fauna #naturaleza #shorts",
+  "etiquetas": ["lince ibérico", "lince", "felinos", "animales", "fauna"]
+}

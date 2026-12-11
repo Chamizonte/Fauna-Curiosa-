@@ -1,0 +1,36 @@
+{
+  "id": "20261211-5-mariquita",
+  "formato": "mito",
+  "animal": "mariquita",
+  "gancho_pantalla": "Sus puntos son sus años",
+  "guion": "Una mariquita con siete puntos tiene siete años. Eso cuentan muchos. Hay especies con siete puntos, otras con otro número y otras sin ninguno. Y es un insecto que rara vez cumple un año, aunque algunas especies viven dos o tres, con o sin puntos. ¿Se cuenta la edad en sus puntos? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "El número de puntos no indica la edad de una mariquita: hay gran variación de colores y patrones incluso dentro de la misma especie.",
+      "fuentes": [
+        "https://uwm.edu/field-station/bug-of-the-week/ladybugs-three/",
+        "https://sandiegozoowildlifealliance.org/story-hub/2020/05/06/ladybug-ladybug/"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Hay mariquitas con siete puntos, con otro número y sin puntos (rayadas o de un solo color); la mayoría vive en torno a un año y algunas especies viven dos o tres.",
+      "fuentes": [
+        "https://sandiegozoowildlifealliance.org/story-hub/2020/05/06/ladybug-ladybug/",
+        "https://uwm.edu/field-station/bug-of-the-week/ladybugs-three/"
+      ],
+      "verificado": true,
+      "nota": "UWM: 'rara vez llega a cumplir su primer año'. San Diego Zoo: algunas especies viven 2-3 años, tengan o no puntos."
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:855199", "desde": 0.0, "hasta": 4.0, "nota": "pareja de mariquitas sobre vegetación; esp 6"},
+    {"clave": "pixabay:120355", "desde": 0.0, "hasta": 3.5, "nota": "mariquita trepa por el tallo; se ven los puntos"},
+    {"clave": "pexels:855199", "desde": 5.0, "hasta": 9.0, "nota": "otro tramo de las mariquitas"},
+    {"clave": "pixabay:120355", "desde": 4.0, "hasta": 8.0, "nota": "mariquita sigue trepando"},
+    {"clave": "pexels:855199", "desde": 9.5, "hasta": 13.5, "nota": "cierre con la pareja"}
+  ],
+  "titulo": "¿Cuenta Una Mariquita Su Edad En Los Puntos? 🐞",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: No. Los puntos no indican la edad: hay muchos colores y patrones incluso dentro de una misma especie, y existen mariquitas rayadas o sin puntos. Una mariquita rara vez llega a cumplir un año y algunas especies viven dos o tres, tengan los puntos que tengan. #mariquita #insectos #animales #curiosidades #fauna #shorts",
+  "etiquetas": ["mariquita", "insectos", "animales", "curiosidades", "fauna"]
+}

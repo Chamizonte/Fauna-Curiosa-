@@ -1,0 +1,29 @@
+{
+  "id": "20261211-1-cocodrilo",
+  "formato": "momento",
+  "animal": "cocodrilo",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "Se lanza al río en un segundo, pero un **cocodrilo** en reposo puede **aguantar una hora o más** bajo el agua sin respirar.",
+  "datos": [
+    {
+      "afirmacion": "Un cocodrilo en reposo puede permanecer sumergido una hora o más (según temperatura y actividad); en cocodrilos de agua salada se han registrado inmersiones de hasta varias horas.",
+      "fuentes": [
+        "https://www.pbs.org/wgbh/nova/crocs/dinosaurs/dinosaurs3.html",
+        "https://www.discoverwildlife.com/news/water-temperature-affects-how-long-crocodiles-can-hold-their-breath"
+      ],
+      "verificado": true,
+      "nota": "NOVA/PBS: máximo del orden de 'una hora o dos', depende de temperatura y actividad. Discover Wildlife: Franklin vio inmersiones de hasta siete horas. Se afirma solo 'una hora o más' y 'en reposo'."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pixabay:173059",
+      "desde": 0.5,
+      "hasta": 7.0,
+      "nota": "cocodrilo descansa y se lanza violentamente al agua; esp 9"
+    }
+  ],
+  "titulo": "El Cocodrilo Que Se Lanza Al Río Y Aguanta Una Hora Sin Respirar 🐊",
+  "descripcion": "Un cocodrilo salta desde la orilla al agua en un instante. Lo que no se ve es lo que viene después: en reposo, los cocodrilos pueden permanecer sumergidos una hora o más, y en cocodrilos de agua salada se han medido inmersiones aún más largas. El tiempo depende de la temperatura del agua y de lo activo que esté el animal. En pocas palabras: el cocodrilo es explosivo y a la vez un campeón de aguantar la respiración. #cocodrilo #reptiles #animales #curiosidades #fauna #naturaleza #shorts",
+  "etiquetas": ["cocodrilo", "reptiles", "animales", "curiosidades", "fauna"]
+}

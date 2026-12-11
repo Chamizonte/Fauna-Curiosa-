@@ -1,0 +1,35 @@
+{
+  "id": "20261211-4-ballena-azul",
+  "formato": "mito",
+  "animal": "ballena azul",
+  "gancho_pantalla": "Su corazón es como un coche",
+  "guion": "El corazón de una ballena azul es del tamaño de un coche. Es lo que se repite desde hace décadas. Es el corazón más grande que se conoce. El que se midió en 2014, de una ballena de veinticuatro metros, pesó casi doscientos kilos y medía metro y medio. ¿Cabe un coche en ese corazón? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "Un corazón de ballena azul medido en 2014 (ejemplar de 24 m varado en Terranova) pesó unos 199,5 kg (440 libras) y medía unos 1,5 m de la aorta a la cámara inferior.",
+      "fuentes": [
+        "https://www.guinnessworldrecords.com/world-records/largest-heart",
+        "https://scienceinsights.org/how-big-are-whale-hearts-size-weight-and-function/"
+      ],
+      "verificado": true,
+      "nota": "Scienceinsights da 180 kg y 175 kg para otros ejemplares (cita a National Geographic); Guinness da 199,5 kg. En el guion se dice 'casi doscientos kilos' para el ejemplar de 2014."
+    },
+    {
+      "afirmacion": "El corazón de ballena azul es el más grande conocido y la comparación clásica con un coche se ha revisado a la baja tras estudiar ese ejemplar.",
+      "fuentes": [
+        "https://www.guinnessworldrecords.com/world-records/largest-heart",
+        "https://scienceinsights.org/how-big-are-whale-hearts-size-weight-and-function/"
+      ],
+      "verificado": true,
+      "nota": "Guinness indica que la comparación con un Beetle quedó muy por debajo de las cifras clásicas. Scienceinsights dice que 'tamaño de coche pequeño' es una analogía laxa."
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:19460372", "desde": 0.0, "hasta": 3.5, "nota": "plano aéreo de la ballena azul en aguas turquesas; esp 7"},
+    {"clave": "pexels:19460372", "desde": 3.5, "hasta": 6.5, "nota": "mismo clip, tramo central, cuerpo completo"},
+    {"clave": "pexels:19460372", "desde": 6.5, "hasta": 9.5, "nota": "cierre con el cuerpo entero"}
+  ],
+  "titulo": "¿Es Del Tamaño De Un Coche El Corazón De Una Ballena Azul? 🐋",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: Es el corazón más grande conocido, pero la comparación con un coche se ha revisado a la baja. El de una ballena azul de 24 metros estudiado en 2014 pesó unos 200 kilos y medía en torno a metro y medio: más bien como un carrito de golf o un piano pequeño. #ballenaazul #ballenas #animales #curiosidades #fauna #shorts",
+  "etiquetas": ["ballena azul", "ballenas", "corazón", "animales", "curiosidades"]
+}
