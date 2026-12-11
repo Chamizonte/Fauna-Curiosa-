@@ -16,12 +16,16 @@ El dato añade valor, pero el gancho es la imagen. Por eso el orden es siempre:
    (`trabajo/top_momentos.txt`, o `python -m cf.biblioteca --top 40`), ordenada por
    `esp` (espectacularidad 1-10 que puso la visión: 9-10 caza, ataque, nacimiento, pelea,
    salto; 6-8 acción clara; 3-5 el animal se mueve sin más). `«…»` resume lo que pasa.
-2. **Busca el dato que explica ESO** que se ve (por qué lo hace, cómo puede, qué récord es).
-3. **Escribe** alrededor del momento: el gancho en pantalla cuenta lo que está pasando.
-- El primer plano es SIEMPRE un vídeo con `esp` ≥ 6 (mejor 8+). Nunca una foto. El control
-  de calidad rechaza el guion si no.
+2. **Cuenta lo que pasa en el vídeo** y añade lo curioso que lo explica (por qué lo hace, cómo
+   puede, qué récord es). No hace falta partir de una gran curiosidad: el vídeo manda y el texto
+   lo acompaña. Si no encuentras nada sorprendente verificable, describe bien lo que pasa.
+3. **Escribe** alrededor del momento.
+- El animal es el que salga en el clip (el buscador recorre catálogos enteros; la especie la dice la visión).
+- El primer plano es SIEMPRE un vídeo (nunca una foto): en `momento` con `esp` ≥ 6, en `mito` ≥ 5.
+  Usa los mejores de `trabajo/top_momentos.txt`, de arriba abajo.
+- **No se repite**: el clip que abre un short no vuelve a abrir otro nunca, y un clip de relleno no
+  vuelve a salir en 30 días (la lista ya quita los usados; el control de calidad lo comprueba).
 - Si el dato es fantástico pero ningún clip lo muestra, no sirve para un short.
-- Un clip que ya abre otro short no vuelve a abrir uno nuevo (la lista ya los quita).
 
 **Nunca señales lo que no se ve.** Frases como «mira cómo come», «fíjate cómo salta»,
 «aquí lo ves cazando» o «en pantalla…» solo se pueden decir si en ESE plano se ve esa
@@ -72,11 +76,19 @@ verificada va en la descripción. Si el vídeo responde, no hay gancho ni coment
 ### Formato `momento` (vídeo primero puro; sustituye a la antigua `tarjeta`)
 El formato de los canales de animales que más crecen: un solo momento brutal, corto, que se ve
 dos o tres veces seguidas (bucle). Sin voz.
-- Va `texto_tarjeta` (12-30 palabras) en lugar de `guion`: una frase que explica lo que se ve
-  y el dato que sorprende. Marca con `**así**` 2-3 palabras clave.
+- Va `texto_tarjeta` (15-40 palabras) en lugar de `guion`. El cartel de arriba es siempre
+  «¿Sabías que…? #N» (lo pone el montaje): el dato va en el TEXTO, no en el título.
+- El texto empieza con la pregunta **«¿Sabías que …?» que ya lleva el dato**, y sigue con 1-2
+  frases completas que lo explican y conectan con lo que se ve. Frases bien construidas, sin
+  frases sueltas ni datos de relleno. Marca con `**así**` 2-3 palabras clave.
+  - MAL: «La lengua de un león está cubierta de espinas huecas que miran hacia atrás, como las de
+    un gato. Un estudio de 2018 analizó seis felinos.» (no hay pregunta, el dato bueno se lo
+    queda el título y la última frase no aporta nada).
+  - BIEN: «¿Sabías que la lengua del león es como una **lija**? Está cubierta de **espinas huecas**
+    que miran hacia atrás, como las de un gato, y le sirven para arrancar la carne del hueso.»
 - 1-2 planos del MISMO clip, `esp` ≥ 8 si puede ser; entre 6 y 12 s en pantalla en total
   (`hasta - desde`). Elige el tramo donde pasa lo bueno (mira `escenas` y `destacado`).
-- `gancho_pantalla`: «¿Sabías que…?» o lo que pasa en 4-6 palabras.
+- `gancho_pantalla`: pon «¿Sabías que…?» (el montaje lo numera: «¿Sabías que…? #26»).
 - `titulo`: lo que pasa, como suceso: «La Garza Que Se Traga Un Pez Entero 🐟». Nada de preguntas
   de examen.
 - `descripcion`: 3-4 frases con el dato y su explicación, «En pocas palabras: …» y 5-8 hashtags

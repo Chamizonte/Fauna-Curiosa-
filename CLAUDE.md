@@ -2,7 +2,7 @@
 
 Canal de YouTube de divulgación sobre animales (@CuriosaFauna-y3s), en español de España.
 Este repositorio produce y publica automáticamente:
-- 4 Shorts al día.
+- 2 Shorts al día (13:00 y 21:00 de España; desde el 2026-12-11).
 - 3 vídeos largos al mes (días 1, 11 y 21).
 
 ## Principios (no negociables)
@@ -14,12 +14,15 @@ Este repositorio produce y publica automáticamente:
 6. **Cambios de código por PR.** Los agentes pueden editar `playbook.yaml` y datos, pero los cambios de código se proponen en un PR para revisión humana. Nunca auto-merge.
 
 ## Mapa del repositorio
-- Shorts (v2, en producción, VÍDEO PRIMERO): `explorador.yml` (00:30 UTC, llena `datos/biblioteca` buscando
-  momentos de acción; la visión pone nota de espectacularidad 1-10, `cf/espectacularidad.py` a los antiguos) →
+- Shorts (v2, en producción, VÍDEO PRIMERO): `explorador.yml` (00:30 UTC) ejecuta `cf/catalogo.py`: recorre
+  los catálogos de animales de Pixabay, Pexels y Vecteezy por páginas (cursores en `datos/biblioteca/cursores.json`),
+  criba rápida por miniatura con Gemini, análisis completo de los mejores (espectacularidad 1-10, especie) y
+  cuenta para cuántos días queda material bueno sin usar (`python -m cf.biblioteca --stock`). No se repite el clip
+  que abre un short; el relleno, no en 30 días →
   `sala-redaccion.yml` (02:30 UTC con repescas a las 04:15 y 06:00; Claude escribe guiones en
   `datos/shorts/pendientes`, con el reparto de formatos que da `cf/rendimiento.py` según las visitas) →
   `programar-shorts.yml` (varias veces al día y al acabar la sala; `cf/programar_shorts.py` sube a YouTube
-  PROGRAMADOS los shorts de las próximas 28 h, 09/13/17/21 h de España; mueve el guion a `datos/shorts/publicados`).
+  PROGRAMADOS los shorts de las próximas 28 h, 13 y 21 h de España; mueve el guion a `datos/shorts/publicados`).
   `publicar-short.yml` solo manual (publica ya).
   Código en `cf/`, montaje en `remotion/`.
 - La v1 (`generador_shorts.py`, `generador_video.py`) se retiró el 2026-11-16: no hay respaldo.

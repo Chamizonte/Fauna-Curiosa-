@@ -29,7 +29,7 @@ from zoneinfo import ZoneInfo
 
 from .util import DATOS, log
 
-HORAS = [9, 13, 17, 21]                 # hora de España
+HORAS = [13, 21]                        # hora de España (2 shorts al día desde el 2026-12-11)
 ES = ZoneInfo("Europe/Madrid")
 PACIFICO = ZoneInfo("America/Los_Angeles")  # la cuota de YouTube se reinicia a medianoche de allí
 MARGEN = dt.timedelta(minutes=20)
@@ -113,8 +113,20 @@ def programar_uno(ahora):
     if not libres or subidas_hoy(ahora) >= MAX_DIA_CUOTA:
         return False
     turno = libres[0]
+    abiertos = set()
+    for g in PUBL.glob("*.json"):   # clips que ya abrieron un short publicado
+        planos = json.loads(g.read_text(encoding="utf-8")).get("planos") or []
+        if planos:
+            abiertos.add(planos[0].get("clave"))
     for f in en_orden(turno):
         brief = json.loads(f.read_text(encoding="utf-8"))
+        if brief.get("planos") and brief["planos"][0].get("clave") in abiertos:
+            log(f"⚠️ {f.name} abre con un clip que ya abrió otro short: se aparta para reescribirlo")
+            RECH.mkdir(parents=True, exist_ok=True)
+            shutil.move(str(f), RECH / f.name)
+            (RECH / f"{f.stem}.motivo.txt").write_text(
+                "el clip que abre ya se usó para abrir otro short publicado: elige uno sin usar", encoding="utf-8")
+            continue
         log(f"Turno {turno.astimezone(ES):%d/%m %H:%M} (España) → {f.name} ({brief['formato']}, {brief['animal']})")
         try:
             mp4, con_voz = montar(f)
