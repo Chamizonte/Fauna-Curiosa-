@@ -24,13 +24,52 @@
     }
   ],
   "planos": [
-    {"clave": "pexels:855199", "desde": 0.0, "hasta": 4.0, "nota": "pareja de mariquitas sobre vegetación; esp 6"},
-    {"clave": "pixabay:120355", "desde": 0.0, "hasta": 3.5, "nota": "mariquita trepa por el tallo; se ven los puntos"},
-    {"clave": "pexels:855199", "desde": 5.0, "hasta": 9.0, "nota": "otro tramo de las mariquitas"},
-    {"clave": "pixabay:120355", "desde": 4.0, "hasta": 8.0, "nota": "mariquita sigue trepando"},
-    {"clave": "pexels:855199", "desde": 9.5, "hasta": 13.5, "nota": "cierre con la pareja"}
+    {
+      "clave": "pexels:855199",
+      "desde": 0.0,
+      "hasta": 4.0,
+      "nota": "pareja de mariquitas sobre vegetación; esp 6"
+    },
+    {
+      "clave": "pixabay:120355",
+      "desde": 0.0,
+      "hasta": 3.5,
+      "nota": "mariquita trepa por el tallo; se ven los puntos"
+    },
+    {
+      "clave": "pexels:855199",
+      "desde": 5.0,
+      "hasta": 9.0,
+      "nota": "otro tramo de las mariquitas"
+    },
+    {
+      "clave": "pixabay:120355",
+      "desde": 4.0,
+      "hasta": 8.0,
+      "nota": "mariquita sigue trepando"
+    },
+    {
+      "clave": "pexels:855199",
+      "desde": 9.5,
+      "hasta": 13.5,
+      "nota": "cierre con la pareja"
+    }
   ],
   "titulo": "¿Cuenta Una Mariquita Su Edad En Los Puntos? 🐞",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: No. Los puntos no indican la edad: hay muchos colores y patrones incluso dentro de una misma especie, y existen mariquitas rayadas o sin puntos. Una mariquita rara vez llega a cumplir un año y algunas especies viven dos o tres, tengan los puntos que tengan. #mariquita #insectos #animales #curiosidades #fauna #shorts",
-  "etiquetas": ["mariquita", "insectos", "animales", "curiosidades", "fauna"]
+  "etiquetas": [
+    "mariquita",
+    "insectos",
+    "animales",
+    "curiosidades",
+    "fauna"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=uGS8-2qUPTk",
+    "fecha": "2026-12-12T20:00Z",
+    "subido": "2026-12-11T19:11Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
