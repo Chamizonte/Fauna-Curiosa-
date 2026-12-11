@@ -25,11 +25,40 @@
     }
   ],
   "planos": [
-    {"clave": "pexels:19460372", "desde": 0.0, "hasta": 3.5, "nota": "plano aéreo de la ballena azul en aguas turquesas; esp 7"},
-    {"clave": "pexels:19460372", "desde": 3.5, "hasta": 6.5, "nota": "mismo clip, tramo central, cuerpo completo"},
-    {"clave": "pexels:19460372", "desde": 6.5, "hasta": 9.5, "nota": "cierre con el cuerpo entero"}
+    {
+      "clave": "pexels:19460372",
+      "desde": 0.0,
+      "hasta": 3.5,
+      "nota": "plano aéreo de la ballena azul en aguas turquesas; esp 7"
+    },
+    {
+      "clave": "pexels:19460372",
+      "desde": 3.5,
+      "hasta": 6.5,
+      "nota": "mismo clip, tramo central, cuerpo completo"
+    },
+    {
+      "clave": "pexels:19460372",
+      "desde": 6.5,
+      "hasta": 9.5,
+      "nota": "cierre con el cuerpo entero"
+    }
   ],
   "titulo": "¿Es Del Tamaño De Un Coche El Corazón De Una Ballena Azul? 🐋",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: Es el corazón más grande conocido, pero la comparación con un coche se ha revisado a la baja. El de una ballena azul de 24 metros estudiado en 2014 pesó unos 200 kilos y medía en torno a metro y medio: más bien como un carrito de golf o un piano pequeño. #ballenaazul #ballenas #animales #curiosidades #fauna #shorts",
-  "etiquetas": ["ballena azul", "ballenas", "corazón", "animales", "curiosidades"]
+  "etiquetas": [
+    "ballena azul",
+    "ballenas",
+    "corazón",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=znKaEIgFvRM",
+    "fecha": "2026-12-12T12:00Z",
+    "subido": "2026-12-11T16:56Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
