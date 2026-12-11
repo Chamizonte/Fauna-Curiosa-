@@ -24,13 +24,52 @@
     }
   ],
   "planos": [
-    {"clave": "pixabay:304418", "desde": 0.0, "hasta": 4.0, "nota": "koala come hojas de eucalipto en primer plano; esp 6"},
-    {"clave": "pexels:36134032", "desde": 2.0, "hasta": 6.0, "nota": "koala trepa y come eucalipto; esp 6"},
-    {"clave": "pixabay:304418", "desde": 5.0, "hasta": 9.0, "nota": "otro tramo del koala comiendo"},
-    {"clave": "pexels:36134032", "desde": 10.0, "hasta": 14.0, "nota": "koala mastica hojas"},
-    {"clave": "pixabay:304418", "desde": 10.0, "hasta": 14.0, "nota": "cierre con el koala comiendo"}
+    {
+      "clave": "pixabay:304418",
+      "desde": 0.0,
+      "hasta": 4.0,
+      "nota": "koala come hojas de eucalipto en primer plano; esp 6"
+    },
+    {
+      "clave": "pexels:36134032",
+      "desde": 2.0,
+      "hasta": 6.0,
+      "nota": "koala trepa y come eucalipto; esp 6"
+    },
+    {
+      "clave": "pixabay:304418",
+      "desde": 5.0,
+      "hasta": 9.0,
+      "nota": "otro tramo del koala comiendo"
+    },
+    {
+      "clave": "pexels:36134032",
+      "desde": 10.0,
+      "hasta": 14.0,
+      "nota": "koala mastica hojas"
+    },
+    {
+      "clave": "pixabay:304418",
+      "desde": 10.0,
+      "hasta": 14.0,
+      "nota": "cierre con el koala comiendo"
+    }
   ],
   "titulo": "¿Se Colocan Los Koalas Con El Eucalipto? 🐨",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: No hay evidencia de que el eucalipto «coloque» al koala. Sus hojas contienen compuestos tóxicos para casi cualquier otro animal, pero el koala los desintoxica con rapidez. Lo que sí tienen es muy pocas calorías, y por eso el koala descansa unas 18-22 horas al día para ahorrar energía. #koala #marsupiales #animales #curiosidades #fauna #shorts",
-  "etiquetas": ["koala", "eucalipto", "marsupiales", "animales", "curiosidades"]
+  "etiquetas": [
+    "koala",
+    "eucalipto",
+    "marsupiales",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=3G0tehbo5BA",
+    "fecha": "2026-12-11T20:00Z",
+    "subido": "2026-12-11T16:35Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
