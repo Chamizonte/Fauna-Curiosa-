@@ -1,0 +1,17 @@
+{
+  "id": "20261212-2-tigre",
+  "formato": "momento",
+  "animal": "tigre",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que un cachorro de tigre pasa unos **dos años** pegado a su madre? Con ella aprende a **cazar**: la acompaña desde las primeras semanas y a los seis meses ya empieza a derribar presas.",
+  "datos": [
+    {"afirmacion": "Los cachorros de tigre permanecen con su madre unos dos años (18 meses a 3 años según la fuente).", "fuentes": ["https://animals.sandiegozoo.org/node/87", "https://animaldiversity.org/site/accounts/information/Panthera_tigris.html"], "verificado": true, "nota": "Rango 18 meses-3 años; se dice «unos dos años»."},
+    {"afirmacion": "Acompañan a la madre desde unas ocho semanas y hacia los seis meses empiezan a derribar presas.", "fuentes": ["https://animals.sandiegozoo.org/node/87", "https://www.deccanherald.com/dhie/environment/2026/07/28/how-tiger-mothers-raise-their-cubs"], "verificado": true, "nota": "Texto prudente: «ya empieza a derribar presas» con la madre; las cifras varían según fuente."}
+  ],
+  "planos": [
+    {"clave": "pexels:30245161", "desde": 4.0, "hasta": 14.0, "nota": "esp 7, tigresa y cachorro caminando juntos"}
+  ],
+  "titulo": "La Tigresa Y Su Cachorro, Dos Años Juntos 🐅",
+  "descripcion": "Los cachorros de tigre viven unos dos años con su madre (entre 18 meses y 3 años). La acompañan desde las primeras semanas y a los seis meses ya empiezan a participar en la caza. En pocas palabras: la madre es su escuela. #tigre #cachorro #felinos #animales #fauna #curiosidades #shorts",
+  "etiquetas": ["tigre", "cachorro de tigre", "felinos", "animales", "curiosidades"]
+}

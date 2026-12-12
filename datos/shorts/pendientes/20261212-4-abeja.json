@@ -1,0 +1,19 @@
+{
+  "id": "20261212-4-abeja",
+  "formato": "mito",
+  "animal": "abeja",
+  "gancho_pantalla": "Una abeja muere si te pica",
+  "guion": "Una abeja muere si te pica. Seguro que lo has oído. La obrera de la abeja melífera defiende la colmena con un aguijón lleno de pequeños garfios. Las reinas y los abejorros, en cambio, tienen el aguijón liso y pueden picar varias veces. Y esos garfios se enganchan sobre todo en la piel gruesa de los mamíferos. ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {"afirmacion": "La obrera de abeja melífera tiene aguijón con garfios que se clava en la piel gruesa de los mamíferos; al soltarse se desgarra el abdomen y muere.", "fuentes": ["https://www.pbs.org/newshour/science/honeybee-sting-kill-bee", "https://www.discoverwildlife.com/wildlife/insects-invertebrates/why-do-bees-die-after-it-stings-you"], "verificado": true, "nota": "La respuesta es matizada: la obrera de Apis mellifera suele morir al picar a un mamífero."},
+    {"afirmacion": "Reinas de abeja melífera, abejorros y la mayoría de abejas tienen el aguijón liso y pueden picar varias veces.", "fuentes": ["https://www.pbs.org/newshour/science/honeybee-sting-kill-bee", "https://www.discoverwildlife.com/wildlife/insects-invertebrates/why-do-bees-die-after-it-stings-you"], "verificado": true}
+  ],
+  "planos": [
+    {"clave": "pexels:16590273", "desde": 0.0, "hasta": 3.0, "nota": "esp 5, abeja con polen en flores"},
+    {"clave": "wikimedia:125032033", "desde": 0.0, "hasta": 3.0, "nota": "foto de abeja melífera, barrido lento"},
+    {"clave": "pexels:16590273", "desde": 3.0, "hasta": 6.0, "nota": "segundo tramo del clip"}
+  ],
+  "titulo": "¿Muere una abeja cuando pica?",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: depende. La obrera de la abeja melífera suele morir tras picar a un mamífero, porque su aguijón con garfios se queda clavado en la piel gruesa y al soltarse se desgarra el abdomen. Pero reinas, abejorros, avispas y la mayoría de las abejas tienen el aguijón liso y pueden picar varias veces. #abejas #mitos #insectos #animales #curiosidades #shorts",
+  "etiquetas": ["abeja", "aguijón", "mitos", "insectos", "curiosidades"]
+}

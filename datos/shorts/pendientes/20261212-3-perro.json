@@ -1,0 +1,19 @@
+{
+  "id": "20261212-3-perro",
+  "formato": "mito",
+  "animal": "perro",
+  "gancho_pantalla": "Los perros ven en blanco y negro",
+  "guion": "Los perros ven el mundo en blanco y negro. Llevamos décadas oyéndolo. Sus ojos tienen solo dos tipos de conos, las células que detectan el color. Los nuestros, tres. Y para un perro, el rojo se parece a un marrón oscuro, y la hierba verde, a paja seca. ¿Los perros ven en blanco y negro? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {"afirmacion": "Los perros tienen dos tipos de conos (visión dicromática) frente a los tres humanos; distinguen sobre todo azules y amarillos.", "fuentes": ["https://www.akc.org/expert-advice/lifestyle/can-dogs-see-color/", "https://vcahospitals.com/know-your-pet/do-dogs-see-color"], "verificado": true},
+    {"afirmacion": "El rojo se les ve marrón oscuro o grisáceo y el verde se parece al amarillo/heno; la creencia del blanco y negro es un mito.", "fuentes": ["https://www.akc.org/expert-advice/lifestyle/can-dogs-see-color/", "https://vcahospitals.com/know-your-pet/do-dogs-see-color"], "verificado": true}
+  ],
+  "planos": [
+    {"clave": "pixabay:135025", "desde": 0.0, "hasta": 4.0, "nota": "esp 6, perro choca los cinco"},
+    {"clave": "pixabay:135025", "desde": 4.0, "hasta": 8.0, "nota": "segundo tramo del mismo clip"},
+    {"clave": "pixabay:135025", "desde": 8.0, "hasta": 12.0, "nota": "tercer tramo del mismo clip"}
+  ],
+  "titulo": "¿Ven los perros en blanco y negro?",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: es un mito. Los perros tienen dos tipos de conos y ven sobre todo azules y amarillos; el rojo y el verde los confunden y les resultan apagados, como un marrón grisáceo. Su visión se parece a la de una persona con daltonismo rojo-verde. #perros #visión #mitos #animales #curiosidades #shorts",
+  "etiquetas": ["perro", "visión de los perros", "mitos", "animales", "curiosidades"]
+}
