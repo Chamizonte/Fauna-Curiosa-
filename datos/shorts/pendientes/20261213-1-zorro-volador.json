@@ -1,0 +1,24 @@
+{
+  "id": "20261213-1-zorro-volador",
+  "formato": "momento",
+  "animal": "zorro volador",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que las crías de zorro volador viajan **agarradas** a su madre? Durante las primeras tres semanas se sujetan a su pelo con **garras** potentes y después esperan en una guardería con otras crías mientras ella busca comida.",
+  "datos": [
+    {
+      "afirmacion": "Las crías de zorro volador (Pteropus poliocephalus) son llevadas por la madre las primeras tres semanas, agarradas a su pelo con las garras, y luego se quedan en una guardería del campamento mientras la madre se alimenta.",
+      "fuentes": [
+        "https://australian.museum/grey-headed-flying-fox",
+        "https://fieldofmar-e.schools.nsw.gov.au/fact-sheets/mammals/grey-headed-flying-fox-fact-sheet"
+      ],
+      "verificado": true,
+      "nota": "Datos de la especie P. poliocephalus; otras especies de Pteropus varían (3-6 semanas)."
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:386840", "desde": 0.5, "hasta": 9.0, "nota": "La madre cuelga con la cría asomando entre las alas"}
+  ],
+  "titulo": "La Cría De Zorro Volador Que Viaja Agarrada A Su Madre 🦇",
+  "descripcion": "Las crías de zorro volador se agarran al pelo de su madre con garras potentes durante las primeras tres semanas. Después se quedan en una guardería del campamento con otras crías mientras ella sale a buscar comida. En pocas palabras: la cría viaja pegada a su madre hasta que pesa demasiado. #zorrovolador #murciélago #animales #fauna #curiosidades #naturaleza #shorts",
+  "etiquetas": ["zorro volador", "murciélago", "animales", "curiosidades", "cría"]
+}

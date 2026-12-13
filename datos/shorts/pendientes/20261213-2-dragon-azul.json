@@ -1,0 +1,23 @@
+{
+  "id": "20261213-2-dragon-azul",
+  "formato": "momento",
+  "animal": "glaucus atlanticus",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que el dragón azul se **roba** las armas de su presa? Come carabelas portuguesas, guarda sus células urticantes en sacos de su cuerpo y las usa como defensa, con una dosis más **concentrada** que la original.",
+  "datos": [
+    {
+      "afirmacion": "Glaucus atlanticus se alimenta de carabelas portuguesas, es inmune a su veneno, almacena sus células urticantes (nematocistos) en los cerata y su picadura puede ser más potente que la de la carabela.",
+      "fuentes": [
+        "https://www.boem.gov/newsroom/ocean-science-news/blue-dragon-sea-slug",
+        "https://www.smithsonianmag.com/science-nature/glaucus-atlanticus-science-picture-of-the-week-65306082/"
+      ],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:387612", "desde": 0.0, "hasta": 7.0, "nota": "Primer plano nítido del molusco azul y plateado"}
+  ],
+  "titulo": "El Dragón Azul Que Roba El Veneno De Sus Presas 🐉",
+  "descripcion": "El dragón azul (Glaucus atlanticus) come carabelas portuguesas, es inmune a su veneno y guarda sus células urticantes en sacos de su cuerpo. Las usa para defenderse y su picadura puede ser más potente que la de la carabela. En pocas palabras: se queda con las armas de su presa. #dragonazul #glaucusatlanticus #animales #mar #curiosidades #fauna #shorts",
+  "etiquetas": ["dragón azul", "glaucus atlanticus", "carabela portuguesa", "animales", "curiosidades"]
+}

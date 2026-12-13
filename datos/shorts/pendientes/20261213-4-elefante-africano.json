@@ -1,0 +1,36 @@
+{
+  "id": "20261213-4-elefante-africano",
+  "formato": "mito",
+  "animal": "elefante africano",
+  "gancho_pantalla": "Un elefante nunca olvida",
+  "guion": "Un elefante nunca olvida. En Kenia, los científicos pusieron grabaciones de llamadas a varias familias de elefantes, y las familias con una matriarca de cincuenta y cinco años se protegían mucho más ante voces de extraños que las de una matriarca joven. Pero muchas historias famosas de memoria son solo anécdotas. ¿Un elefante nunca olvida? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "En Amboseli (Kenia), familias de elefantes con una matriarca de 55 años se agruparon a la defensiva ante llamadas de extraños mucho más a menudo que las de matriarcas de 35 años o menos (experimento con altavoces).",
+      "fuentes": [
+        "https://archive.sussex.ac.uk/news/press-releases/media/media134.html",
+        "https://www.scientificamerican.com/article/elephants-never-forget/"
+      ],
+      "verificado": true,
+      "nota": "Estudio McComb et al., Science 2001. Cifra exacta de veces omitida por prudencia."
+    },
+    {
+      "afirmacion": "Gran parte de los ejemplos famosos de memoria de elefante (como la reunión de Jenny y Shirley tras 23 años) son anecdóticos, no pruebas de recuerdo perfecto.",
+      "fuentes": [
+        "https://www.scientificamerican.com/article/elephants-never-forget/",
+        "https://archive.sussex.ac.uk/news/press-releases/media/media134.html"
+      ],
+      "verificado": true,
+      "nota": "Scientific American lo dice explícitamente; Sussex describe la matriarca como guardiana del conocimiento social, sin afirmar memoria perfecta."
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:361057", "desde": 0.0, "hasta": 6.0, "nota": "Cría caminando junto a un adulto al atardecer"},
+    {"clave": "pexels:11760750", "desde": 0.0, "hasta": 6.0, "nota": "Elefante caminando por la sabana"},
+    {"clave": "pixabay:361057", "desde": 12.0, "hasta": 18.0, "nota": "Otro tramo del adulto con la cría"},
+    {"clave": "pexels:11760750", "desde": 14.0, "hasta": 20.0, "nota": "Elefante con animales al fondo, cierre"}
+  ],
+  "titulo": "¿Un elefante nunca olvida de verdad? 🐘",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: a medias. Los elefantes africanos tienen una memoria social y espacial notable: en Amboseli, las familias con una matriarca mayor reaccionaban mucho mejor ante las llamadas de extraños que las de matriarcas jóvenes. Pero muchos ejemplos famosos son anécdotas, y no hay pruebas de que «nunca» olviden. #elefante #elefanteafricano #animales #curiosidades #fauna #shorts",
+  "etiquetas": ["elefante", "elefante africano", "memoria", "mitos", "animales", "curiosidades"]
+}
