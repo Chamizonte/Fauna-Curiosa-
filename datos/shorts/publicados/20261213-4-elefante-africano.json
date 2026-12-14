@@ -25,12 +25,47 @@
     }
   ],
   "planos": [
-    {"clave": "pixabay:361057", "desde": 0.0, "hasta": 6.0, "nota": "Cría caminando junto a un adulto al atardecer"},
-    {"clave": "pexels:11760750", "desde": 0.0, "hasta": 6.0, "nota": "Elefante caminando por la sabana"},
-    {"clave": "pixabay:361057", "desde": 12.0, "hasta": 18.0, "nota": "Otro tramo del adulto con la cría"},
-    {"clave": "pexels:11760750", "desde": 14.0, "hasta": 20.0, "nota": "Elefante con animales al fondo, cierre"}
+    {
+      "clave": "pixabay:361057",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "nota": "Cría caminando junto a un adulto al atardecer"
+    },
+    {
+      "clave": "pexels:11760750",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "nota": "Elefante caminando por la sabana"
+    },
+    {
+      "clave": "pixabay:361057",
+      "desde": 12.0,
+      "hasta": 18.0,
+      "nota": "Otro tramo del adulto con la cría"
+    },
+    {
+      "clave": "pexels:11760750",
+      "desde": 14.0,
+      "hasta": 20.0,
+      "nota": "Elefante con animales al fondo, cierre"
+    }
   ],
   "titulo": "¿Un elefante nunca olvida de verdad? 🐘",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: a medias. Los elefantes africanos tienen una memoria social y espacial notable: en Amboseli, las familias con una matriarca mayor reaccionaban mucho mejor ante las llamadas de extraños que las de matriarcas jóvenes. Pero muchos ejemplos famosos son anécdotas, y no hay pruebas de que «nunca» olviden. #elefante #elefanteafricano #animales #curiosidades #fauna #shorts",
-  "etiquetas": ["elefante", "elefante africano", "memoria", "mitos", "animales", "curiosidades"]
+  "etiquetas": [
+    "elefante",
+    "elefante africano",
+    "memoria",
+    "mitos",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=TI4Itm28Mto",
+    "fecha": "2026-12-15T20:00Z",
+    "subido": "2026-12-14T17:31Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
