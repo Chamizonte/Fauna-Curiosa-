@@ -1,0 +1,32 @@
+{
+  "id": "20261214-2-rata-topo-lampina",
+  "formato": "momento",
+  "animal": "rata topo lampiña",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que la rata topo lampiña aguantó **18 minutos sin oxígeno**? Cuando le falta el aire, cambia la glucosa por **fructosa** como combustible, y así su cerebro y su corazón siguen funcionando.",
+  "datos": [
+    {
+      "afirmacion": "En un estudio de Science (2017) las ratas topo lampiñas sobrevivieron hasta 18 minutos sin oxígeno (anoxia total).",
+      "fuentes": [
+        "https://www.smithsonianmag.com/smart-news/naked-mole-rats-can-survive-18-minutes-without-oxygen-180963002/",
+        "https://www.nationalgeographic.com/animals/article/naked-mole-rat-discovery-adaptation"
+      ],
+      "verificado": true,
+      "nota": "Muestra pequeña (cuatro animales); se pierde el conocimiento a los ~30 s, pero el corazón sigue latiendo. Redactado como 'aguantó'."
+    },
+    {
+      "afirmacion": "Sin oxígeno pasan de usar glucosa a fructosa como combustible.",
+      "fuentes": [
+        "https://www.smithsonianmag.com/smart-news/naked-mole-rats-can-survive-18-minutes-without-oxygen-180963002/",
+        "https://www.nationalgeographic.com/animals/article/naked-mole-rat-discovery-adaptation"
+      ],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:387727", "desde": 0.0, "hasta": 7.5, "nota": "dos ratas topo lampiñas asomando de su túnel (esp 6)"}
+  ],
+  "titulo": "La Rata Que Aguanta 18 Minutos Sin Oxígeno 🐀",
+  "descripcion": "La rata topo lampiña vive en túneles con poco aire. En un experimento publicado en Science en 2017 aguantó hasta 18 minutos sin oxígeno: cuando falta, cambia la glucosa por fructosa como combustible. En pocas palabras: un truco metabólico que ni los ratones tienen. #ratatopo #ratatopolampiña #animales #curiosidades #ciencia #fauna #supervivencia",
+  "etiquetas": ["rata topo lampiña", "sin oxígeno", "animales", "curiosidades", "ciencia"]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "20261214-4-perro",
+  "formato": "mito",
+  "animal": "perro",
+  "gancho_pantalla": "Un año de perro son siete nuestros",
+  "guion": "Un año de perro equivale a siete años de persona. Lo hemos oído toda la vida. Sale de dividir una vida humana de unos setenta años entre una de perro de unos diez. Pero en 2020 un estudio midió el envejecimiento del ADN de ciento cuatro perros, casi todos labradores. ¿Un año de perro son siete años humanos? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "La regla de multiplicar por siete probablemente viene de comparar vidas medias de ~70 años (personas) y ~10 (perros).",
+      "fuentes": [
+        "https://www.smithsonianmag.com/smart-news/theres-new-better-formula-calculating-dog-years-180973575/",
+        "https://www.genome.gov/news/news-release/nhgri-researchers-reframe-dog-to-human-aging-comparisons"
+      ],
+      "verificado": true,
+      "nota": "Smithsonian da el origen del 7; NHGRI confirma que la regla es engañosa."
+    },
+    {
+      "afirmacion": "Un estudio de Cell Systems (2020) analizó la metilación del ADN en sangre de 104 perros (sobre todo labradores) de 4 semanas a 16 años y la comparó con 320 personas.",
+      "fuentes": [
+        "https://www.genome.gov/news/news-release/nhgri-researchers-reframe-dog-to-human-aging-comparisons",
+        "https://www.smithsonianmag.com/smart-news/theres-new-better-formula-calculating-dog-years-180973575/"
+      ],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:120522", "desde": 0.0, "hasta": 8.0, "nota": "golden retriever corriendo y salpicando (esp 7)"},
+    {"clave": "pixabay:120522", "desde": 8.0, "hasta": 16.0, "nota": "segundo tramo de la carrera"},
+    {"clave": "pixabay:222838", "desde": 0.0, "hasta": 6.0, "nota": "cachorros jugando en la hierba"}
+  ],
+  "titulo": "¿Un año de perro son siete años humanos? 🐕",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: Mentira. La regla del siete sale de dividir vidas medias (70 años entre 10) y es engañosa. Un estudio de 2020 en Cell Systems, con 104 perros casi todos labradores, propone una fórmula logarítmica (edad humana ≈ 16 × ln(edad del perro) + 31): un perro de 2 años equivaldría a unos 42 humanos. Los autores piden comprobarlo en otras razas. #perro #edad #animales #curiosidades #mascotas #fauna",
+  "etiquetas": ["perro", "edad del perro", "años de perro", "animales", "curiosidades"]
+}

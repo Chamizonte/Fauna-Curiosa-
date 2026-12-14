@@ -1,0 +1,32 @@
+{
+  "id": "20261214-1-vibora",
+  "formato": "momento",
+  "animal": "víbora común",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que la lengua de una víbora **huele**? No tiene receptores propios: recoge partículas y las lleva al **órgano de Jacobson**, en el paladar. Al estar **bifurcada**, compara dos puntos y sabe de qué lado viene el rastro.",
+  "datos": [
+    {
+      "afirmacion": "La lengua de las serpientes no tiene receptores de olfato ni gusto: recoge partículas químicas y las entrega al órgano de Jacobson (vomeronasal) en el paladar.",
+      "fuentes": [
+        "https://theconversation.com/explainer-why-do-snakes-flick-their-tongues-29935",
+        "https://today.uconn.edu/?p=174171"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "La punta bifurcada permite muestrear dos puntos a la vez y comparar las señales para saber de qué lado es más fuerte el olor (olfato 'en estéreo').",
+      "fuentes": [
+        "https://theconversation.com/explainer-why-do-snakes-flick-their-tongues-29935",
+        "https://today.uconn.edu/?p=174171"
+      ],
+      "verificado": true,
+      "nota": "Generalizado a serpientes en general; no es estudio específico de la víbora común."
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:111135", "desde": 2.0, "hasta": 10.0, "nota": "primer plano de la cabeza con la lengua bífida moviéndose (esp 7)"}
+  ],
+  "titulo": "La Serpiente Que Huele Con La Lengua 🐍",
+  "descripcion": "La lengua de una serpiente no huele ni saborea por sí sola: recoge partículas del aire y del suelo y las lleva al órgano de Jacobson, en el paladar. Como está bifurcada, toma muestras de dos puntos a la vez y el cerebro compara cuál huele más fuerte. En pocas palabras: la lengua bífida es un olfato direccional. #víbora #serpiente #reptiles #animales #curiosidades #naturaleza #fauna",
+  "etiquetas": ["víbora", "serpiente", "lengua bífida", "animales", "curiosidades"]
+}

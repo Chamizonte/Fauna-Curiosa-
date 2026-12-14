@@ -1,0 +1,34 @@
+{
+  "id": "20261214-3-tigre",
+  "formato": "mito",
+  "animal": "tigre",
+  "gancho_pantalla": "Afeita un tigre: ¿sigue con rayas?",
+  "guion": "Si afeitas a un tigre, ¿se queda con rayas? Los veterinarios lo hacen a veces para curar una herida o tratar los dientes. Dicen que la piel se queda casi como un tatuaje. Y otros expertos explican que los folículos del pelo de cada color se ven a través de la piel. ¿Un tigre afeitado sigue con rayas? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "Cuando se afeita a un tigre para tratar una herida o los dientes, la piel muestra el mismo patrón de rayas que el pelaje, casi como un tatuaje (relato de un veterinario zoológico).",
+      "fuentes": [
+        "https://theconversation.com/why-do-tigers-have-stripes-145223",
+        "https://www.nationalgeographic.com/news/2017/03/animals-skin-colors-zebras-big-cats/"
+      ],
+      "verificado": true,
+      "nota": "Fuente 1 es testimonio de un veterinario zoológico; la 2 respalda que la piel de los grandes felinos refleja el patrón del pelaje."
+    },
+    {
+      "afirmacion": "Los grandes felinos como el tigre tienen patrones en la piel que reflejan los del pelaje, por los folículos de pelo pigmentados visibles a través de la piel (biólogo Vincent van der Merwe).",
+      "fuentes": [
+        "https://www.nationalgeographic.com/news/2017/03/animals-skin-colors-zebras-big-cats/",
+        "https://theconversation.com/why-do-tigers-have-stripes-145223"
+      ],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:267689", "desde": 0.0, "hasta": 8.0, "nota": "tigre avanzando hacia la cámara con las rayas bien visibles (esp 6)"},
+    {"clave": "pixabay:267689", "desde": 10.0, "hasta": 16.0, "nota": "segundo tramo, mismo tigre de cerca"},
+    {"clave": "pixabay:103363", "desde": 0.0, "hasta": 6.0, "nota": "otro tigre de frente, rayas visibles"}
+  ],
+  "titulo": "¿Un tigre afeitado sigue teniendo rayas? 🐅",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: Verdad. Cuando se afeita a un tigre (por ejemplo para curarle una herida), su piel muestra el mismo patrón de rayas que el pelaje, casi como un tatuaje. Se debe a los folículos del pelo pigmentados, visibles a través de la piel. #tigre #rayas #animales #curiosidades #felinos #fauna",
+  "etiquetas": ["tigre", "rayas", "piel", "animales", "curiosidades"]
+}
