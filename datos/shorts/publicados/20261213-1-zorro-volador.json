@@ -16,9 +16,28 @@
     }
   ],
   "planos": [
-    {"clave": "pixabay:386840", "desde": 0.5, "hasta": 9.0, "nota": "La madre cuelga con la cría asomando entre las alas"}
+    {
+      "clave": "pixabay:386840",
+      "desde": 0.5,
+      "hasta": 9.0,
+      "nota": "La madre cuelga con la cría asomando entre las alas"
+    }
   ],
   "titulo": "La Cría De Zorro Volador Que Viaja Agarrada A Su Madre 🦇",
   "descripcion": "Las crías de zorro volador se agarran al pelo de su madre con garras potentes durante las primeras tres semanas. Después se quedan en una guardería del campamento con otras crías mientras ella sale a buscar comida. En pocas palabras: la cría viaja pegada a su madre hasta que pesa demasiado. #zorrovolador #murciélago #animales #fauna #curiosidades #naturaleza #shorts",
-  "etiquetas": ["zorro volador", "murciélago", "animales", "curiosidades", "cría"]
+  "etiquetas": [
+    "zorro volador",
+    "murciélago",
+    "animales",
+    "curiosidades",
+    "cría"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=ITVOcRHQPS0",
+    "fecha": "2026-12-15T12:00Z",
+    "subido": "2026-12-14T09:48Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
 }
