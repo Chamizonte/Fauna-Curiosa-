@@ -1,0 +1,34 @@
+{
+  "id": "20261215-1-pavo-real",
+  "formato": "momento",
+  "animal": "pavo real",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que el abanico del pavo real no es su **cola**? Son plumas **cobertoras** muy alargadas que nacen de la rabadilla, y un macho adulto puede lucir unos **165 ojos** en ellas.",
+  "datos": [
+    {
+      "afirmacion": "El abanico (train) del pavo real común está formado por plumas cobertoras superiores de la cola muy alargadas, con ocelos de colores, no por las plumas rectrices de la cola.",
+      "fuentes": [
+        "https://en.wikipedia.org/wiki/Indian_peafowl",
+        "https://f1000research.com/articles/13-520/v2"
+      ],
+      "verificado": true,
+      "nota": "Wikipedia dice textualmente 'elongated upper-tail covert feathers with colourful eyespots'; el artículo de F1000Research (revisión por pares) habla de 'upper train coverts'. Confirmado también en el resumen de Dakin y Montgomerie 2011 (Animal Behaviour)."
+    },
+    {
+      "afirmacion": "Los machos adultos de pavo real común llegan a un máximo de unos 165-170 ocelos (cifra medida en aves ferales; la variación se debe sobre todo a plumas rotas o perdidas).",
+      "fuentes": [
+        "https://f1000research.com/articles/13-520/v2",
+        "https://agris.fao.org/search/en/records/65dfb3f70f3e94b9e5db8119"
+      ],
+      "verificado": true,
+      "nota": "Texto redactado como 'puede lucir unos 165' por prudencia: es un máximo, no un promedio."
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:86001", "desde": 3.0, "hasta": 9.0, "nota": "Despliegue completo del abanico, el momento más vistoso del clip"},
+    {"clave": "pixabay:86001", "desde": 13.0, "hasta": 17.0, "nota": "Segundo tramo del mismo despliegue, para el bucle"}
+  ],
+  "titulo": "El Pavo Real Que Despliega Su Abanico De 'Ojos' 🦚",
+  "descripcion": "El abanico del pavo real común no está hecho de plumas de la cola propiamente dichas, sino de plumas cobertoras superiores muy alargadas que nacen de la rabadilla. Cada una termina en un ocelo de colores, y un macho adulto puede llegar a unos 165-170 en total. En pocas palabras: lo que llamamos cola es en realidad un abanico de cobertoras. #pavoreal #aves #animales #curiosidades #naturaleza #fauna #shorts",
+  "etiquetas": ["pavo real", "aves", "animales", "curiosidades", "naturaleza", "fauna"]
+}
