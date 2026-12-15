@@ -24,11 +24,40 @@
     }
   ],
   "planos": [
-    {"clave": "pixabay:267689", "desde": 0.0, "hasta": 8.0, "nota": "tigre avanzando hacia la cámara con las rayas bien visibles (esp 6)"},
-    {"clave": "pixabay:267689", "desde": 10.0, "hasta": 16.0, "nota": "segundo tramo, mismo tigre de cerca"},
-    {"clave": "pixabay:103363", "desde": 0.0, "hasta": 6.0, "nota": "otro tigre de frente, rayas visibles"}
+    {
+      "clave": "pixabay:267689",
+      "desde": 0.0,
+      "hasta": 8.0,
+      "nota": "tigre avanzando hacia la cámara con las rayas bien visibles (esp 6)"
+    },
+    {
+      "clave": "pixabay:267689",
+      "desde": 10.0,
+      "hasta": 16.0,
+      "nota": "segundo tramo, mismo tigre de cerca"
+    },
+    {
+      "clave": "pixabay:103363",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "nota": "otro tigre de frente, rayas visibles"
+    }
   ],
   "titulo": "¿Un tigre afeitado sigue teniendo rayas? 🐅",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: Verdad. Cuando se afeita a un tigre (por ejemplo para curarle una herida), su piel muestra el mismo patrón de rayas que el pelaje, casi como un tatuaje. Se debe a los folículos del pelo pigmentados, visibles a través de la piel. #tigre #rayas #animales #curiosidades #felinos #fauna",
-  "etiquetas": ["tigre", "rayas", "piel", "animales", "curiosidades"]
+  "etiquetas": [
+    "tigre",
+    "rayas",
+    "piel",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=Ok3OqdjWRb8",
+    "fecha": "2026-12-16T20:00Z",
+    "subido": "2026-12-15T22:21Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
