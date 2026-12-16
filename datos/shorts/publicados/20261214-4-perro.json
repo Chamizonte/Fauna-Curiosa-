@@ -24,11 +24,40 @@
     }
   ],
   "planos": [
-    {"clave": "pixabay:120522", "desde": 0.0, "hasta": 8.0, "nota": "golden retriever corriendo y salpicando (esp 7)"},
-    {"clave": "pixabay:120522", "desde": 8.0, "hasta": 16.0, "nota": "segundo tramo de la carrera"},
-    {"clave": "pixabay:222838", "desde": 0.0, "hasta": 6.0, "nota": "cachorros jugando en la hierba"}
+    {
+      "clave": "pixabay:120522",
+      "desde": 0.0,
+      "hasta": 8.0,
+      "nota": "golden retriever corriendo y salpicando (esp 7)"
+    },
+    {
+      "clave": "pixabay:120522",
+      "desde": 8.0,
+      "hasta": 16.0,
+      "nota": "segundo tramo de la carrera"
+    },
+    {
+      "clave": "pixabay:222838",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "nota": "cachorros jugando en la hierba"
+    }
   ],
   "titulo": "¿Un año de perro son siete años humanos? 🐕",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: Mentira. La regla del siete sale de dividir vidas medias (70 años entre 10) y es engañosa. Un estudio de 2020 en Cell Systems, con 104 perros casi todos labradores, propone una fórmula logarítmica (edad humana ≈ 16 × ln(edad del perro) + 31): un perro de 2 años equivaldría a unos 42 humanos. Los autores piden comprobarlo en otras razas. #perro #edad #animales #curiosidades #mascotas #fauna",
-  "etiquetas": ["perro", "edad del perro", "años de perro", "animales", "curiosidades"]
+  "etiquetas": [
+    "perro",
+    "edad del perro",
+    "años de perro",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=IVl1jP37mdM",
+    "fecha": "2026-12-17T20:00Z",
+    "subido": "2026-12-16T17:14Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
