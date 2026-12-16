@@ -24,9 +24,28 @@
     }
   ],
   "planos": [
-    {"clave": "pixabay:111135", "desde": 2.0, "hasta": 10.0, "nota": "primer plano de la cabeza con la lengua bífida moviéndose (esp 7)"}
+    {
+      "clave": "pixabay:111135",
+      "desde": 2.0,
+      "hasta": 10.0,
+      "nota": "primer plano de la cabeza con la lengua bífida moviéndose (esp 7)"
+    }
   ],
   "titulo": "La Serpiente Que Huele Con La Lengua 🐍",
   "descripcion": "La lengua de una serpiente no huele ni saborea por sí sola: recoge partículas del aire y del suelo y las lleva al órgano de Jacobson, en el paladar. Como está bifurcada, toma muestras de dos puntos a la vez y el cerebro compara cuál huele más fuerte. En pocas palabras: la lengua bífida es un olfato direccional. #víbora #serpiente #reptiles #animales #curiosidades #naturaleza #fauna",
-  "etiquetas": ["víbora", "serpiente", "lengua bífida", "animales", "curiosidades"]
+  "etiquetas": [
+    "víbora",
+    "serpiente",
+    "lengua bífida",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=irMpgel2QYs",
+    "fecha": "2026-12-17T12:00Z",
+    "subido": "2026-12-16T08:31Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
 }
