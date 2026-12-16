@@ -1,0 +1,26 @@
+{
+  "id": "20261216-1-arana-cangrejo",
+  "formato": "momento",
+  "animal": "araña cangrejo de las flores",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que la araña cangrejo caza sin **telaraña**? Se camufla en la flor y espera. Cuando llega un insecto, lo agarra y lo paraliza con su **veneno**, aunque sea más grande que ella.",
+  "datos": [
+    {
+      "afirmacion": "La araña cangrejo (Misumena vatia) puede atacar insectos más grandes que ella gracias a su veneno.",
+      "fuentes": ["https://animaldiversity.org/accounts/Misumena_vatia", "https://sercblog.si.edu/deadly-tricks-of-spiders-without-webs"],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Caza al acecho sobre las flores, camuflada, sin tejer tela; el veneno paraliza rápido a la presa.",
+      "fuentes": ["https://sercblog.si.edu/deadly-tricks-of-spiders-without-webs", "https://animaldiversity.org/accounts/Misumena_vatia"],
+      "verificado": true,
+      "nota": "Smithsonian (SERC) habla de las arañas cangrejo en general; ADW de Misumena vatia. El clip muestra una araña blanca sobre flor; no se afirma la especie exacta."
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:366788", "desde": 0.0, "hasta": 10.0, "nota": "La araña blanca sujeta una mosca más grande que ella: es el dato en imagen"}
+  ],
+  "titulo": "La Araña Que Caza Insectos Más Grandes Que Ella 🕷️",
+  "descripcion": "Las arañas cangrejo no tejen tela: se camuflan en una flor y esperan. Su veneno paraliza a la presa, que puede ser mayor que ellas. En pocas palabras: emboscada, camuflaje y veneno. #arañacangrejo #arañas #insectos #naturaleza #curiosidades #animales #depredadores",
+  "etiquetas": ["araña cangrejo", "arañas", "camuflaje", "insectos", "curiosidades", "animales"]
+}

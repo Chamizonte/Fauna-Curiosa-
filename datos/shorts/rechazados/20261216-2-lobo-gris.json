@@ -1,0 +1,35 @@
+{
+  "id": "20261216-2-lobo-gris",
+  "formato": "mito",
+  "animal": "lobo gris",
+  "gancho_pantalla": "Los lobos aúllan a la luna",
+  "guion": "Los lobos aúllan a la luna. Lo hemos visto en mil películas. Es verdad que son más activos de noche, y por eso aúllan más cuando oscurece. También apuntan el hocico hacia arriba al aullar. Pero los científicos no han encontrado más aullidos con luna llena que con otra fase. Y sus aullidos sirven para hablar con la manada. ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "No hay evidencia de que los lobos aúllen más o menos con luna llena o en cualquier otra fase.",
+      "fuentes": ["https://www.iflscience.com/why-do-wolves-howl-at-the-moon-or-do-they-76220", "https://www.mentalfloss.com/animals/are-wolves-really-howling-moon"],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Los lobos son más activos de noche, por eso aúllan más entonces; apuntan el hocico hacia arriba porque así el sonido viaja más lejos.",
+      "fuentes": ["https://www.mentalfloss.com/animals/are-wolves-really-howling-moon", "https://www.iflscience.com/why-do-wolves-howl-at-the-moon-or-do-they-76220"],
+      "verificado": true,
+      "nota": "Mental Floss lo dice con claridad; iFLScience confirma aullidos nocturnos."
+    },
+    {
+      "afirmacion": "El aullido sirve para comunicarse con la manada, localizarse y marcar territorio.",
+      "fuentes": ["https://www.iflscience.com/why-do-wolves-howl-at-the-moon-or-do-they-76220", "https://www.mentalfloss.com/animals/are-wolves-really-howling-moon"],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:171549", "desde": 0.0, "hasta": 3.5, "nota": "Primer plano del lobo gris, esp 7; no se señala ninguna acción concreta"},
+    {"clave": "pixabay:26168", "desde": 0.0, "hasta": 4.0, "nota": "Primer plano de lobo gris alerta, gira la cabeza"},
+    {"clave": "pixabay:100593", "desde": 0.0, "hasta": 4.0, "nota": "Lobo erguido y vigilante en el bosque"},
+    {"clave": "pixabay:171549", "desde": 3.5, "hasta": 7.0, "nota": "Segundo tramo del primer plano del lobo"},
+    {"clave": "pixabay:27400", "desde": 0.0, "hasta": 4.0, "nota": "Lobo gris atento en el bosque"}
+  ],
+  "titulo": "¿Aúllan los lobos a la luna? 🐺",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: no hay evidencia de que los lobos aúllen más con luna llena ni con ninguna otra fase. Son más activos de noche, así que aúllan más entonces, y levantan el hocico porque así el sonido llega más lejos. Aúllan para comunicarse con su manada y localizarse. #lobo #lobogris #mitos #animales #curiosidades #naturaleza",
+  "etiquetas": ["lobo", "lobo gris", "luna", "mitos", "curiosidades", "animales"]
+}
