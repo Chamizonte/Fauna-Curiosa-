@@ -25,10 +25,35 @@
     }
   ],
   "planos": [
-    {"clave": "pixabay:86001", "desde": 3.0, "hasta": 9.0, "nota": "Despliegue completo del abanico, el momento más vistoso del clip"},
-    {"clave": "pixabay:86001", "desde": 13.0, "hasta": 17.0, "nota": "Segundo tramo del mismo despliegue, para el bucle"}
+    {
+      "clave": "pixabay:86001",
+      "desde": 3.0,
+      "hasta": 9.0,
+      "nota": "Despliegue completo del abanico, el momento más vistoso del clip"
+    },
+    {
+      "clave": "pixabay:86001",
+      "desde": 13.0,
+      "hasta": 17.0,
+      "nota": "Segundo tramo del mismo despliegue, para el bucle"
+    }
   ],
   "titulo": "El Pavo Real Que Despliega Su Abanico De 'Ojos' 🦚",
   "descripcion": "El abanico del pavo real común no está hecho de plumas de la cola propiamente dichas, sino de plumas cobertoras superiores muy alargadas que nacen de la rabadilla. Cada una termina en un ocelo de colores, y un macho adulto puede llegar a unos 165-170 en total. En pocas palabras: lo que llamamos cola es en realidad un abanico de cobertoras. #pavoreal #aves #animales #curiosidades #naturaleza #fauna #shorts",
-  "etiquetas": ["pavo real", "aves", "animales", "curiosidades", "naturaleza", "fauna"]
+  "etiquetas": [
+    "pavo real",
+    "aves",
+    "animales",
+    "curiosidades",
+    "naturaleza",
+    "fauna"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=f1zSzAmJ850",
+    "fecha": "2026-12-18T20:00Z",
+    "subido": "2026-12-17T16:53Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
 }

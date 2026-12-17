@@ -1,0 +1,18 @@
+montaje: Traceback (most recent call last):
+  File "/home/runner/work/Fauna-Curiosa-/Fauna-Curiosa-/cf/programar_shorts.py", line 132, in programar_uno
+    mp4, con_voz = montar(f)
+                   ^^^^^^^^^
+  File "/home/runner/work/Fauna-Curiosa-/Fauna-Curiosa-/cf/montaje_short.py", line 190, in montar
+    planos = preparar_planos(brief, bib, duracion, tmp)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Fauna-Curiosa-/Fauna-Curiosa-/cf/montaje_short.py", line 103, in preparar_planos
+    descargar(m["url"], dst)
+  File "/home/runner/work/Fauna-Curiosa-/Fauna-Curiosa-/cf/util.py", line 62, in descargar
+    url = vecteezy_url(url.split(":", 1)[1])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Fauna-Curiosa-/Fauna-Curiosa-/cf/fuentes.py", line 194, in vecteezy_url
+    r = get_json(f"{VECTEEZY}/{cuenta}/resources/{recurso_id}/download",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Fauna-Curiosa-/Fauna-Curiosa-/cf/util.py", line 49, in get_json
+    raise RuntimeError(f"Fallo al consultar {url.split('?')[0]}: {ultimo}")
+RuntimeError: Fallo al consultar https://api.vecteezy.com/v2/249037/resources/7072734/download: HTTPError
