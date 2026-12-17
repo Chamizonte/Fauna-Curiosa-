@@ -24,9 +24,28 @@
     }
   ],
   "planos": [
-    {"clave": "pixabay:387727", "desde": 0.0, "hasta": 7.5, "nota": "dos ratas topo lampiñas asomando de su túnel (esp 6)"}
+    {
+      "clave": "pixabay:387727",
+      "desde": 0.0,
+      "hasta": 7.5,
+      "nota": "dos ratas topo lampiñas asomando de su túnel (esp 6)"
+    }
   ],
   "titulo": "La Rata Que Aguanta 18 Minutos Sin Oxígeno 🐀",
   "descripcion": "La rata topo lampiña vive en túneles con poco aire. En un experimento publicado en Science en 2017 aguantó hasta 18 minutos sin oxígeno: cuando falta, cambia la glucosa por fructosa como combustible. En pocas palabras: un truco metabólico que ni los ratones tienen. #ratatopo #ratatopolampiña #animales #curiosidades #ciencia #fauna #supervivencia",
-  "etiquetas": ["rata topo lampiña", "sin oxígeno", "animales", "curiosidades", "ciencia"]
+  "etiquetas": [
+    "rata topo lampiña",
+    "sin oxígeno",
+    "animales",
+    "curiosidades",
+    "ciencia"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=Lp9yn6-1dkk",
+    "fecha": "2026-12-18T12:00Z",
+    "subido": "2026-12-17T09:13Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
 }
