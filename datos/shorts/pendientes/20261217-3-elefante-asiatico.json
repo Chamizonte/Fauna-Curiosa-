@@ -1,0 +1,49 @@
+{
+  "id": "20261217-3-elefante-asiatico",
+  "formato": "mito",
+  "animal": "elefante asiático",
+  "gancho_pantalla": "Un ratón asusta a un elefante",
+  "guion": "Dicen que un ratón basta para que un elefante salga huyendo. En 1939 un investigador acercó ratones a elefantes de zoo y no reaccionaron, ni siquiera cuando uno les subió a la trompa. Sin embargo, cuando un ratón cruzó sobre una hoja de papel, algunos se levantaron y barritaron. ¿Un ratón basta para que un elefante huya? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "En experimentos con elefantes de zoo (1939) no reaccionaron a ratones ni a los que les subieron a la trompa; algunos se levantaron y barritaron cuando un ratón corrió sobre una hoja de papel.",
+      "fuentes": [
+        "https://www.mentalfloss.com/animals/are-elephants-actually-scared-mice",
+        "https://www.nationalgeographic.com/science/article/thats-an-odd-place-for-a-mouse-to-hide"
+      ],
+      "verificado": true,
+      "nota": "El detalle del papel y la trompa solo lo recoge Mental Floss (experimento de Benedict, 1939); National Geographic confirma que el elefante no teme a los ratones. Se atribuye al experimento, sin generalizar."
+    },
+    {
+      "afirmacion": "En una prueba con elefantes de circo, el entrenador les enseñó ratones y «ninguno parecía importarle mucho».",
+      "fuentes": [
+        "https://abcnews.com/2020/Stossel/story?id=1954484",
+        "https://www.mentalfloss.com/animals/are-elephants-actually-scared-mice"
+      ],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pixabay:138304",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "nota": "Elefante asiático en el agua, imagen potente de su tamaño (esp 7)."
+    },
+    {
+      "clave": "vecteezy:7072734",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "nota": "Elefantes con la trompa extendida (esp 5)."
+    },
+    {
+      "clave": "pixabay:138304",
+      "desde": 8.0,
+      "hasta": 14.0,
+      "nota": "Segundo tramo del chapuzón para cerrar el bucle."
+    }
+  ],
+  "titulo": "¿Se Asustan Los Elefantes De Los Ratones? 🐘",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: es un mito. En pruebas con elefantes de zoo y de circo no se asustaron de los ratones ni cuando uno les subió a la trompa. Lo que sí puede sobresaltarlos es un movimiento o ruido repentino, como un ratón corriendo sobre papel. #elefante #mito #animales #curiosidades #fauna",
+  "etiquetas": ["elefante", "mito", "ratón", "animales", "curiosidades"]
+}

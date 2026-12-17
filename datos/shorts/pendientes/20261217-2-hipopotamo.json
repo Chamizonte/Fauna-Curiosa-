@@ -1,0 +1,38 @@
+{
+  "id": "20261217-2-hipopotamo",
+  "formato": "momento",
+  "animal": "hipopótamo",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que un hipopótamo con la boca abierta no tiene sueño? Es una **amenaza**: enseña sus enormes **colmillos**, que pueden medir unos 50 centímetros, para evitar una pelea.",
+  "datos": [
+    {
+      "afirmacion": "El bostezo del hipopótamo es una señal de dominancia y una exhibición de amenaza/defensa; abre la boca hasta unos 150 grados.",
+      "fuentes": [
+        "https://animaldiversity.org/accounts/Hippopotamus_amphibius/",
+        "https://animals.sandiegozoo.org/animals/hippo"
+      ],
+      "verificado": true,
+      "nota": "San Diego Zoo cita el bostezo entre las exhibiciones de amenaza; ADW lo llama señal de dominancia. Se dice «amenaza» y no se afirma que nunca bostecen por sueño."
+    },
+    {
+      "afirmacion": "Los colmillos (caninos) del hipopótamo pueden alcanzar unos 50 cm.",
+      "fuentes": [
+        "https://animaldiversity.org/accounts/Hippopotamus_amphibius/",
+        "https://www.nationalgeographic.com/animals/mammals/facts/hippopotamus"
+      ],
+      "verificado": true,
+      "nota": "ADW: hasta 50 cm; National Geographic: 20 pulgadas (≈50 cm)."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "vecteezy:1626367",
+      "desde": 2.0,
+      "hasta": 11.0,
+      "nota": "Hipopótamo abriendo las fauces en el agua (esp 7)."
+    }
+  ],
+  "titulo": "Por Qué El Hipopótamo Abre Tanto La Boca 🦛",
+  "descripcion": "Cuando un hipopótamo abre la boca de par en par no está bostezando de sueño: es una exhibición de amenaza con la que enseña sus caninos, que pueden llegar a unos 50 cm, y evita así una pelea. En pocas palabras: la boca abierta del hipopótamo es una advertencia. #hipopótamo #animales #fauna #curiosidades #africa #naturaleza",
+  "etiquetas": ["hipopótamo", "animales", "curiosidades", "fauna", "África"]
+}

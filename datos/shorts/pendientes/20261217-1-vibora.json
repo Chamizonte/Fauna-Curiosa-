@@ -1,0 +1,37 @@
+{
+  "id": "20261217-1-vibora",
+  "formato": "momento",
+  "animal": "víbora de las dunas de namibia",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que la víbora de Péringuey caza **enterrada** en la arena? Solo asoma los **ojos**, que tiene en lo alto de la cabeza, y espera inmóvil a que un lagarto pase al alcance.",
+  "datos": [
+    {
+      "afirmacion": "La víbora de Péringuey (Bitis peringueyi) se entierra en la arena para esperar a sus presas en emboscada y sus ojos están en la parte superior de la cabeza, lo que le permite ver mientras está enterrada.",
+      "fuentes": [
+        "https://www.africansnakebiteinstitute.com/snake/peringueys-adder/",
+        "https://biographic.com/making-tracks/"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Es una especialista en lagartos (género Meroles) y gecos.",
+      "fuentes": [
+        "https://www.africansnakebiteinstitute.com/snake/peringueys-adder/",
+        "https://biographic.com/making-tracks/"
+      ],
+      "verificado": true,
+      "nota": "Biographic confirma que caza lagartos desde su escondite; el género concreto (Meroles) solo lo da el African Snakebite Institute, por eso el texto dice solo «lagarto»."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pixabay:163305",
+      "desde": 1.0,
+      "hasta": 10.0,
+      "nota": "Víbora del desierto tragando un lagarto con las patas asomando (esp 8)."
+    }
+  ],
+  "titulo": "La Víbora Que Caza Enterrada En La Arena 🐍",
+  "descripcion": "La víbora de Péringuey (Bitis peringueyi), de las dunas del desierto del Namib, se entierra en la arena y deja fuera solo los ojos, situados en lo alto de la cabeza. Desde ahí espera en emboscada a que un lagarto pase cerca. En pocas palabras: caza escondida bajo la arena. #víbora #serpientes #Namibia #desierto #animales #curiosidades #fauna",
+  "etiquetas": ["víbora", "serpiente", "Namib", "desierto", "animales", "curiosidades"]
+}
