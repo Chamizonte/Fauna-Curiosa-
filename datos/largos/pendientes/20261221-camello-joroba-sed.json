@@ -5,180 +5,1211 @@
   "tema": "Cómo sobrevive el camello sin beber: el error de la joroba, su cuerpo a prueba de desierto y los camellos asilvestrados de Australia",
   "titulo": "Cómo sobrevive el camello sin beber (y el error de su joroba)",
   "descripcion": "Casi todo el mundo cree que la joroba del camello guarda agua. No es así. En este vídeo vemos qué guarda de verdad, cómo aguanta días sin beber, cómo se protege de la arena, en qué se diferencian el dromedario y el bactriano y cómo acabó Australia con la mayor población de camellos asilvestrados del mundo.",
-  "etiquetas": ["camello", "dromedario", "camello bactriano", "joroba", "desierto", "animales que no beben agua", "curiosidades de los animales", "camellos en Australia", "animales", "documental de animales"],
-  "miniatura": {"texto": "NO ES AGUA", "busqueda": "camel face close up", "animal": "camello"},
+  "etiquetas": [
+    "camello",
+    "dromedario",
+    "camello bactriano",
+    "joroba",
+    "desierto",
+    "animales que no beben agua",
+    "curiosidades de los animales",
+    "camellos en Australia",
+    "animales",
+    "documental de animales"
+  ],
+  "miniatura": {
+    "texto": "NO ES AGUA",
+    "busqueda": "camel face close up",
+    "animal": "camello"
+  },
   "capitulos": [
-    {"titulo": "Introducción", "escena": 0},
-    {"titulo": "La joroba no es un depósito", "escena": 4},
-    {"titulo": "Aguantar sin agua", "escena": 11},
-    {"titulo": "Armadura contra la arena", "escena": 18},
-    {"titulo": "Dos camellos distintos", "escena": 26},
-    {"titulo": "Del desierto a Australia", "escena": 33}
+    {
+      "titulo": "Introducción",
+      "escena": 0
+    },
+    {
+      "titulo": "La joroba no es un depósito",
+      "escena": 4
+    },
+    {
+      "titulo": "Aguantar sin agua",
+      "escena": 11
+    },
+    {
+      "titulo": "Armadura contra la arena",
+      "escena": 18
+    },
+    {
+      "titulo": "Dos camellos distintos",
+      "escena": 26
+    },
+    {
+      "titulo": "Del desierto a Australia",
+      "escena": 33
+    }
   ],
   "escenas": [
-    {"narracion": "Un camello puede cruzar el desierto durante días sin beber ni una gota. Pero casi todo lo que te han contado sobre cómo lo consigue es mentira.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "¿Qué guarda de verdad la joroba?", "subtitulo": "Casi todo lo que sabes es falso"}}},
-    {"narracion": "La imagen del camello con la joroba llena de agua es una de las ideas más repetidas sobre los animales. Y hoy vamos a desmontarla con datos.",
-     "visual": {"tipo": "video", "busqueda": "camel walking desert dunes", "describe": "un camello caminando por dunas de desierto", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "La joroba no es lo que crees", "subtitulo": "Hoy lo desmontamos"}},
-    {"narracion": "Porque lo que sí es verdad es todavía más raro: este animal puede beberse más de cien litros de agua en unos diez o quince minutos.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "prefijo": "más de ", "valor": 100, "unidad": "litros", "texto": "de agua puede beber en unos 10-15 minutos"}}},
-    {"narracion": "Esta es la historia de cómo sobrevive el camello, de lo que guarda de verdad en la joroba y de cómo acabó viviendo en libertad en Australia.",
-     "visual": {"tipo": "video", "busqueda": "camel face close up", "describe": "primer plano de la cara de un camello", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Cómo sobrevive el camello", "subtitulo": "Sin beber, en pleno desierto"}},
-    {"narracion": "Empecemos por lo básico. La joroba no es un depósito de agua. Dentro hay grasa, y es una reserva de energía para cuando falta la comida.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "La joroba no guarda agua", "subtitulo": "Guarda grasa"}}},
-    {"narracion": "Esa grasa funciona como una despensa. El camello la va consumiendo cuando no encuentra qué comer, y por eso la joroba se queda flácida y se inclina hacia un lado.",
-     "visual": {"tipo": "video", "busqueda": "camel hump close up", "describe": "primer plano de la joroba de un camello", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Una despensa de grasa", "subtitulo": "Energía para los días sin comida"}},
-    {"narracion": "Cuando hay comida, engorda la joroba. Cuando escasea, el cuerpo tira de esa reserva. Es un ciclo sencillo.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "proceso", "titulo": "El ciclo de la joroba", "pasos": ["Hay comida: engorda la joroba", "Escasea: tira de la reserva", "La joroba se queda flácida"]}}},
-    {"narracion": "Así funciona su día a día: come cuando puede, acumula energía y la gasta cuando el desierto no le ofrece nada.",
-     "visual": {"tipo": "video", "busqueda": "camel eating", "describe": "un camello comiendo", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Come cuando puede", "subtitulo": "Gasta cuando no hay nada"}},
-    {"narracion": "Y gastar, gasta: un dromedario adulto pesa entre cuatrocientos y seiscientos kilos, y mover un cuerpo así por el desierto cuesta mucha energía.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "prefijo": "unos ", "valor": 500, "unidad": "kg", "texto": "pesa un dromedario adulto (400-600)"}}},
-    {"narracion": "Así que la joroba no es un bidón de agua. Entonces, ¿cómo aguanta tantos días sin beber? La respuesta está en lo que su cuerpo es capaz de soportar.",
-     "visual": {"tipo": "video", "busqueda": "camel walking desert heat", "describe": "un camello caminando por el desierto bajo el sol", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "¿Cómo aguanta sin beber?", "subtitulo": "La respuesta está en su cuerpo"}},
-    {"narracion": "Un camello puede pasar entre cinco días y una semana o más sin beber, según el calor que haga y el esfuerzo que tenga que hacer.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "prefijo": "al menos ", "valor": 5, "unidad": "días", "texto": "puede estar sin beber, según calor y esfuerzo"}}},
-    {"narracion": "El truco no es guardar agua, sino aguantar sin ella. Es justo lo contrario de lo que imaginabas.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "El truco: aguantar sin agua", "subtitulo": "No guardarla"}}},
-    {"narracion": "El camello soporta perder al menos un treinta por ciento del agua de su cuerpo, y hay fuentes que hablan de hasta un cuarenta. Es una tolerancia extraordinaria.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "prefijo": "al menos ", "valor": 30, "unidad": "%", "texto": "del agua de su cuerpo puede perder y seguir vivo"}}},
-    {"narracion": "Su temperatura corporal tampoco es fija: sube durante el día y baja por la noche, y eso forma parte de cómo se adapta al calor del desierto.",
-     "visual": {"tipo": "video", "busqueda": "camel standing desert sun", "describe": "un camello de pie bajo un sol intenso en el desierto", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Su temperatura sube y baja", "subtitulo": "De día y de noche"}},
-    {"narracion": "Y cuando por fin llega a un pozo, bebe a lo grande: más de cien litros en unos diez o quince minutos, según las mediciones.",
-     "visual": {"tipo": "video", "busqueda": "camel drinking water", "describe": "un camello bebiendo agua", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "cifra", "prefijo": "más de ", "valor": 100, "unidad": "litros", "texto": "puede beber en unos 10-15 minutos"}},
-    {"narracion": "Pero ese agua tampoco se guarda en ninguna parte. Es el cuerpo que recupera de golpe lo que ha perdido por el camino.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "Beber no es guardar", "subtitulo": "Es recuperar lo perdido"}}},
-    {"narracion": "Con esa combinación, resistir la pérdida de agua y recuperarla en minutos, el camello puede encadenar varios días de camino entre un pozo y el siguiente.",
-     "visual": {"tipo": "video", "busqueda": "camels walking in line desert", "describe": "varios camellos caminando en fila por el desierto", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "De pozo en pozo", "subtitulo": "Varios días de camino"}},
-    {"narracion": "Resumiendo: una reserva de energía en la joroba, una enorme tolerancia a la deshidratación y una rehidratación rapidísima. Pero el desierto no es solo sed. También es arena.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "lista", "titulo": "Su kit contra la sed", "puntos": ["Joroba: reserva de grasa", "Aguanta perder el 30 % de su agua", "Se rehidrata en minutos"]}}},
-    {"narracion": "El desierto no es solo sed: también es arena y polvo en el aire. Y el camello tiene equipo para eso también.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "El desierto también es arena", "subtitulo": "Y él también está preparado"}}},
-    {"narracion": "Cuando se levanta una tormenta de arena, puede cerrar los orificios de la nariz para que no se cuele ni un grano.",
-     "visual": {"tipo": "video", "busqueda": "camel nose close up", "describe": "primer plano del hocico y la nariz de un camello", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Nariz que se cierra", "subtitulo": "Contra la arena"}},
-    {"narracion": "Sus ojos están protegidos por una doble fila de pestañas muy largas, que ayudan a mantener fuera la arena y el polvo.",
-     "visual": {"tipo": "video", "busqueda": "camel eyes eyelashes close up", "describe": "primer plano del ojo y las pestañas largas de un camello", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Doble fila de pestañas", "subtitulo": "Escudo contra el polvo"}},
-    {"narracion": "Fosas nasales que se cierran, pestañas dobles... y por debajo, la pieza que le permite moverse sobre la arena suelta sin hundirse.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "lista", "titulo": "Equipo antitormenta", "puntos": ["Nariz que se cierra", "Doble fila de pestañas", "Patas anchas"]}}},
-    {"narracion": "Sus patas terminan en almohadillas anchas. Se abren al pisar y se encogen al levantarse, y reparten el peso para no hundirse en la arena.",
-     "visual": {"tipo": "video", "busqueda": "camel feet walking sand", "describe": "las patas anchas de un camello pisando arena", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Patas como raquetas", "subtitulo": "Reparten el peso"}},
-    {"narracion": "Y con ese equipo todavía carga peso: más de noventa kilos extra, durante unos treinta kilómetros al día o más.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "prefijo": "más de ", "valor": 90, "unidad": "kg", "texto": "de carga extra, unos 30 km al día"}}},
-    {"narracion": "No es casualidad que los humanos lleven más de tres mil años usándolos para transportar cargas por el desierto.",
-     "visual": {"tipo": "video", "busqueda": "loaded camel caravan desert", "describe": "camellos cargados con bultos en una caravana por el desierto", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Más de 3.000 años de carga", "subtitulo": "Transporte del desierto"}},
-    {"narracion": "Y no son animales frágiles: un dromedario puede vivir hasta unos cuarenta años, con una gestación de poco más de un año para cada cría.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "prefijo": "hasta ", "valor": 40, "unidad": "años", "texto": "puede vivir un dromedario"}}},
-    {"narracion": "Pero cuidado: cuando dices camello, puedes estar hablando de dos animales distintos, con jorobas distintas y casas muy diferentes.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "Dos camellos, dos mundos", "subtitulo": "Una joroba o dos"}}},
-    {"narracion": "El dromedario tiene una sola joroba y vive en el norte de África y Oriente Próximo. Hoy ya no existen dromedarios salvajes: todos son domésticos o asilvestrados.",
-     "visual": {"tipo": "video", "busqueda": "dromedary camel one hump", "describe": "un dromedario de una sola joroba", "animal": "dromedario", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Dromedario: una joroba", "subtitulo": "Norte de África y Oriente Próximo"}},
-    {"narracion": "El camello bactriano tiene dos jorobas y habita en Asia Central: el desierto de Gobi, la estepa de Mongolia y el oeste de China.",
-     "visual": {"tipo": "video", "busqueda": "bactrian camel two humps", "describe": "un camello bactriano de dos jorobas", "animal": "camello bactriano", "cientifico": "Camelus bactrianus"},
-     "respaldo": {"tipo": "titular", "texto": "Bactriano: dos jorobas", "subtitulo": "Gobi, Mongolia y oeste de China"}},
-    {"narracion": "Uno domina los desiertos cálidos de África y Arabia. El otro vive en el corazón de Asia, donde los inviernos son durísimos.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "mapa", "titulo": "Dónde vive cada uno", "mundo": true, "puntos": [{"nombre": "Sahara (dromedario)", "lat": 23.0, "lon": 13.0}, {"nombre": "Arabia (dromedario)", "lat": 23.0, "lon": 45.0}, {"nombre": "Gobi (bactriano)", "lat": 42.5, "lon": 104.0}]}}},
-    {"narracion": "El bactriano soporta temperaturas muy bajas: tiene el pelaje más espeso en cabeza, cuello y jorobas, y en invierno busca comida bajo la nieve.",
-     "visual": {"tipo": "video", "busqueda": "bactrian camel snow winter", "describe": "un camello bactriano en un paisaje con nieve", "animal": "camello bactriano", "cientifico": "Camelus bactrianus"},
-     "respaldo": {"tipo": "titular", "texto": "Preparado para la nieve", "subtitulo": "Pelaje espeso en invierno"}},
-    {"narracion": "Los dromedarios fueron domesticados hace unos tres mil años o más, y las pruebas más antiguas apuntan a la península arábiga.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "prefijo": "más de ", "valor": 3000, "unidad": "años", "texto": "hace que se domesticó el dromedario"}}},
-    {"narracion": "Durante milenios fueron el transporte del desierto. Hasta que, en los siglos diecinueve y veinte, aparecieron los trenes, los coches y las máquinas.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "linea_tiempo", "titulo": "Camellos y humanos", "eventos": [{"fecha": "Hace +3.000 años", "texto": "Ya se usan para transportar cargas"}, {"fecha": "Siglo XIX", "texto": "Llegan a Australia para trabajar"}, {"fecha": "Siglo XX", "texto": "Trenes y coches los sustituyen"}], "destacado": 2}}},
-    {"narracion": "Y aquí llega el giro. El país con más camellos asilvestrados del mundo no es Arabia ni Mongolia: es Australia.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "Australia: camellos en libertad", "subtitulo": "La mayor población asilvestrada del mundo"}}},
-    {"narracion": "Los colonos británicos los trajeron en el siglo diecinueve para trabajar en el interior árido del país.",
-     "visual": {"tipo": "video", "busqueda": "camels australian outback red desert", "describe": "camellos en el desierto rojo del interior de Australia", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Llegan en el siglo XIX", "subtitulo": "Para trabajar en el interior árido"}},
-    {"narracion": "Llegaron sobre todo desde la India y cargaron provisiones y personas por el desierto australiano.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "mapa", "titulo": "De la India a Australia", "mundo": true, "puntos": [{"nombre": "India", "lat": 20.6, "lon": 78.9}, {"nombre": "Australia", "lat": -25.3, "lon": 133.8}], "rutas": [[0, 1]]}}},
-    {"narracion": "Durante décadas fueron imprescindibles para moverse por el interior del país. Pero con el tiempo llegaron los trenes, las carreteras y las máquinas.",
-     "visual": {"tipo": "video", "busqueda": "camel train desert outback", "describe": "una fila de camellos cargados cruzando un desierto", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Llegan las máquinas", "subtitulo": "Trenes, carreteras y coches"}},
-    {"narracion": "Cuando ya no hacían falta, muchos camellos fueron soltados en el desierto. Y allí, libres, empezaron a reproducirse.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "proceso", "titulo": "De animal de trabajo a asilvestrado", "pasos": ["Llegan para trabajar", "Las máquinas los sustituyen", "Muchos son soltados", "Se reproducen en libertad"]}}},
-    {"narracion": "Con una vida larga y una gestación de poco más de un año, la población puede crecer muy deprisa.",
-     "visual": {"tipo": "video", "busqueda": "camel herd desert", "describe": "una manada de camellos en el desierto", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Una población que crece", "subtitulo": "Vida larga, gestación de poco más de un año"}},
-    {"narracion": "Hoy se estima que hay entre varios cientos de miles y un millón de camellos asilvestrados en Australia. Es la mayor población del mundo.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "prefijo": "hasta ", "valor": 1, "unidad": "millón", "texto": "de camellos asilvestrados en Australia (estimación)"}}},
-    {"narracion": "Y la cifra no se queda quieta: según varias estimaciones, la población se duplica más o menos cada ocho o nueve años.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "cifra", "prefijo": "cada ", "valor": 9, "unidad": "años", "texto": "se duplica, aproximadamente, su población"}}},
-    {"narracion": "Un animal que sobrevive sin agua en los desiertos de Arabia acabó convertido en un problema para Australia, a miles de kilómetros de su origen.",
-     "visual": {"tipo": "video", "busqueda": "camels walking australian desert", "describe": "camellos caminando por un desierto australiano", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "A miles de kilómetros de casa", "subtitulo": "De Arabia a Australia"}},
-    {"narracion": "Y mientras tanto, en el otro extremo, el camello bactriano salvaje está al borde de desaparecer, según los expertos que lo estudian.",
-     "visual": {"tipo": "video", "busqueda": "wild bactrian camel gobi", "describe": "camellos bactrianos en una estepa o desierto", "animal": "camello bactriano", "cientifico": "Camelus ferus"},
-     "respaldo": {"tipo": "titular", "texto": "El bactriano salvaje", "subtitulo": "Al borde de desaparecer"}},
-    {"narracion": "Vive solo en zonas aisladas del desierto de Gobi y está catalogado en peligro crítico.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "lista", "titulo": "Camello bactriano salvaje", "puntos": ["Vive en zonas aisladas del Gobi", "Está en peligro crítico"]}}},
-    {"narracion": "La paradoja es curiosa: abundan los camellos domésticos y los asilvestrados, mientras el salvaje apenas resiste en sus desiertos de siempre.",
-     "visual": {"tipo": "video", "busqueda": "camel silhouette sunset desert", "describe": "la silueta de un camello al atardecer en el desierto", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Abundan unos, resisten otros", "subtitulo": "La paradoja del camello"}},
-    {"narracion": "Volvamos a la pregunta del principio. La joroba no guarda agua: guarda grasa. El agua la gestiona todo el cuerpo.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "Grasa en la joroba, no agua", "subtitulo": "El agua la gestiona todo el cuerpo"}}},
-    {"narracion": "El camello no es mágico: es un especialista. Aguanta perder agua, se rehidrata en minutos, cierra la nariz ante la arena y camina sin hundirse.",
-     "visual": {"tipo": "video", "busqueda": "camel face portrait", "describe": "retrato de un camello mirando a cámara", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Un especialista del desierto", "subtitulo": "No es magia: es adaptación"}},
-    {"narracion": "Por eso ha acompañado a las personas durante más de tres mil años, y por eso, incluso fuera de su hogar, ha sabido sobrevivir.",
-     "visual": {"tipo": "video", "busqueda": "camel caravan sunset", "describe": "una caravana de camellos al atardecer", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "Más de 3.000 años con nosotros", "subtitulo": "Y sigue sobreviviendo"}},
-    {"narracion": "Si te ha sorprendido esto, suscríbete: en el canal hay más animales que desmontan lo que creías saber sobre ellos.",
-     "visual": {"tipo": "grafico", "grafico": {"tipo": "titular", "texto": "Suscríbete a Curiosa Fauna", "subtitulo": "Más animales que desmontan mitos"}}},
-    {"narracion": "Y cuéntame en los comentarios qué animal quieres que investiguemos la próxima vez. Nos vemos en el siguiente vídeo.",
-     "visual": {"tipo": "video", "busqueda": "camel walking sunset dunes", "describe": "un camello caminando por las dunas al atardecer", "animal": "camello", "cientifico": "Camelus dromedarius"},
-     "respaldo": {"tipo": "titular", "texto": "¿Qué animal investigamos?", "subtitulo": "Cuéntamelo en los comentarios"}}
+    {
+      "narracion": "Un camello puede cruzar el desierto durante días sin beber ni una gota. Pero casi todo lo que te han contado sobre cómo lo consigue es mentira.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "¿Qué guarda de verdad la joroba?",
+          "subtitulo": "Casi todo lo que sabes es falso"
+        }
+      }
+    },
+    {
+      "narracion": "La imagen del camello con la joroba llena de agua es una de las ideas más repetidas sobre los animales. Y hoy vamos a desmontarla con datos.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel walking desert dunes",
+        "describe": "un camello caminando por dunas de desierto",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "La joroba no es lo que crees",
+        "subtitulo": "Hoy lo desmontamos"
+      },
+      "planos": [
+        {
+          "clave": "pexels:15405842",
+          "url": "https://videos.pexels.com/video-files/15405842/15405842-hd_1920_1080_50fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Hamza Awan en Pexels (https://www.pexels.com/video/sunset-view-of-desert-while-depressed-person-walking-along-camel-15405842/)",
+          "desde": 0.0,
+          "hasta": 10.36,
+          "duracion_clip": 10.0,
+          "posicion_x": 0.7,
+          "descripcion": "Un camello camina por el desierto al atardecer guiado por una persona.",
+          "encaja": 7
+        }
+      ]
+    },
+    {
+      "narracion": "Porque lo que sí es verdad es todavía más raro: este animal puede beberse más de cien litros de agua en unos diez o quince minutos.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "prefijo": "más de ",
+          "valor": 100,
+          "unidad": "litros",
+          "texto": "de agua puede beber en unos 10-15 minutos"
+        }
+      }
+    },
+    {
+      "narracion": "Esta es la historia de cómo sobrevive el camello, de lo que guarda de verdad en la joroba y de cómo acabó viviendo en libertad en Australia.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel face close up",
+        "describe": "primer plano de la cara de un camello",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Cómo sobrevive el camello",
+        "subtitulo": "Sin beber, en pleno desierto"
+      },
+      "planos": [
+        {
+          "clave": "pixabay:108076",
+          "url": "https://cdn.pixabay.com/video/2022/02/18/108076-679386055_large.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de NickyPe en Pixabay (https://pixabay.com/videos/id-108076/)",
+          "desde": 0.0,
+          "hasta": 12.24,
+          "duracion_clip": 12.0,
+          "posicion_x": 0.55,
+          "descripcion": "Primer plano de la cabeza y el rostro de un camello en un entorno de zoo con vegetación de fondo, girando la cabeza para mirar a la cámara.",
+          "encaja": 10
+        }
+      ]
+    },
+    {
+      "narracion": "Empecemos por lo básico. La joroba no es un depósito de agua. Dentro hay grasa, y es una reserva de energía para cuando falta la comida.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "La joroba no guarda agua",
+          "subtitulo": "Guarda grasa"
+        }
+      }
+    },
+    {
+      "narracion": "Esa grasa funciona como una despensa. El camello la va consumiendo cuando no encuentra qué comer, y por eso la joroba se queda flácida y se inclina hacia un lado.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel hump close up",
+        "describe": "primer plano de la joroba de un camello",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Una despensa de grasa",
+        "subtitulo": "Energía para los días sin comida"
+      },
+      "sin_material": true
+    },
+    {
+      "narracion": "Cuando hay comida, engorda la joroba. Cuando escasea, el cuerpo tira de esa reserva. Es un ciclo sencillo.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "proceso",
+          "titulo": "El ciclo de la joroba",
+          "pasos": [
+            "Hay comida: engorda la joroba",
+            "Escasea: tira de la reserva",
+            "La joroba se queda flácida"
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "Así funciona su día a día: come cuando puede, acumula energía y la gasta cuando el desierto no le ofrece nada.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel eating",
+        "describe": "un camello comiendo",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Come cuando puede",
+        "subtitulo": "Gasta cuando no hay nada"
+      },
+      "planos": [
+        {
+          "clave": "pexels:12938550",
+          "url": "https://videos.pexels.com/video-files/12938550/12938550-hd_1920_1080_25fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Yevhen Sukhenko en Pexels (https://www.pexels.com/video/camels-in-zoo-12938550/)",
+          "desde": 0.0,
+          "hasta": 32.64,
+          "duracion_clip": 32.0,
+          "posicion_x": 0.5,
+          "descripcion": "Un camello bactriano comiendo heno de un comedero de madera en un recinto cercado.",
+          "encaja": 10
+        }
+      ]
+    },
+    {
+      "narracion": "Y gastar, gasta: un dromedario adulto pesa entre cuatrocientos y seiscientos kilos, y mover un cuerpo así por el desierto cuesta mucha energía.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "prefijo": "unos ",
+          "valor": 500,
+          "unidad": "kg",
+          "texto": "pesa un dromedario adulto (400-600)"
+        }
+      }
+    },
+    {
+      "narracion": "Así que la joroba no es un bidón de agua. Entonces, ¿cómo aguanta tantos días sin beber? La respuesta está en lo que su cuerpo es capaz de soportar.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel walking desert heat",
+        "describe": "un camello caminando por el desierto bajo el sol",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "¿Cómo aguanta sin beber?",
+        "subtitulo": "La respuesta está en su cuerpo"
+      },
+      "planos": [
+        {
+          "clave": "pexels:15111753",
+          "url": "https://videos.pexels.com/video-files/15111753/15111753-hd_1920_1080_50fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Hamza Awan en Pexels (https://www.pexels.com/video/back-view-of-children-walking-in-the-desert-15111753/)",
+          "desde": 0.0,
+          "hasta": 23.12,
+          "duracion_clip": 23.0,
+          "posicion_x": 0.4,
+          "descripcion": "Un grupo de personas camina por el desierto junto a unos camellos.",
+          "encaja": 7
+        }
+      ]
+    },
+    {
+      "narracion": "Un camello puede pasar entre cinco días y una semana o más sin beber, según el calor que haga y el esfuerzo que tenga que hacer.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "prefijo": "al menos ",
+          "valor": 5,
+          "unidad": "días",
+          "texto": "puede estar sin beber, según calor y esfuerzo"
+        }
+      }
+    },
+    {
+      "narracion": "El truco no es guardar agua, sino aguantar sin ella. Es justo lo contrario de lo que imaginabas.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "El truco: aguantar sin agua",
+          "subtitulo": "No guardarla"
+        }
+      }
+    },
+    {
+      "narracion": "El camello soporta perder al menos un treinta por ciento del agua de su cuerpo, y hay fuentes que hablan de hasta un cuarenta. Es una tolerancia extraordinaria.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "prefijo": "al menos ",
+          "valor": 30,
+          "unidad": "%",
+          "texto": "del agua de su cuerpo puede perder y seguir vivo"
+        }
+      }
+    },
+    {
+      "narracion": "Su temperatura corporal tampoco es fija: sube durante el día y baja por la noche, y eso forma parte de cómo se adapta al calor del desierto.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel standing desert sun",
+        "describe": "un camello de pie bajo un sol intenso en el desierto",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Su temperatura sube y baja",
+        "subtitulo": "De día y de noche"
+      },
+      "planos": [
+        {
+          "clave": "wikimedia:145017461",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c8/Video_Of_Dromedary_Animals_-_Free_Stock_Creative_Commons_Video.webm/Video_Of_Dromedary_Animals_-_Free_Stock_Creative_Commons_Video.webm.1080p.vp9.webm",
+          "tipo": "video",
+          "atribucion": "«Video Of Dromedary Animals - Free Stock Creative Commons Video.webm» de Freestocks, CC BY 3.0, vía Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Video_Of_Dromedary_Animals_-_Free_Stock_Creative_Commons_Video.webm)",
+          "desde": 0.0,
+          "hasta": 20.85,
+          "duracion_clip": 20.901,
+          "posicion_x": 0.5,
+          "descripcion": "Un grupo de dromedarios se encuentra en un paisaje desértico con vegetación escasa bajo una luz solar intensa.",
+          "encaja": 7
+        }
+      ]
+    },
+    {
+      "narracion": "Y cuando por fin llega a un pozo, bebe a lo grande: más de cien litros en unos diez o quince minutos, según las mediciones.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel drinking water",
+        "describe": "un camello bebiendo agua",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "cifra",
+        "prefijo": "más de ",
+        "valor": 100,
+        "unidad": "litros",
+        "texto": "puede beber en unos 10-15 minutos"
+      },
+      "planos": [
+        {
+          "clave": "pexels:27949169",
+          "url": "https://videos.pexels.com/video-files/27949169/12270629_1920_1080_25fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Адам Аушев en Pexels (https://www.pexels.com/video/27949169/)",
+          "desde": 0.0,
+          "hasta": 7.6,
+          "duracion_clip": 7.0,
+          "posicion_x": 0.5,
+          "descripcion": "Un camello se encuentra bebiendo agua de un pequeño arroyo en un entorno verde.",
+          "encaja": 10
+        }
+      ]
+    },
+    {
+      "narracion": "Pero ese agua tampoco se guarda en ninguna parte. Es el cuerpo que recupera de golpe lo que ha perdido por el camino.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "Beber no es guardar",
+          "subtitulo": "Es recuperar lo perdido"
+        }
+      }
+    },
+    {
+      "narracion": "Con esa combinación, resistir la pérdida de agua y recuperarla en minutos, el camello puede encadenar varios días de camino entre un pozo y el siguiente.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camels walking in line desert",
+        "describe": "varios camellos caminando en fila por el desierto",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "De pozo en pozo",
+        "subtitulo": "Varios días de camino"
+      },
+      "sin_material": true
+    },
+    {
+      "narracion": "Resumiendo: una reserva de energía en la joroba, una enorme tolerancia a la deshidratación y una rehidratación rapidísima. Pero el desierto no es solo sed. También es arena.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "lista",
+          "titulo": "Su kit contra la sed",
+          "puntos": [
+            "Joroba: reserva de grasa",
+            "Aguanta perder el 30 % de su agua",
+            "Se rehidrata en minutos"
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "El desierto no es solo sed: también es arena y polvo en el aire. Y el camello tiene equipo para eso también.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "El desierto también es arena",
+          "subtitulo": "Y él también está preparado"
+        }
+      }
+    },
+    {
+      "narracion": "Cuando se levanta una tormenta de arena, puede cerrar los orificios de la nariz para que no se cuele ni un grano.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel nose close up",
+        "describe": "primer plano del hocico y la nariz de un camello",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Nariz que se cierra",
+        "subtitulo": "Contra la arena"
+      },
+      "planos": [
+        {
+          "clave": "pexels:32537384",
+          "url": "https://videos.pexels.com/video-files/32537384/13875979_1920_1080_24fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de K en Pexels (https://www.pexels.com/video/close-up-of-camels-with-riders-in-a-desert-setting-32537384/)",
+          "desde": 0.0,
+          "hasta": 13.14,
+          "duracion_clip": 13.0,
+          "posicion_x": 0.5,
+          "descripcion": "Primer plano extremo de la nariz y hocico de un camello en un entorno desértico con personas.",
+          "encaja": 10
+        }
+      ]
+    },
+    {
+      "narracion": "Sus ojos están protegidos por una doble fila de pestañas muy largas, que ayudan a mantener fuera la arena y el polvo.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel eyes eyelashes close up",
+        "describe": "primer plano del ojo y las pestañas largas de un camello",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Doble fila de pestañas",
+        "subtitulo": "Escudo contra el polvo"
+      },
+      "planos": [
+        {
+          "clave": "pexels:27949199",
+          "url": "https://videos.pexels.com/video-files/27949199/12270604_1920_1080_25fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Адам Аушев en Pexels (https://www.pexels.com/video/27949199/)",
+          "desde": 0.0,
+          "hasta": 6.0,
+          "duracion_clip": 8.0,
+          "posicion_x": 0.5,
+          "descripcion": "Primer plano de la cabeza de un camello mostrando en detalle su ojo y largas pestañas.",
+          "encaja": 10
+        }
+      ]
+    },
+    {
+      "narracion": "Fosas nasales que se cierran, pestañas dobles... y por debajo, la pieza que le permite moverse sobre la arena suelta sin hundirse.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "lista",
+          "titulo": "Equipo antitormenta",
+          "puntos": [
+            "Nariz que se cierra",
+            "Doble fila de pestañas",
+            "Patas anchas"
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "Sus patas terminan en almohadillas anchas. Se abren al pisar y se encogen al levantarse, y reparten el peso para no hundirse en la arena.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel feet walking sand",
+        "describe": "las patas anchas de un camello pisando arena",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Patas como raquetas",
+        "subtitulo": "Reparten el peso"
+      },
+      "sin_material": true
+    },
+    {
+      "narracion": "Y con ese equipo todavía carga peso: más de noventa kilos extra, durante unos treinta kilómetros al día o más.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "prefijo": "más de ",
+          "valor": 90,
+          "unidad": "kg",
+          "texto": "de carga extra, unos 30 km al día"
+        }
+      }
+    },
+    {
+      "narracion": "No es casualidad que los humanos lleven más de tres mil años usándolos para transportar cargas por el desierto.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "loaded camel caravan desert",
+        "describe": "camellos cargados con bultos en una caravana por el desierto",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Más de 3.000 años de carga",
+        "subtitulo": "Transporte del desierto"
+      },
+      "planos": [
+        {
+          "clave": "pixabay:112040",
+          "url": "https://cdn.pixabay.com/video/2022/03/27/112040-695204669_large.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Eaktas06 en Pixabay (https://pixabay.com/videos/id-112040/)",
+          "desde": 0.0,
+          "hasta": 18.76,
+          "duracion_clip": 19.0,
+          "posicion_x": 0.5,
+          "descripcion": "Una caravana de dromedarios atados en fila camina por una duna de arena con sillas de montar y bultos.",
+          "encaja": 10
+        }
+      ]
+    },
+    {
+      "narracion": "Y no son animales frágiles: un dromedario puede vivir hasta unos cuarenta años, con una gestación de poco más de un año para cada cría.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "prefijo": "hasta ",
+          "valor": 40,
+          "unidad": "años",
+          "texto": "puede vivir un dromedario"
+        }
+      }
+    },
+    {
+      "narracion": "Pero cuidado: cuando dices camello, puedes estar hablando de dos animales distintos, con jorobas distintas y casas muy diferentes.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "Dos camellos, dos mundos",
+          "subtitulo": "Una joroba o dos"
+        }
+      }
+    },
+    {
+      "narracion": "El dromedario tiene una sola joroba y vive en el norte de África y Oriente Próximo. Hoy ya no existen dromedarios salvajes: todos son domésticos o asilvestrados.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "dromedary camel one hump",
+        "describe": "un dromedario de una sola joroba",
+        "animal": "dromedario",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Dromedario: una joroba",
+        "subtitulo": "Norte de África y Oriente Próximo"
+      },
+      "planos": [
+        {
+          "clave": "pexels:7723269",
+          "url": "https://videos.pexels.com/video-files/7723269/7723269-hd_1920_1080_25fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Mikhail Nilov en Pexels (https://www.pexels.com/video/a-camel-chewing-7723269/)",
+          "desde": 0.0,
+          "hasta": 13.64,
+          "duracion_clip": 14.0,
+          "posicion_x": 0.5,
+          "descripcion": "Un dromedario de una sola joroba se encuentra de pie en un entorno natural rodeado de vegetación y rocas.",
+          "encaja": 10
+        }
+      ]
+    },
+    {
+      "narracion": "El camello bactriano tiene dos jorobas y habita en Asia Central: el desierto de Gobi, la estepa de Mongolia y el oeste de China.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "bactrian camel two humps",
+        "describe": "un camello bactriano de dos jorobas",
+        "animal": "camello bactriano",
+        "cientifico": "Camelus bactrianus"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Bactriano: dos jorobas",
+        "subtitulo": "Gobi, Mongolia y oeste de China"
+      },
+      "planos": [
+        {
+          "clave": "pexels:27949174",
+          "url": "https://videos.pexels.com/video-files/27949174/12270702_1920_1080_25fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Адам Аушев en Pexels (https://www.pexels.com/video/27949174/)",
+          "desde": 0.0,
+          "hasta": 14.48,
+          "duracion_clip": 14.0,
+          "posicion_x": 0.5,
+          "descripcion": "Un camello bactriano de dos jorobas se encuentra cerca de una zona urbana y bebe agua en un pequeño arroyo junto a la carretera.",
+          "encaja": 10
+        }
+      ]
+    },
+    {
+      "narracion": "Uno domina los desiertos cálidos de África y Arabia. El otro vive en el corazón de Asia, donde los inviernos son durísimos.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "mapa",
+          "titulo": "Dónde vive cada uno",
+          "mundo": true,
+          "puntos": [
+            {
+              "nombre": "Sahara (dromedario)",
+              "lat": 23.0,
+              "lon": 13.0
+            },
+            {
+              "nombre": "Arabia (dromedario)",
+              "lat": 23.0,
+              "lon": 45.0
+            },
+            {
+              "nombre": "Gobi (bactriano)",
+              "lat": 42.5,
+              "lon": 104.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "El bactriano soporta temperaturas muy bajas: tiene el pelaje más espeso en cabeza, cuello y jorobas, y en invierno busca comida bajo la nieve.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "bactrian camel snow winter",
+        "describe": "un camello bactriano en un paisaje con nieve",
+        "animal": "camello bactriano",
+        "cientifico": "Camelus bactrianus"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Preparado para la nieve",
+        "subtitulo": "Pelaje espeso en invierno"
+      },
+      "planos": [
+        {
+          "clave": "wikimedia:150006302",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6b/2023-02-17_ZOO_LJUBLJANA_Camelus_bactrianus_DVOGRBA_KAMELA.webm/2023-02-17_ZOO_LJUBLJANA_Camelus_bactrianus_DVOGRBA_KAMELA.webm.1080p.vp9.webm",
+          "tipo": "video",
+          "atribucion": "«2023-02-17 ZOO LJUBLJANA Camelus bactrianus DVOGRBA KAMELA.webm» de NaIzletuSi ™, CC BY 3.0, vía Wikimedia Commons (https://commons.wikimedia.org/wiki/File:2023-02-17_ZOO_LJUBLJANA_Camelus_bactrianus_DVOGRBA_KAMELA.webm)",
+          "desde": 8.17,
+          "hasta": 17.28,
+          "duracion_clip": 17.341,
+          "posicion_x": 0.5,
+          "descripcion": "Dos camellos bactrianos en un recinto de zoológico con algo de nieve en el suelo y una estructura de madera.",
+          "encaja": 7
+        }
+      ]
+    },
+    {
+      "narracion": "Los dromedarios fueron domesticados hace unos tres mil años o más, y las pruebas más antiguas apuntan a la península arábiga.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "prefijo": "más de ",
+          "valor": 3000,
+          "unidad": "años",
+          "texto": "hace que se domesticó el dromedario"
+        }
+      }
+    },
+    {
+      "narracion": "Durante milenios fueron el transporte del desierto. Hasta que, en los siglos diecinueve y veinte, aparecieron los trenes, los coches y las máquinas.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "linea_tiempo",
+          "titulo": "Camellos y humanos",
+          "eventos": [
+            {
+              "fecha": "Hace +3.000 años",
+              "texto": "Ya se usan para transportar cargas"
+            },
+            {
+              "fecha": "Siglo XIX",
+              "texto": "Llegan a Australia para trabajar"
+            },
+            {
+              "fecha": "Siglo XX",
+              "texto": "Trenes y coches los sustituyen"
+            }
+          ],
+          "destacado": 2
+        }
+      }
+    },
+    {
+      "narracion": "Y aquí llega el giro. El país con más camellos asilvestrados del mundo no es Arabia ni Mongolia: es Australia.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "Australia: camellos en libertad",
+          "subtitulo": "La mayor población asilvestrada del mundo"
+        }
+      }
+    },
+    {
+      "narracion": "Los colonos británicos los trajeron en el siglo diecinueve para trabajar en el interior árido del país.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camels australian outback red desert",
+        "describe": "camellos en el desierto rojo del interior de Australia",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Llegan en el siglo XIX",
+        "subtitulo": "Para trabajar en el interior árido"
+      },
+      "sin_material": true
+    },
+    {
+      "narracion": "Llegaron sobre todo desde la India y cargaron provisiones y personas por el desierto australiano.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "mapa",
+          "titulo": "De la India a Australia",
+          "mundo": true,
+          "puntos": [
+            {
+              "nombre": "India",
+              "lat": 20.6,
+              "lon": 78.9
+            },
+            {
+              "nombre": "Australia",
+              "lat": -25.3,
+              "lon": 133.8
+            }
+          ],
+          "rutas": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "Durante décadas fueron imprescindibles para moverse por el interior del país. Pero con el tiempo llegaron los trenes, las carreteras y las máquinas.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel train desert outback",
+        "describe": "una fila de camellos cargados cruzando un desierto",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Llegan las máquinas",
+        "subtitulo": "Trenes, carreteras y coches"
+      },
+      "planos": [
+        {
+          "clave": "pexels:5442766",
+          "url": "https://videos.pexels.com/video-files/5442766/5442766-hd_1920_1080_25fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Taryn Elliott en Pexels (https://www.pexels.com/video/people-riding-camels-while-on-the-desert-5442766/)",
+          "desde": 0.0,
+          "hasta": 17.88,
+          "duracion_clip": 18.0,
+          "posicion_x": 0.55,
+          "descripcion": "Una fila de dromedarios montados por personas avanza por el desierto guiada por un hombre a pie.",
+          "encaja": 7
+        }
+      ]
+    },
+    {
+      "narracion": "Cuando ya no hacían falta, muchos camellos fueron soltados en el desierto. Y allí, libres, empezaron a reproducirse.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "proceso",
+          "titulo": "De animal de trabajo a asilvestrado",
+          "pasos": [
+            "Llegan para trabajar",
+            "Las máquinas los sustituyen",
+            "Muchos son soltados",
+            "Se reproducen en libertad"
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "Con una vida larga y una gestación de poco más de un año, la población puede crecer muy deprisa.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel herd desert",
+        "describe": "una manada de camellos en el desierto",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Una población que crece",
+        "subtitulo": "Vida larga, gestación de poco más de un año"
+      },
+      "planos": [
+        {
+          "clave": "pexels:5977848",
+          "url": "https://videos.pexels.com/video-files/5977848/5977848-hd_1920_1080_25fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Tima Miroshnichenko en Pexels (https://www.pexels.com/video/herd-of-camels-in-the-desert-during-daytime-5977848/)",
+          "desde": 0.0,
+          "hasta": 11.2,
+          "duracion_clip": 11.0,
+          "posicion_x": 0.5,
+          "descripcion": "Un pequeño grupo de dromedarios permanece de pie en un paisaje desértico con colinas áridas al fondo.",
+          "encaja": 10
+        }
+      ]
+    },
+    {
+      "narracion": "Hoy se estima que hay entre varios cientos de miles y un millón de camellos asilvestrados en Australia. Es la mayor población del mundo.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "prefijo": "hasta ",
+          "valor": 1,
+          "unidad": "millón",
+          "texto": "de camellos asilvestrados en Australia (estimación)"
+        }
+      }
+    },
+    {
+      "narracion": "Y la cifra no se queda quieta: según varias estimaciones, la población se duplica más o menos cada ocho o nueve años.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "cifra",
+          "prefijo": "cada ",
+          "valor": 9,
+          "unidad": "años",
+          "texto": "se duplica, aproximadamente, su población"
+        }
+      }
+    },
+    {
+      "narracion": "Un animal que sobrevive sin agua en los desiertos de Arabia acabó convertido en un problema para Australia, a miles de kilómetros de su origen.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camels walking australian desert",
+        "describe": "camellos caminando por un desierto australiano",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "A miles de kilómetros de casa",
+        "subtitulo": "De Arabia a Australia"
+      },
+      "sin_material": true
+    },
+    {
+      "narracion": "Y mientras tanto, en el otro extremo, el camello bactriano salvaje está al borde de desaparecer, según los expertos que lo estudian.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "wild bactrian camel gobi",
+        "describe": "camellos bactrianos en una estepa o desierto",
+        "animal": "camello bactriano",
+        "cientifico": "Camelus ferus"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "El bactriano salvaje",
+        "subtitulo": "Al borde de desaparecer"
+      },
+      "planos": [
+        {
+          "clave": "pexels:27949168",
+          "url": "https://videos.pexels.com/video-files/27949168/12270584_1920_1080_25fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Адам Аушев en Pexels (https://www.pexels.com/video/27949168/)",
+          "desde": 0.0,
+          "hasta": 9.52,
+          "duracion_clip": 9.0,
+          "posicion_x": 0.55,
+          "descripcion": "Primer plano de un camello bactriano mirando hacia la cámara mientras mastica, rodeado por otros ejemplares en un paisaje árido.",
+          "encaja": 8
+        }
+      ]
+    },
+    {
+      "narracion": "Vive solo en zonas aisladas del desierto de Gobi y está catalogado en peligro crítico.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "lista",
+          "titulo": "Camello bactriano salvaje",
+          "puntos": [
+            "Vive en zonas aisladas del Gobi",
+            "Está en peligro crítico"
+          ]
+        }
+      }
+    },
+    {
+      "narracion": "La paradoja es curiosa: abundan los camellos domésticos y los asilvestrados, mientras el salvaje apenas resiste en sus desiertos de siempre.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel silhouette sunset desert",
+        "describe": "la silueta de un camello al atardecer en el desierto",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Abundan unos, resisten otros",
+        "subtitulo": "La paradoja del camello"
+      },
+      "planos": [
+        {
+          "clave": "pexels:15405844",
+          "url": "https://videos.pexels.com/video-files/15405844/15405844-hd_1920_1080_50fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Hamza Awan en Pexels (https://www.pexels.com/video/sunset-view-of-desert-while-depressed-person-walking-along-camel-15405844/)",
+          "desde": 0.0,
+          "hasta": 14.64,
+          "duracion_clip": 14.0,
+          "posicion_x": 0.35,
+          "descripcion": "Silueta de un dromedario caminando en el desierto al atardecer mientras es guiado por una persona, con el sol poniente de fondo.",
+          "encaja": 8
+        }
+      ]
+    },
+    {
+      "narracion": "Volvamos a la pregunta del principio. La joroba no guarda agua: guarda grasa. El agua la gestiona todo el cuerpo.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "Grasa en la joroba, no agua",
+          "subtitulo": "El agua la gestiona todo el cuerpo"
+        }
+      }
+    },
+    {
+      "narracion": "El camello no es mágico: es un especialista. Aguanta perder agua, se rehidrata en minutos, cierra la nariz ante la arena y camina sin hundirse.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel face portrait",
+        "describe": "retrato de un camello mirando a cámara",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Un especialista del desierto",
+        "subtitulo": "No es magia: es adaptación"
+      },
+      "sin_material": true
+    },
+    {
+      "narracion": "Por eso ha acompañado a las personas durante más de tres mil años, y por eso, incluso fuera de su hogar, ha sabido sobrevivir.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel caravan sunset",
+        "describe": "una caravana de camellos al atardecer",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "Más de 3.000 años con nosotros",
+        "subtitulo": "Y sigue sobreviviendo"
+      },
+      "planos": [
+        {
+          "clave": "pexels:19069013",
+          "url": "https://videos.pexels.com/video-files/19069013/19069013-hd_1920_1080_30fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de sabir salam en Pexels (https://www.pexels.com/video/beautiful-evening-at-dubai-desert-19069013/)",
+          "desde": 0.0,
+          "hasta": 8.11,
+          "duracion_clip": 8.0,
+          "posicion_x": 0.5,
+          "descripcion": "Una caravana de camellos con jinetes camina por el desierto al atardecer.",
+          "encaja": 10
+        }
+      ]
+    },
+    {
+      "narracion": "Si te ha sorprendido esto, suscríbete: en el canal hay más animales que desmontan lo que creías saber sobre ellos.",
+      "visual": {
+        "tipo": "grafico",
+        "grafico": {
+          "tipo": "titular",
+          "texto": "Suscríbete a Curiosa Fauna",
+          "subtitulo": "Más animales que desmontan mitos"
+        }
+      }
+    },
+    {
+      "narracion": "Y cuéntame en los comentarios qué animal quieres que investiguemos la próxima vez. Nos vemos en el siguiente vídeo.",
+      "visual": {
+        "tipo": "video",
+        "busqueda": "camel walking sunset dunes",
+        "describe": "un camello caminando por las dunas al atardecer",
+        "animal": "camello",
+        "cientifico": "Camelus dromedarius"
+      },
+      "respaldo": {
+        "tipo": "titular",
+        "texto": "¿Qué animal investigamos?",
+        "subtitulo": "Cuéntamelo en los comentarios"
+      },
+      "planos": [
+        {
+          "clave": "pexels:15405840",
+          "url": "https://videos.pexels.com/video-files/15405840/15405840-hd_1920_1080_50fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Hamza Awan en Pexels (https://www.pexels.com/video/sunset-view-of-desert-while-depressed-person-walking-along-camel-15405840/)",
+          "desde": 0.0,
+          "hasta": 13.44,
+          "duracion_clip": 13.0,
+          "posicion_x": 0.6,
+          "descripcion": "Silueta de un camello caminando junto a una persona por las dunas durante el atardecer.",
+          "encaja": 10
+        }
+      ]
+    }
   ],
   "datos": [
-    {"afirmacion": "La joroba del camello almacena grasa (energía), no agua; se encoge y se inclina cuando escasea la comida.",
-     "fuentes": ["https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html", "https://www.nationalgeographic.com/animals/mammals/facts/dromedary-camel", "https://animaldiversity.org/accounts/Camelus_dromedarius/", "https://animals.sandiegozoo.org/animals/camel"], "verificado": true},
-    {"afirmacion": "Un camello muy sediento puede beber más de 100 litros en unos 10-15 minutos (ADW: 100 L en 10 min; NatGeo: 30 galones en 13 min; EarthSky: 135 L en 13 min).",
-     "fuentes": ["https://animaldiversity.org/accounts/Camelus_dromedarius/", "https://www.nationalgeographic.com/animals/mammals/facts/dromedary-camel", "https://earthsky.org/earth/camels-lifeform-of-the-week/"], "verificado": true},
-    {"afirmacion": "Puede pasar entre cinco días y una semana o más sin beber, según estación y esfuerzo.",
-     "fuentes": ["https://www.awm.gov.au/learn/schools/resources/1916/imperial-camel-corps", "https://animals.sandiegozoo.org/animals/camel", "https://earthsky.org/earth/camels-lifeform-of-the-week/"], "verificado": true},
-    {"afirmacion": "Soporta perder al menos un 30 % del agua corporal (NHM y ADW: más del 30 %; SDZ: hasta un 40 %).",
-     "fuentes": ["https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html", "https://animaldiversity.org/accounts/Camelus_dromedarius/", "https://animals.sandiegozoo.org/animals/camel"], "verificado": true},
-    {"afirmacion": "Su temperatura corporal fluctúa a lo largo del día (sube de día, baja de noche).",
-     "fuentes": ["https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html", "https://animaldiversity.org/accounts/Camelus_dromedarius/"], "verificado": true},
-    {"afirmacion": "Puede cerrar las fosas nasales ante la arena.",
-     "fuentes": ["https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html", "https://www.nationalgeographic.com/animals/mammals/facts/dromedary-camel", "https://animaldiversity.org/accounts/Camelus_dromedarius/"], "verificado": true},
-    {"afirmacion": "Tiene una doble fila de pestañas largas que protegen los ojos de la arena y el polvo.",
-     "fuentes": ["https://www.nationalgeographic.com/animals/mammals/facts/dromedary-camel", "https://animaldiversity.org/accounts/Camelus_dromedarius/", "https://animals.sandiegozoo.org/animals/camel"], "verificado": true},
-    {"afirmacion": "Sus patas son anchas, con almohadillas que reparten el peso y se expanden al pisar para no hundirse en la arena.",
-     "fuentes": ["https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html", "https://animals.sandiegozoo.org/animals/camel", "https://animaldiversity.org/accounts/Camelus_dromedarius/"], "verificado": true},
-    {"afirmacion": "Un dromedario adulto pesa entre 400 y 600 kg.",
-     "fuentes": ["https://animaldiversity.org/accounts/Camelus_dromedarius/", "https://animals.sandiegozoo.org/animals/camel"], "verificado": true},
-    {"afirmacion": "Puede cargar al menos 90 kg extra y caminar unos 30 km al día o más (SDZ: 90 kg y 32 km/día; AWM: unos 145 kg; NatGeo: hasta 25 millas/día).",
-     "fuentes": ["https://animals.sandiegozoo.org/animals/camel", "https://www.awm.gov.au/learn/schools/resources/1916/imperial-camel-corps", "https://www.nationalgeographic.com/animals/mammals/facts/dromedary-camel"], "verificado": true, "nota": "Se dice 'al menos' porque las fuentes dan cifras distintas."},
-    {"afirmacion": "Un dromedario puede vivir hasta unos 40 años; la gestación dura algo más de un año (370-440 días, 12-15 meses).",
-     "fuentes": ["https://animaldiversity.org/accounts/Camelus_dromedarius/", "https://www.nationalgeographic.com/animals/article/feral-camels-australia-outback", "https://animals.sandiegozoo.org/animals/camel"], "verificado": true},
-    {"afirmacion": "El dromedario tiene una joroba y vive en el norte de África y Oriente Próximo; ya no existen dromedarios salvajes (solo domésticos y asilvestrados).",
-     "fuentes": ["https://animals.sandiegozoo.org/animals/camel", "https://animaldiversity.org/accounts/Camelus_dromedarius/"], "verificado": true},
-    {"afirmacion": "El camello bactriano tiene dos jorobas y vive en el Gobi, la estepa de Mongolia y el oeste de China.",
-     "fuentes": ["https://animals.sandiegozoo.org/animals/camel", "https://animaldiversity.org/accounts/Camelus_bactrianus/"], "verificado": true},
-    {"afirmacion": "El bactriano tolera inviernos muy fríos: pelaje más espeso en cabeza, cuello y jorobas; busca comida bajo la nieve.",
-     "fuentes": ["https://animaldiversity.org/accounts/Camelus_bactrianus/", "https://animals.sandiegozoo.org/animals/camel"], "verificado": true},
-    {"afirmacion": "Los dromedarios se usan como transporte desde hace más de 3.000 años; las primeras domesticaciones apuntan a la península arábiga.",
-     "fuentes": ["https://phys.org/news/2016-05-dromedary-domestication.html", "https://animaldiversity.org/accounts/Camelus_dromedarius/", "https://www.nationalgeographic.com/animals/mammals/facts/dromedary-camel"], "verificado": true},
-    {"afirmacion": "Los camellos llegaron a Australia en el siglo XIX para trabajar en el interior árido, sobre todo desde la India; trenes, carreteras y maquinaria los dejaron obsoletos y muchos fueron soltados.",
-     "fuentes": ["https://www.nationalgeographic.com/animals/article/feral-camels-australia-outback", "https://www.nbcnews.com/id/wbna43066843"], "verificado": true},
-    {"afirmacion": "Australia tiene la mayor población de camellos asilvestrados del mundo: de varios cientos de miles a un millón (estimaciones).",
-     "fuentes": ["https://www.nationalgeographic.com/animals/article/feral-camels-australia-outback", "https://www.nbcnews.com/id/wbna43066843", "https://connectsci.au/rj/article-pdf/32/1/1/448634/rj09058.pdf"], "verificado": true},
-    {"afirmacion": "La población asilvestrada se duplica aproximadamente cada 8-9 años.",
-     "fuentes": ["https://www.nationalgeographic.com/animals/article/feral-camels-australia-outback", "https://www.nbcnews.com/id/wbna43066843"], "verificado": true, "nota": "Estimación; el artículo de NBC es de 2011."},
-    {"afirmacion": "El camello bactriano salvaje está en peligro crítico y vive en zonas aisladas del Gobi.",
-     "fuentes": ["https://animaldiversity.org/accounts/Camelus_bactrianus/", "https://animals.sandiegozoo.org/animals/camel"], "verificado": true, "nota": "Algunas fuentes recientes hablan de un posible cambio de categoría UICN a 'En peligro'; no confirmado en la Lista Roja, por eso se dice 'en peligro crítico' según los expertos y sin cifras de población."}
+    {
+      "afirmacion": "La joroba del camello almacena grasa (energía), no agua; se encoge y se inclina cuando escasea la comida.",
+      "fuentes": [
+        "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+        "https://www.nationalgeographic.com/animals/mammals/facts/dromedary-camel",
+        "https://animaldiversity.org/accounts/Camelus_dromedarius/",
+        "https://animals.sandiegozoo.org/animals/camel"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Un camello muy sediento puede beber más de 100 litros en unos 10-15 minutos (ADW: 100 L en 10 min; NatGeo: 30 galones en 13 min; EarthSky: 135 L en 13 min).",
+      "fuentes": [
+        "https://animaldiversity.org/accounts/Camelus_dromedarius/",
+        "https://www.nationalgeographic.com/animals/mammals/facts/dromedary-camel",
+        "https://earthsky.org/earth/camels-lifeform-of-the-week/"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Puede pasar entre cinco días y una semana o más sin beber, según estación y esfuerzo.",
+      "fuentes": [
+        "https://www.awm.gov.au/learn/schools/resources/1916/imperial-camel-corps",
+        "https://animals.sandiegozoo.org/animals/camel",
+        "https://earthsky.org/earth/camels-lifeform-of-the-week/"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Soporta perder al menos un 30 % del agua corporal (NHM y ADW: más del 30 %; SDZ: hasta un 40 %).",
+      "fuentes": [
+        "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+        "https://animaldiversity.org/accounts/Camelus_dromedarius/",
+        "https://animals.sandiegozoo.org/animals/camel"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Su temperatura corporal fluctúa a lo largo del día (sube de día, baja de noche).",
+      "fuentes": [
+        "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+        "https://animaldiversity.org/accounts/Camelus_dromedarius/"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Puede cerrar las fosas nasales ante la arena.",
+      "fuentes": [
+        "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+        "https://www.nationalgeographic.com/animals/mammals/facts/dromedary-camel",
+        "https://animaldiversity.org/accounts/Camelus_dromedarius/"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Tiene una doble fila de pestañas largas que protegen los ojos de la arena y el polvo.",
+      "fuentes": [
+        "https://www.nationalgeographic.com/animals/mammals/facts/dromedary-camel",
+        "https://animaldiversity.org/accounts/Camelus_dromedarius/",
+        "https://animals.sandiegozoo.org/animals/camel"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Sus patas son anchas, con almohadillas que reparten el peso y se expanden al pisar para no hundirse en la arena.",
+      "fuentes": [
+        "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+        "https://animals.sandiegozoo.org/animals/camel",
+        "https://animaldiversity.org/accounts/Camelus_dromedarius/"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Un dromedario adulto pesa entre 400 y 600 kg.",
+      "fuentes": [
+        "https://animaldiversity.org/accounts/Camelus_dromedarius/",
+        "https://animals.sandiegozoo.org/animals/camel"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Puede cargar al menos 90 kg extra y caminar unos 30 km al día o más (SDZ: 90 kg y 32 km/día; AWM: unos 145 kg; NatGeo: hasta 25 millas/día).",
+      "fuentes": [
+        "https://animals.sandiegozoo.org/animals/camel",
+        "https://www.awm.gov.au/learn/schools/resources/1916/imperial-camel-corps",
+        "https://www.nationalgeographic.com/animals/mammals/facts/dromedary-camel"
+      ],
+      "verificado": true,
+      "nota": "Se dice 'al menos' porque las fuentes dan cifras distintas."
+    },
+    {
+      "afirmacion": "Un dromedario puede vivir hasta unos 40 años; la gestación dura algo más de un año (370-440 días, 12-15 meses).",
+      "fuentes": [
+        "https://animaldiversity.org/accounts/Camelus_dromedarius/",
+        "https://www.nationalgeographic.com/animals/article/feral-camels-australia-outback",
+        "https://animals.sandiegozoo.org/animals/camel"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "El dromedario tiene una joroba y vive en el norte de África y Oriente Próximo; ya no existen dromedarios salvajes (solo domésticos y asilvestrados).",
+      "fuentes": [
+        "https://animals.sandiegozoo.org/animals/camel",
+        "https://animaldiversity.org/accounts/Camelus_dromedarius/"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "El camello bactriano tiene dos jorobas y vive en el Gobi, la estepa de Mongolia y el oeste de China.",
+      "fuentes": [
+        "https://animals.sandiegozoo.org/animals/camel",
+        "https://animaldiversity.org/accounts/Camelus_bactrianus/"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "El bactriano tolera inviernos muy fríos: pelaje más espeso en cabeza, cuello y jorobas; busca comida bajo la nieve.",
+      "fuentes": [
+        "https://animaldiversity.org/accounts/Camelus_bactrianus/",
+        "https://animals.sandiegozoo.org/animals/camel"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Los dromedarios se usan como transporte desde hace más de 3.000 años; las primeras domesticaciones apuntan a la península arábiga.",
+      "fuentes": [
+        "https://phys.org/news/2016-05-dromedary-domestication.html",
+        "https://animaldiversity.org/accounts/Camelus_dromedarius/",
+        "https://www.nationalgeographic.com/animals/mammals/facts/dromedary-camel"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Los camellos llegaron a Australia en el siglo XIX para trabajar en el interior árido, sobre todo desde la India; trenes, carreteras y maquinaria los dejaron obsoletos y muchos fueron soltados.",
+      "fuentes": [
+        "https://www.nationalgeographic.com/animals/article/feral-camels-australia-outback",
+        "https://www.nbcnews.com/id/wbna43066843"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Australia tiene la mayor población de camellos asilvestrados del mundo: de varios cientos de miles a un millón (estimaciones).",
+      "fuentes": [
+        "https://www.nationalgeographic.com/animals/article/feral-camels-australia-outback",
+        "https://www.nbcnews.com/id/wbna43066843",
+        "https://connectsci.au/rj/article-pdf/32/1/1/448634/rj09058.pdf"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "La población asilvestrada se duplica aproximadamente cada 8-9 años.",
+      "fuentes": [
+        "https://www.nationalgeographic.com/animals/article/feral-camels-australia-outback",
+        "https://www.nbcnews.com/id/wbna43066843"
+      ],
+      "verificado": true,
+      "nota": "Estimación; el artículo de NBC es de 2011."
+    },
+    {
+      "afirmacion": "El camello bactriano salvaje está en peligro crítico y vive en zonas aisladas del Gobi.",
+      "fuentes": [
+        "https://animaldiversity.org/accounts/Camelus_bactrianus/",
+        "https://animals.sandiegozoo.org/animals/camel"
+      ],
+      "verificado": true,
+      "nota": "Algunas fuentes recientes hablan de un posible cambio de categoría UICN a 'En peligro'; no confirmado en la Lista Roja, por eso se dice 'en peligro crítico' según los expertos y sin cifras de población."
+    }
   ]
 }
