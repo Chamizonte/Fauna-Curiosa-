@@ -33,5 +33,20 @@
   ],
   "titulo": "La Víbora Que Caza Enterrada En La Arena 🐍",
   "descripcion": "La víbora de Péringuey (Bitis peringueyi), de las dunas del desierto del Namib, se entierra en la arena y deja fuera solo los ojos, situados en lo alto de la cabeza. Desde ahí espera en emboscada a que un lagarto pase cerca. En pocas palabras: caza escondida bajo la arena. #víbora #serpientes #Namibia #desierto #animales #curiosidades #fauna",
-  "etiquetas": ["víbora", "serpiente", "Namib", "desierto", "animales", "curiosidades"]
+  "etiquetas": [
+    "víbora",
+    "serpiente",
+    "Namib",
+    "desierto",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=ZYDBWHxy8iU",
+    "fecha": "2026-12-20T12:00Z",
+    "subido": "2026-12-19T08:08Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
 }
