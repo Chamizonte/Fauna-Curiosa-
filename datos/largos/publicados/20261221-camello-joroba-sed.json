@@ -58,7 +58,11 @@
           "texto": "¿Qué guarda de verdad la joroba?",
           "subtitulo": "Casi todo lo que sabes es falso"
         }
-      }
+      },
+      "t": [
+        0.0,
+        12.48
+      ]
     },
     {
       "narracion": "La imagen del camello con la joroba llena de agua es una de las ideas más repetidas sobre los animales. Y hoy vamos a desmontarla con datos.",
@@ -87,6 +91,10 @@
           "descripcion": "Un camello camina por el desierto al atardecer guiado por una persona.",
           "encaja": 7
         }
+      ],
+      "t": [
+        12.48,
+        23.99
       ]
     },
     {
@@ -100,7 +108,11 @@
           "unidad": "litros",
           "texto": "de agua puede beber en unos 10-15 minutos"
         }
-      }
+      },
+      "t": [
+        23.99,
+        36.28
+      ]
     },
     {
       "narracion": "Esta es la historia de cómo sobrevive el camello, de lo que guarda de verdad en la joroba y de cómo acabó viviendo en libertad en Australia.",
@@ -129,6 +141,10 @@
           "descripcion": "Primer plano de la cabeza y el rostro de un camello en un entorno de zoo con vegetación de fondo, girando la cabeza para mirar a la cámara.",
           "encaja": 10
         }
+      ],
+      "t": [
+        36.28,
+        48.51
       ]
     },
     {
@@ -140,7 +156,11 @@
           "texto": "La joroba no guarda agua",
           "subtitulo": "Guarda grasa"
         }
-      }
+      },
+      "t": [
+        48.51,
+        59.16
+      ]
     },
     {
       "narracion": "Esa grasa funciona como una despensa. El camello la va consumiendo cuando no encuentra qué comer, y por eso la joroba se queda flácida y se inclina hacia un lado.",
@@ -156,7 +176,11 @@
         "texto": "Una despensa de grasa",
         "subtitulo": "Energía para los días sin comida"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        59.16,
+        72.21
+      ]
     },
     {
       "narracion": "Cuando hay comida, engorda la joroba. Cuando escasea, el cuerpo tira de esa reserva. Es un ciclo sencillo.",
@@ -171,7 +195,11 @@
             "La joroba se queda flácida"
           ]
         }
-      }
+      },
+      "t": [
+        72.21,
+        82.84
+      ]
     },
     {
       "narracion": "Así funciona su día a día: come cuando puede, acumula energía y la gasta cuando el desierto no le ofrece nada.",
@@ -200,6 +228,10 @@
           "descripcion": "Un camello bactriano comiendo heno de un comedero de madera en un recinto cercado.",
           "encaja": 10
         }
+      ],
+      "t": [
+        82.84,
+        91.75
       ]
     },
     {
@@ -213,7 +245,11 @@
           "unidad": "kg",
           "texto": "pesa un dromedario adulto (400-600)"
         }
-      }
+      },
+      "t": [
+        91.75,
+        104.01
+      ]
     },
     {
       "narracion": "Así que la joroba no es un bidón de agua. Entonces, ¿cómo aguanta tantos días sin beber? La respuesta está en lo que su cuerpo es capaz de soportar.",
@@ -242,6 +278,10 @@
           "descripcion": "Un grupo de personas camina por el desierto junto a unos camellos.",
           "encaja": 7
         }
+      ],
+      "t": [
+        104.01,
+        117.07
       ]
     },
     {
@@ -255,7 +295,11 @@
           "unidad": "días",
           "texto": "puede estar sin beber, según calor y esfuerzo"
         }
-      }
+      },
+      "t": [
+        117.07,
+        126.34
+      ]
     },
     {
       "narracion": "El truco no es guardar agua, sino aguantar sin ella. Es justo lo contrario de lo que imaginabas.",
@@ -266,7 +310,11 @@
           "texto": "El truco: aguantar sin agua",
           "subtitulo": "No guardarla"
         }
-      }
+      },
+      "t": [
+        126.34,
+        135.08
+      ]
     },
     {
       "narracion": "El camello soporta perder al menos un treinta por ciento del agua de su cuerpo, y hay fuentes que hablan de hasta un cuarenta. Es una tolerancia extraordinaria.",
@@ -279,7 +327,11 @@
           "unidad": "%",
           "texto": "del agua de su cuerpo puede perder y seguir vivo"
         }
-      }
+      },
+      "t": [
+        135.08,
+        149.72
+      ]
     },
     {
       "narracion": "Su temperatura corporal tampoco es fija: sube durante el día y baja por la noche, y eso forma parte de cómo se adapta al calor del desierto.",
@@ -308,6 +360,10 @@
           "descripcion": "Un grupo de dromedarios se encuentra en un paisaje desértico con vegetación escasa bajo una luz solar intensa.",
           "encaja": 7
         }
+      ],
+      "t": [
+        149.72,
+        162.32
       ]
     },
     {
@@ -339,6 +395,10 @@
           "descripcion": "Un camello se encuentra bebiendo agua de un pequeño arroyo en un entorno verde.",
           "encaja": 10
         }
+      ],
+      "t": [
+        162.32,
+        174.04
       ]
     },
     {
@@ -350,7 +410,11 @@
           "texto": "Beber no es guardar",
           "subtitulo": "Es recuperar lo perdido"
         }
-      }
+      },
+      "t": [
+        174.04,
+        183.97
+      ]
     },
     {
       "narracion": "Con esa combinación, resistir la pérdida de agua y recuperarla en minutos, el camello puede encadenar varios días de camino entre un pozo y el siguiente.",
@@ -366,7 +430,11 @@
         "texto": "De pozo en pozo",
         "subtitulo": "Varios días de camino"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        183.97,
+        195.0
+      ]
     },
     {
       "narracion": "Resumiendo: una reserva de energía en la joroba, una enorme tolerancia a la deshidratación y una rehidratación rapidísima. Pero el desierto no es solo sed. También es arena.",
@@ -381,7 +449,11 @@
             "Se rehidrata en minutos"
           ]
         }
-      }
+      },
+      "t": [
+        195.0,
+        210.71
+      ]
     },
     {
       "narracion": "El desierto no es solo sed: también es arena y polvo en el aire. Y el camello tiene equipo para eso también.",
@@ -392,7 +464,11 @@
           "texto": "El desierto también es arena",
           "subtitulo": "Y él también está preparado"
         }
-      }
+      },
+      "t": [
+        210.71,
+        221.87
+      ]
     },
     {
       "narracion": "Cuando se levanta una tormenta de arena, puede cerrar los orificios de la nariz para que no se cuele ni un grano.",
@@ -421,6 +497,10 @@
           "descripcion": "Primer plano extremo de la nariz y hocico de un camello en un entorno desértico con personas.",
           "encaja": 10
         }
+      ],
+      "t": [
+        221.87,
+        231.23
       ]
     },
     {
@@ -450,6 +530,10 @@
           "descripcion": "Primer plano de la cabeza de un camello mostrando en detalle su ojo y largas pestañas.",
           "encaja": 10
         }
+      ],
+      "t": [
+        231.23,
+        240.25
       ]
     },
     {
@@ -465,7 +549,11 @@
             "Patas anchas"
           ]
         }
-      }
+      },
+      "t": [
+        240.25,
+        251.09
+      ]
     },
     {
       "narracion": "Sus patas terminan en almohadillas anchas. Se abren al pisar y se encogen al levantarse, y reparten el peso para no hundirse en la arena.",
@@ -481,7 +569,11 @@
         "texto": "Patas como raquetas",
         "subtitulo": "Reparten el peso"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        251.09,
+        262.2
+      ]
     },
     {
       "narracion": "Y con ese equipo todavía carga peso: más de noventa kilos extra, durante unos treinta kilómetros al día o más.",
@@ -494,7 +586,11 @@
           "unidad": "kg",
           "texto": "de carga extra, unos 30 km al día"
         }
-      }
+      },
+      "t": [
+        262.2,
+        271.59
+      ]
     },
     {
       "narracion": "No es casualidad que los humanos lleven más de tres mil años usándolos para transportar cargas por el desierto.",
@@ -523,6 +619,10 @@
           "descripcion": "Una caravana de dromedarios atados en fila camina por una duna de arena con sillas de montar y bultos.",
           "encaja": 10
         }
+      ],
+      "t": [
+        271.59,
+        279.16
       ]
     },
     {
@@ -536,7 +636,11 @@
           "unidad": "años",
           "texto": "puede vivir un dromedario"
         }
-      }
+      },
+      "t": [
+        279.16,
+        290.72
+      ]
     },
     {
       "narracion": "Pero cuidado: cuando dices camello, puedes estar hablando de dos animales distintos, con jorobas distintas y casas muy diferentes.",
@@ -547,7 +651,11 @@
           "texto": "Dos camellos, dos mundos",
           "subtitulo": "Una joroba o dos"
         }
-      }
+      },
+      "t": [
+        290.72,
+        300.59
+      ]
     },
     {
       "narracion": "El dromedario tiene una sola joroba y vive en el norte de África y Oriente Próximo. Hoy ya no existen dromedarios salvajes: todos son domésticos o asilvestrados.",
@@ -576,6 +684,10 @@
           "descripcion": "Un dromedario de una sola joroba se encuentra de pie en un entorno natural rodeado de vegetación y rocas.",
           "encaja": 10
         }
+      ],
+      "t": [
+        300.59,
+        313.85
       ]
     },
     {
@@ -605,6 +717,10 @@
           "descripcion": "Un camello bactriano de dos jorobas se encuentra cerca de una zona urbana y bebe agua en un pequeño arroyo junto a la carretera.",
           "encaja": 10
         }
+      ],
+      "t": [
+        313.85,
+        324.12
       ]
     },
     {
@@ -633,7 +749,11 @@
             }
           ]
         }
-      }
+      },
+      "t": [
+        324.12,
+        332.98
+      ]
     },
     {
       "narracion": "El bactriano soporta temperaturas muy bajas: tiene el pelaje más espeso en cabeza, cuello y jorobas, y en invierno busca comida bajo la nieve.",
@@ -662,6 +782,10 @@
           "descripcion": "Dos camellos bactrianos en un recinto de zoológico con algo de nieve en el suelo y una estructura de madera.",
           "encaja": 7
         }
+      ],
+      "t": [
+        332.98,
+        343.7
       ]
     },
     {
@@ -675,7 +799,11 @@
           "unidad": "años",
           "texto": "hace que se domesticó el dromedario"
         }
-      }
+      },
+      "t": [
+        343.7,
+        352.81
+      ]
     },
     {
       "narracion": "Durante milenios fueron el transporte del desierto. Hasta que, en los siglos diecinueve y veinte, aparecieron los trenes, los coches y las máquinas.",
@@ -700,7 +828,11 @@
           ],
           "destacado": 2
         }
-      }
+      },
+      "t": [
+        352.81,
+        364.78
+      ]
     },
     {
       "narracion": "Y aquí llega el giro. El país con más camellos asilvestrados del mundo no es Arabia ni Mongolia: es Australia.",
@@ -711,7 +843,11 @@
           "texto": "Australia: camellos en libertad",
           "subtitulo": "La mayor población asilvestrada del mundo"
         }
-      }
+      },
+      "t": [
+        364.78,
+        374.78
+      ]
     },
     {
       "narracion": "Los colonos británicos los trajeron en el siglo diecinueve para trabajar en el interior árido del país.",
@@ -727,7 +863,11 @@
         "texto": "Llegan en el siglo XIX",
         "subtitulo": "Para trabajar en el interior árido"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        374.78,
+        381.71
+      ]
     },
     {
       "narracion": "Llegaron sobre todo desde la India y cargaron provisiones y personas por el desierto australiano.",
@@ -756,7 +896,11 @@
             ]
           ]
         }
-      }
+      },
+      "t": [
+        381.71,
+        388.97
+      ]
     },
     {
       "narracion": "Durante décadas fueron imprescindibles para moverse por el interior del país. Pero con el tiempo llegaron los trenes, las carreteras y las máquinas.",
@@ -785,6 +929,10 @@
           "descripcion": "Una fila de dromedarios montados por personas avanza por el desierto guiada por un hombre a pie.",
           "encaja": 7
         }
+      ],
+      "t": [
+        388.97,
+        401.03
       ]
     },
     {
@@ -801,7 +949,11 @@
             "Se reproducen en libertad"
           ]
         }
-      }
+      },
+      "t": [
+        401.03,
+        411.28
+      ]
     },
     {
       "narracion": "Con una vida larga y una gestación de poco más de un año, la población puede crecer muy deprisa.",
@@ -830,6 +982,10 @@
           "descripcion": "Un pequeño grupo de dromedarios permanece de pie en un paisaje desértico con colinas áridas al fondo.",
           "encaja": 10
         }
+      ],
+      "t": [
+        411.28,
+        418.02
       ]
     },
     {
@@ -843,7 +999,11 @@
           "unidad": "millón",
           "texto": "de camellos asilvestrados en Australia (estimación)"
         }
-      }
+      },
+      "t": [
+        418.02,
+        428.52
+      ]
     },
     {
       "narracion": "Y la cifra no se queda quieta: según varias estimaciones, la población se duplica más o menos cada ocho o nueve años.",
@@ -856,7 +1016,11 @@
           "unidad": "años",
           "texto": "se duplica, aproximadamente, su población"
         }
-      }
+      },
+      "t": [
+        428.52,
+        438.79
+      ]
     },
     {
       "narracion": "Un animal que sobrevive sin agua en los desiertos de Arabia acabó convertido en un problema para Australia, a miles de kilómetros de su origen.",
@@ -872,7 +1036,11 @@
         "texto": "A miles de kilómetros de casa",
         "subtitulo": "De Arabia a Australia"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        438.79,
+        449.62
+      ]
     },
     {
       "narracion": "Y mientras tanto, en el otro extremo, el camello bactriano salvaje está al borde de desaparecer, según los expertos que lo estudian.",
@@ -901,6 +1069,10 @@
           "descripcion": "Primer plano de un camello bactriano mirando hacia la cámara mientras mastica, rodeado por otros ejemplares en un paisaje árido.",
           "encaja": 8
         }
+      ],
+      "t": [
+        449.62,
+        461.98
       ]
     },
     {
@@ -915,7 +1087,11 @@
             "Está en peligro crítico"
           ]
         }
-      }
+      },
+      "t": [
+        461.98,
+        469.93
+      ]
     },
     {
       "narracion": "La paradoja es curiosa: abundan los camellos domésticos y los asilvestrados, mientras el salvaje apenas resiste en sus desiertos de siempre.",
@@ -944,6 +1120,10 @@
           "descripcion": "Silueta de un dromedario caminando en el desierto al atardecer mientras es guiado por una persona, con el sol poniente de fondo.",
           "encaja": 8
         }
+      ],
+      "t": [
+        469.93,
+        482.86
       ]
     },
     {
@@ -955,7 +1135,11 @@
           "texto": "Grasa en la joroba, no agua",
           "subtitulo": "El agua la gestiona todo el cuerpo"
         }
-      }
+      },
+      "t": [
+        482.86,
+        494.48
+      ]
     },
     {
       "narracion": "El camello no es mágico: es un especialista. Aguanta perder agua, se rehidrata en minutos, cierra la nariz ante la arena y camina sin hundirse.",
@@ -971,7 +1155,11 @@
         "texto": "Un especialista del desierto",
         "subtitulo": "No es magia: es adaptación"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        494.48,
+        508.82
+      ]
     },
     {
       "narracion": "Por eso ha acompañado a las personas durante más de tres mil años, y por eso, incluso fuera de su hogar, ha sabido sobrevivir.",
@@ -1000,6 +1188,10 @@
           "descripcion": "Una caravana de camellos con jinetes camina por el desierto al atardecer.",
           "encaja": 10
         }
+      ],
+      "t": [
+        508.82,
+        518.67
       ]
     },
     {
@@ -1011,7 +1203,11 @@
           "texto": "Suscríbete a Curiosa Fauna",
           "subtitulo": "Más animales que desmontan mitos"
         }
-      }
+      },
+      "t": [
+        518.67,
+        528.34
+      ]
     },
     {
       "narracion": "Y cuéntame en los comentarios qué animal quieres que investiguemos la próxima vez. Nos vemos en el siguiente vídeo.",
@@ -1040,6 +1236,10 @@
           "descripcion": "Silueta de un camello caminando junto a una persona por las dunas durante el atardecer.",
           "encaja": 10
         }
+      ],
+      "t": [
+        528.34,
+        539.28
       ]
     }
   ],
@@ -1211,5 +1411,11 @@
       "verificado": true,
       "nota": "Algunas fuentes recientes hablan de un posible cambio de categoría UICN a 'En peligro'; no confirmado en la Lista Roja, por eso se dice 'en peligro crítico' según los expertos y sin cifras de población."
     }
-  ]
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=NlhuQjNjFkY",
+    "subido": "2026-12-19T12:19Z",
+    "duracion": 539.4,
+    "programado": "2026-12-21T09:00:00Z"
+  }
 }
