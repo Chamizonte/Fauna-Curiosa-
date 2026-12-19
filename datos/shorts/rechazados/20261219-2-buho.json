@@ -1,0 +1,20 @@
+{
+  "id": "20261219-2-buho",
+  "formato": "mito",
+  "animal": "búho real",
+  "gancho_pantalla": "Un búho gira la cabeza entera",
+  "guion": "Un búho puede girar la cabeza entera. Mira cómo la mueve. Tiene catorce vértebras en el cuello. Los agujeros por donde pasa su arteria son diez veces más anchos que ella, para que la sangre siga llegando al cerebro. Pero girar tanto parece peligroso. ¿Hasta dónde llega de verdad? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {"afirmacion": "Los búhos tienen 14 vértebras cervicales y 12 de ellas tienen orificios (forámenes) unas diez veces más anchos que la arteria vertebral.", "fuentes": ["https://www.eurekalert.org/news-releases/469762", "https://www.mentalfloss.com/article/48681/how-can-owls-rotate-their-heads-270-degrees-without-dying"], "verificado": true, "nota": "EurekAlert confirma las 14 vértebras; Mental Floss confirma los orificios 10 veces más anchos y el giro de 270 grados, pero no da el recuento de 14."},
+    {"afirmacion": "Pueden girar la cabeza hasta 270 grados en cada dirección (no 360 hacia un lado).", "fuentes": ["https://www.eurekalert.org/news-releases/469762", "https://www.mentalfloss.com/article/48681/how-can-owls-rotate-their-heads-270-degrees-without-dying"], "verificado": true}
+  ],
+  "planos": [
+    {"clave": "pixabay:116657", "desde": 0.0, "hasta": 4.5, "nota": "búho real girando la cabeza (gancho)"},
+    {"clave": "pixabay:18244", "desde": 0.0, "hasta": 4.0, "nota": "primer plano de la cabeza del búho, gira en algunos fotogramas"},
+    {"clave": "pixabay:116657", "desde": 5.0, "hasta": 10.0, "nota": "perfil lateral con el ojo naranja"},
+    {"clave": "pixabay:18244", "desde": 8.0, "hasta": 12.0, "nota": "mirada fija a cámara, cierre con la pregunta"}
+  ],
+  "titulo": "¿Puede un búho girar la cabeza 360 grados?",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: no llega a dar la vuelta completa. Los búhos pueden girar la cabeza hasta unos 270 grados hacia cada lado, gracias a sus 14 vértebras cervicales y a unos orificios vertebrales muy anchos que protegen la arteria. Según un estudio de Johns Hopkins (2013).",
+  "etiquetas": ["búho", "búho real", "animales", "curiosidades", "mito"]
+}
