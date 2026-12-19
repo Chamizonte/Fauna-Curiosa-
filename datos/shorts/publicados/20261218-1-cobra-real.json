@@ -1,0 +1,51 @@
+{
+  "id": "20261218-1-cobra-real",
+  "formato": "momento",
+  "animal": "cobra real",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que la cobra real se alimenta sobre todo de **otras serpientes**? Su nombre científico, *Ophiophagus*, significa «comedora de serpientes», y entre sus presas hay pitones, ratoneras asiáticas e incluso otras cobras.",
+  "datos": [
+    {
+      "afirmacion": "La cobra real se alimenta principalmente de otras serpientes, venenosas y no venenosas; incluso de otras cobras reales.",
+      "fuentes": [
+        "https://www.nationalgeographic.com/animals/reptiles/facts/king-cobra",
+        "https://www.pbs.org/wnet/nature/blog/king-cobra-fact-sheet/"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "El género Ophiophagus significa 'comedor de serpientes' en griego.",
+      "fuentes": [
+        "https://www.nationalgeographic.com/animals/reptiles/facts/king-cobra",
+        "https://en.wikipedia.org/wiki/King_cobra"
+      ],
+      "verificado": true,
+      "nota": "Segunda fuente (Wikipedia) solo orientativa; la etimología es estándar. Presas: pitones, ratoneras asiáticas y cobras indias según PBS."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pexels:30175165",
+      "desde": 0.0,
+      "hasta": 10.0,
+      "nota": "cobra real engulle a otra serpiente, esp 8"
+    }
+  ],
+  "titulo": "La Cobra Real Que Se Traga a Otra Serpiente 🐍",
+  "descripcion": "La cobra real (Ophiophagus hannah) se alimenta sobre todo de otras serpientes, venenosas o no: pitones, serpientes ratoneras asiáticas e incluso otras cobras. Su nombre científico significa «comedora de serpientes». En pocas palabras: la cobra real come serpientes. #cobrareal #serpientes #animales #curiosidades #fauna #reptiles #shorts",
+  "etiquetas": [
+    "cobra real",
+    "serpientes",
+    "animales",
+    "curiosidades",
+    "reptiles"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=-5hwBYd6Q_U",
+    "fecha": "2026-12-20T20:00Z",
+    "subido": "2026-12-19T18:34Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
+}
