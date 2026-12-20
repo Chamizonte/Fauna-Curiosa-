@@ -1,0 +1,51 @@
+{
+  "id": "20261218-3-tigre",
+  "formato": "momento",
+  "animal": "tigre",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que las rayas del tigre no están solo en el pelo? Si se le afeita, su **piel** muestra el mismo dibujo, porque los folículos de pelo pigmentados se transparentan como una **sombra** de barba.",
+  "datos": [
+    {
+      "afirmacion": "La piel del tigre tiene el mismo patrón de rayas que su pelaje; cuando los veterinarios afeitan a un tigre se ve el mismo dibujo.",
+      "fuentes": [
+        "https://theconversation.com/why-do-tigers-have-stripes-145223",
+        "https://www.nationalgeographic.com/news/2017/03/animals-skin-colors-zebras-big-cats/"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Según el genetista Greg Barsh, se debe a que los folículos pilosos pigmentados se ven a través de la piel, como una sombra de barba.",
+      "fuentes": [
+        "https://www.nationalgeographic.com/news/2017/03/animals-skin-colors-zebras-big-cats/",
+        "https://theconversation.com/why-do-tigers-have-stripes-145223"
+      ],
+      "verificado": true,
+      "nota": "La explicación del mecanismo es una hipótesis de un genetista (NatGeo); The Conversation confirma el hecho de la piel rayada. Texto redactado sin 'seguro'."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pixabay:109826",
+      "desde": 0.0,
+      "hasta": 10.0,
+      "nota": "primer plano de la cabeza del tigre, rayas bien visibles"
+    }
+  ],
+  "titulo": "Las Rayas Del Tigre También Están En Su Piel 🐅",
+  "descripcion": "Las rayas del tigre no son solo cosa del pelaje: cuando los veterinarios afeitan a un tigre para tratarlo, su piel muestra el mismo dibujo de rayas. El genetista Greg Barsh explica que los folículos pigmentados se transparentan, como la sombra de barba. En pocas palabras: el tigre lleva las rayas hasta en la piel. #tigre #tigres #animales #curiosidades #felinos #fauna #shorts",
+  "etiquetas": [
+    "tigre",
+    "rayas",
+    "animales",
+    "curiosidades",
+    "felinos"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=DGcDxNaQaH4",
+    "fecha": "2026-12-21T20:00Z",
+    "subido": "2026-12-20T18:26Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
+}
