@@ -1,0 +1,16 @@
+{
+  "id": "20261220-3-ualabi",
+  "formato": "momento",
+  "animal": "ualabí",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que la cría de ualabí no asoma la **cabeza** de la bolsa hasta los **seis meses**? Sale por primera vez hacia los siete u ocho y aún vuelve a refugiarse allí.",
+  "datos": [
+    {"afirmacion": "En el ualabí de cuello rojo la cría asoma hacia los 6 meses, sale hacia los 7 y vuelve a la bolsa para mamar y refugiarse hasta los ~9 meses.", "fuentes": ["https://ielc.libguides.com/sdzg/factsheets/red-neckedwallaby/reproduction", "https://www.nationalzoo.si.edu/node/17301"], "verificado": true, "nota": "Datos de ualabí de cuello rojo; el Zoo Nacional del Smithsonian describe una cría que asoma a los 5,5 meses y sale hacia los 8. Se dice «hacia» por la variación entre individuos."}
+  ],
+  "planos": [
+    {"clave": "pixabay:80672", "desde": 0.0, "hasta": 10.0, "nota": "madre con la cría asomando de la bolsa"}
+  ],
+  "titulo": "La Cría De Ualabí Que Asoma De La Bolsa De Su Madre 🦘",
+  "descripcion": "En el ualabí de cuello rojo la cría empieza a asomar la cabeza de la bolsa hacia los seis meses, sale por primera vez hacia los siete u ocho y sigue volviendo a refugiarse y a mamar hasta cerca de los nueve. En pocas palabras: la bolsa es su casa durante casi un año.\n\n#ualabi #wallaby #marsupial #animales #curiosidades #fauna",
+  "etiquetas": ["ualabí", "wallaby", "marsupial", "cría", "animales", "curiosidades"]
+}
