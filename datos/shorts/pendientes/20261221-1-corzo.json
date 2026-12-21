@@ -1,0 +1,26 @@
+{
+  "id": "20261221-1-corzo",
+  "formato": "momento",
+  "animal": "corzo",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que el corcino se queda **inmóvil** y escondido entre la hierba? Durante sus primeras semanas la madre lo deja solo y vuelve apenas un rato para **amamantarlo**, así pasa más desapercibido para los depredadores.",
+  "datos": [
+    {
+      "afirmacion": "Las crías de corzo pasan sus primeras semanas escondidas e inmóviles (reflejo de ocultación muy marcado en las 2-3 primeras semanas).",
+      "fuentes": ["https://link.springer.com/10.1186/s40462-024-00514-5", "https://looduskalender.ee/vana/en/node/7598.html"],
+      "verificado": true
+    },
+    {
+      "afirmacion": "La madre las visita solo brevemente para amamantarlas.",
+      "fuentes": ["https://looduskalender.ee/vana/en/node/7598.html", "https://bestpracticeguides.org.uk/?p=31"],
+      "verificado": true,
+      "nota": "Fuentes específicas de corzo; sin cifras de visitas, por eso el texto no las da."
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:64834", "desde": 2.0, "hasta": 10.0, "nota": "la corza atiende a su cría recién nacida en la hierba"}
+  ],
+  "titulo": "El Corcino Que Se Esconde Inmóvil En La Hierba 🦌",
+  "descripcion": "Las crías de corzo (corcinos) pasan sus primeras semanas agazapadas e inmóviles entre la vegetación, mientras la madre se alimenta cerca y las visita solo un rato para amamantarlas. Esa inmovilidad y su camuflaje las ayudan a pasar desapercibidas. En pocas palabras: el corcino sobrevive quedándose quieto. #corzo #corcino #ciervos #fauna #animales #naturaleza #curiosidades",
+  "etiquetas": ["corzo", "corcino", "cría", "animales", "curiosidades"]
+}

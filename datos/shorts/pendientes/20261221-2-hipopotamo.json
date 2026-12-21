@@ -1,0 +1,27 @@
+{
+  "id": "20261221-2-hipopotamo",
+  "formato": "momento",
+  "animal": "hipopótamo",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que el hipopótamo tiene la **mayor apertura de boca** de todos los mamíferos? Un macho adulto puede abrirla unos **1,2 metros**, algo que se cree ligado a las peleas con sus enormes colmillos.",
+  "datos": [
+    {
+      "afirmacion": "El hipopótamo tiene la apertura de boca más amplia de los mamíferos; se propone que evolucionó por el combate con caninos e incisivos.",
+      "fuentes": ["https://pmc.ncbi.nlm.nih.gov/articles/PMC10550173", "https://www.sciencedaily.com/releases/2023/10/231004150543.htm"],
+      "verificado": true,
+      "nota": "Causa presentada como hipótesis por los autores; el texto dice 'se cree'. ScienceDaily comunica el mismo estudio PLOS ONE; la cifra la respalda Guinness."
+    },
+    {
+      "afirmacion": "Apertura media de unos 1,2 m en un macho adulto.",
+      "fuentes": ["https://www.guinnessworldrecords.com/world-records/78607-largest-mouth-terrestrial-animal.html", "https://phys.org/news/2023-10-hippos-prominent-tusks-wide-gaping.html"],
+      "verificado": true,
+      "nota": "Cifra media según Guinness; phys.org confirma el mayor gape entre mamíferos."
+    }
+  ],
+  "planos": [
+    {"clave": "vecteezy:1626367", "desde": 0.0, "hasta": 10.0, "nota": "el adulto abre las fauces de par en par en el agua"}
+  ],
+  "titulo": "La Boca De Hipopótamo Que Se Abre 1,2 Metros 🦛",
+  "descripcion": "El hipopótamo tiene la mayor apertura de boca entre los mamíferos: un macho adulto puede abrirla de media unos 1,2 metros. Un estudio de 2023 en PLOS ONE propone que esa boca tan ancha pudo evolucionar por las peleas con caninos e incisivos. En pocas palabras: nadie abre tanto la boca. #hipopótamo #hipopotamo #animales #fauna #africa #curiosidades #naturaleza",
+  "etiquetas": ["hipopótamo", "boca", "animales", "curiosidades"]
+}

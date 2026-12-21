@@ -1,0 +1,28 @@
+{
+  "id": "20261221-3-picabueyes",
+  "formato": "mito",
+  "animal": "impala y picabueyes",
+  "gancho_pantalla": "Los picabueyes limpian a otros animales",
+  "guion": "Los picabueyes limpian a los animales de garrapatas. Este se pasea por la cabeza y la oreja del impala, y los estudios dicen que eligen a los animales con más garrapatas. Pero también se les ha visto picotear heridas para beber sangre, y esas llagas tardan en curar. ¿Limpian o se aprovechan? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "Los picabueyes comen garrapatas y prefieren hospedadores con más garrapatas (Nunn et al.).",
+      "fuentes": ["https://www.smithsonianmag.com/smart-news/those-little-birds-backs-rhinos-actually-drink-blood-180964912/", "https://www.sciencenews.org/article/do-oxpeckers-help-or-mostly-just-freeload"],
+      "verificado": true
+    },
+    {
+      "afirmacion": "También picotean heridas y beben sangre, lo que puede retrasar su curación (McElligott et al. 2004 en rinocerontes negros cautivos).",
+      "fuentes": ["https://www.smithsonianmag.com/smart-news/those-little-birds-backs-rhinos-actually-drink-blood-180964912/", "https://qmro.qmul.ac.uk/xmlui/handle/123456789/258?show=full"],
+      "verificado": true,
+      "nota": "Relación debatida (mutualismo vs. parasitismo); se deja como pregunta abierta y sin generalizar a todos los hospedadores."
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:37412790", "desde": 0.0, "hasta": 4.5, "nota": "el picabueyes asoma junto a la oreja del impala"},
+    {"clave": "pexels:37412790", "desde": 4.5, "hasta": 9.0, "nota": "el picabueyes se mueve por la cabeza del impala"},
+    {"clave": "pexels:37412790", "desde": 9.0, "hasta": 13.0, "nota": "el picabueyes sigue sobre la cabeza y la oreja del impala"}
+  ],
+  "titulo": "¿Limpian De Verdad Los Picabueyes A Los Impalas?",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: a medias. Los picabueyes comen garrapatas y prefieren hospedadores con más, pero también picotean heridas y beben sangre, algo que puede retrasar su curación (observado en rinocerontes negros cautivos). Los científicos aún debaten si el balance es mutualismo o parasitismo, y depende del hospedador y del contexto. #picabueyes #impala #fauna #animales #africa #curiosidades",
+  "etiquetas": ["picabueyes", "impala", "garrapatas", "animales", "curiosidades"]
+}
