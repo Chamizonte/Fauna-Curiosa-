@@ -7,22 +7,57 @@
   "datos": [
     {
       "afirmacion": "Los picabueyes comen garrapatas y prefieren hospedadores con más garrapatas (Nunn et al.).",
-      "fuentes": ["https://www.smithsonianmag.com/smart-news/those-little-birds-backs-rhinos-actually-drink-blood-180964912/", "https://www.sciencenews.org/article/do-oxpeckers-help-or-mostly-just-freeload"],
+      "fuentes": [
+        "https://www.smithsonianmag.com/smart-news/those-little-birds-backs-rhinos-actually-drink-blood-180964912/",
+        "https://www.sciencenews.org/article/do-oxpeckers-help-or-mostly-just-freeload"
+      ],
       "verificado": true
     },
     {
       "afirmacion": "También picotean heridas y beben sangre, lo que puede retrasar su curación (McElligott et al. 2004 en rinocerontes negros cautivos).",
-      "fuentes": ["https://www.smithsonianmag.com/smart-news/those-little-birds-backs-rhinos-actually-drink-blood-180964912/", "https://qmro.qmul.ac.uk/xmlui/handle/123456789/258?show=full"],
+      "fuentes": [
+        "https://www.smithsonianmag.com/smart-news/those-little-birds-backs-rhinos-actually-drink-blood-180964912/",
+        "https://qmro.qmul.ac.uk/xmlui/handle/123456789/258?show=full"
+      ],
       "verificado": true,
       "nota": "Relación debatida (mutualismo vs. parasitismo); se deja como pregunta abierta y sin generalizar a todos los hospedadores."
     }
   ],
   "planos": [
-    {"clave": "pexels:37412790", "desde": 0.0, "hasta": 4.5, "nota": "el picabueyes asoma junto a la oreja del impala"},
-    {"clave": "pexels:37412790", "desde": 4.5, "hasta": 9.0, "nota": "el picabueyes se mueve por la cabeza del impala"},
-    {"clave": "pexels:37412790", "desde": 9.0, "hasta": 13.0, "nota": "el picabueyes sigue sobre la cabeza y la oreja del impala"}
+    {
+      "clave": "pexels:37412790",
+      "desde": 0.0,
+      "hasta": 4.5,
+      "nota": "el picabueyes asoma junto a la oreja del impala"
+    },
+    {
+      "clave": "pexels:37412790",
+      "desde": 4.5,
+      "hasta": 9.0,
+      "nota": "el picabueyes se mueve por la cabeza del impala"
+    },
+    {
+      "clave": "pexels:37412790",
+      "desde": 9.0,
+      "hasta": 13.0,
+      "nota": "el picabueyes sigue sobre la cabeza y la oreja del impala"
+    }
   ],
   "titulo": "¿Limpian De Verdad Los Picabueyes A Los Impalas?",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: a medias. Los picabueyes comen garrapatas y prefieren hospedadores con más, pero también picotean heridas y beben sangre, algo que puede retrasar su curación (observado en rinocerontes negros cautivos). Los científicos aún debaten si el balance es mutualismo o parasitismo, y depende del hospedador y del contexto. #picabueyes #impala #fauna #animales #africa #curiosidades",
-  "etiquetas": ["picabueyes", "impala", "garrapatas", "animales", "curiosidades"]
+  "etiquetas": [
+    "picabueyes",
+    "impala",
+    "garrapatas",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=XQh0gpceJOQ",
+    "fecha": "2026-12-22T12:00Z",
+    "subido": "2026-12-21T08:49Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
