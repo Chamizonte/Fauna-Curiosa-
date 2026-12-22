@@ -31,13 +31,53 @@
     }
   ],
   "planos": [
-    {"clave": "pexels:9973514", "desde": 4.0, "hasta": 8.0, "nota": "Pitón erguida, primer plano más llamativo"},
-    {"clave": "pexels:9973514", "desde": 18.0, "hasta": 22.0, "nota": "Otro tramo del mismo clip"},
-    {"clave": "pexels:9973514", "desde": 32.0, "hasta": 36.0, "nota": "Otro tramo del mismo clip"},
-    {"clave": "pexels:9973514", "desde": 48.0, "hasta": 52.0, "nota": "Otro tramo del mismo clip"},
-    {"clave": "pexels:9973514", "desde": 58.0, "hasta": 62.0, "nota": "Cierre con la serpiente"}
+    {
+      "clave": "pexels:9973514",
+      "desde": 4.0,
+      "hasta": 8.0,
+      "nota": "Pitón erguida, primer plano más llamativo"
+    },
+    {
+      "clave": "pexels:9973514",
+      "desde": 18.0,
+      "hasta": 22.0,
+      "nota": "Otro tramo del mismo clip"
+    },
+    {
+      "clave": "pexels:9973514",
+      "desde": 32.0,
+      "hasta": 36.0,
+      "nota": "Otro tramo del mismo clip"
+    },
+    {
+      "clave": "pexels:9973514",
+      "desde": 48.0,
+      "hasta": 52.0,
+      "nota": "Otro tramo del mismo clip"
+    },
+    {
+      "clave": "pexels:9973514",
+      "desde": 58.0,
+      "hasta": 62.0,
+      "nota": "Cierre con la serpiente"
+    }
   ],
   "titulo": "¿Huele una serpiente con la lengua? 🐍",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: la lengua bífida de la serpiente recoge partículas del aire y del suelo, pero no tiene receptores: las lleva al órgano vomeronasal (de Jacobson), en el paladar, que es donde se detecta el olor. Cada punta alimenta un lado, así que la serpiente nota de dónde viene el rastro. Así que huele con la lengua y con el paladar a la vez. #serpiente #pitón #animales #curiosidades #fauna",
-  "etiquetas": ["serpiente", "pitón", "lengua", "olfato", "animales", "curiosidades"]
+  "etiquetas": [
+    "serpiente",
+    "pitón",
+    "lengua",
+    "olfato",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=LfVUbywK1_Y",
+    "fecha": "2026-12-23T12:00Z",
+    "subido": "2026-12-22T09:58Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
