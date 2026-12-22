@@ -1,0 +1,43 @@
+{
+  "id": "20261222-2-piton",
+  "formato": "mito",
+  "animal": "pitón",
+  "gancho_pantalla": "Las serpientes huelen con la lengua",
+  "guion": "Una serpiente huele con la lengua. Sus dos puntas recogen partículas del aire y del suelo. Con ellas puede notar de qué lado llega más olor, igual que tú, con dos oídos, sabes de dónde viene un sonido. Eso sí: la lengua no tiene receptores de olor, y esos están en dos órganos del paladar. ¿Huele una serpiente con la lengua? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "La lengua bífida recoge moléculas del aire y del suelo y las lleva al órgano vomeronasal (de Jacobson), en el paladar.",
+      "fuentes": [
+        "https://theconversation.com/explainer-why-do-snakes-flick-their-tongues-29935",
+        "https://today.uconn.edu/?p=174171"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Las dos puntas muestrean dos puntos a la vez; cada una alimenta un órgano y el cerebro puede saber de qué lado es más fuerte el olor.",
+      "fuentes": [
+        "https://theconversation.com/explainer-why-do-snakes-flick-their-tongues-29935",
+        "https://today.uconn.edu/?p=174171"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "La lengua en sí no tiene receptores de olor ni gusto; la detección ocurre en el órgano vomeronasal.",
+      "fuentes": [
+        "https://theconversation.com/explainer-why-do-snakes-flick-their-tongues-29935",
+        "https://today.uconn.edu/?p=174171"
+      ],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:9973514", "desde": 4.0, "hasta": 8.0, "nota": "Pitón erguida, primer plano más llamativo"},
+    {"clave": "pexels:9973514", "desde": 18.0, "hasta": 22.0, "nota": "Otro tramo del mismo clip"},
+    {"clave": "pexels:9973514", "desde": 32.0, "hasta": 36.0, "nota": "Otro tramo del mismo clip"},
+    {"clave": "pexels:9973514", "desde": 48.0, "hasta": 52.0, "nota": "Otro tramo del mismo clip"},
+    {"clave": "pexels:9973514", "desde": 58.0, "hasta": 62.0, "nota": "Cierre con la serpiente"}
+  ],
+  "titulo": "¿Huele una serpiente con la lengua? 🐍",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: la lengua bífida de la serpiente recoge partículas del aire y del suelo, pero no tiene receptores: las lleva al órgano vomeronasal (de Jacobson), en el paladar, que es donde se detecta el olor. Cada punta alimenta un lado, así que la serpiente nota de dónde viene el rastro. Así que huele con la lengua y con el paladar a la vez. #serpiente #pitón #animales #curiosidades #fauna",
+  "etiquetas": ["serpiente", "pitón", "lengua", "olfato", "animales", "curiosidades"]
+}

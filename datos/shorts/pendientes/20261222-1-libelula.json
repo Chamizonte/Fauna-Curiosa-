@@ -1,0 +1,33 @@
+{
+  "id": "20261222-1-libelula",
+  "formato": "momento",
+  "animal": "libélula",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que cada ojo de una libélula tiene casi **30.000** lentes? Cada una capta la luz por separado y, juntas, le dan una visión en **casi todas direcciones** a la vez.",
+  "datos": [
+    {
+      "afirmacion": "Los ojos compuestos de una libélula tienen del orden de 30.000 facetas (ommatidios).",
+      "fuentes": [
+        "https://www.smithsonianmag.com/smart-news/this-camera-looks-at-the-world-through-an-insects-eyes-48582355/",
+        "https://www.scientificamerican.com/blog/but-seriously/insect-paparazzi-eye-of-the-dragon/"
+      ],
+      "verificado": true,
+      "nota": "Se dice 'casi 30.000' (SciAm: 'nearly 30,000'); cifra aproximada según especie."
+    },
+    {
+      "afirmacion": "Las libélulas ven en casi todas direcciones a la vez (según Smithsonian, 'en todas direcciones'; el AMNH matiza que no ven justo detrás).",
+      "fuentes": [
+        "https://www.smithsonianmag.com/smart-news/this-camera-looks-at-the-world-through-an-insects-eyes-48582355/",
+        "https://amnh.org/explore/news-blogs/news-posts/flying-phenoms"
+      ],
+      "verificado": true,
+      "nota": "Reformulado con 'casi' por el matiz del AMNH (visto en resultado de búsqueda; la página dio 403 al abrirla)."
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:27063367", "desde": 3.0, "hasta": 11.0, "nota": "Macro de los ojos compuestos verdes: es justo lo que dice el texto"}
+  ],
+  "titulo": "Los Ojos De Una Libélula Tienen Casi 30.000 Lentes 👁️",
+  "descripcion": "Cada ojo de una libélula está formado por casi 30.000 lentes diminutas (ommatidios), y cada una capta la luz por separado. Juntas le dan una visión en casi todas direcciones a la vez. En pocas palabras: un ojo, miles de lentes. #libélula #dragonfly #ojos #insectos #animales #curiosidades #naturaleza #fauna",
+  "etiquetas": ["libélula", "ojos", "insectos", "animales", "curiosidades"]
+}
