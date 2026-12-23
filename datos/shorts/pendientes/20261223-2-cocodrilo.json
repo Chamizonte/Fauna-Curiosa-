@@ -1,0 +1,42 @@
+{
+  "id": "20261223-2-cocodrilo",
+  "formato": "mito",
+  "animal": "cocodrilo",
+  "gancho_pantalla": "Un cocodrilo abre la boca para refrescarse",
+  "guion": "Un cocodrilo abre la boca de par en par y se queda quieto. Los cocodrilos no pueden sudar como nosotros. Por dentro, su boca es grande y húmeda, y el agua que se evapora ahí se lleva calor. Pero un cocodrilo tumbado al sol se calienta con el cuerpo entero. ¿Abre la boca para refrescarse? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "Los cocodrilianos no pueden refrescarse sudando y abren la boca para liberar calor, de forma parecida a como jadea un perro.",
+      "fuentes": [
+        "https://nationalzoo.si.edu/node/8182",
+        "https://animaldiversity.org/accounts/Crocodylia/"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "La gran superficie húmeda expuesta de la boca abierta permite mucha evaporación.",
+      "fuentes": [
+        "https://animaldiversity.org/accounts/Crocodylia/",
+        "https://nationalzoo.si.edu/node/8182"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Las especies de clima templado se calientan tumbadas al sol durante el día.",
+      "fuentes": [
+        "https://animaldiversity.org/accounts/Crocodylia/",
+        "https://nationalzoo.si.edu/node/8182"
+      ],
+      "verificado": true,
+      "nota": "ADW lo confirma abierto; el blog del Zoo Nacional del Smithsonian habla de que los cocodrilianos maximizan la ganancia de calor. La función del bostezo es debatida (también es una postura de exhibición según el IUCN CSG); por eso el vídeo deja la pregunta abierta."
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:6423036", "desde": 0.0, "hasta": 4.5, "nota": "Primer plano de la cabeza abriendo la boca (esp 6)"},
+    {"clave": "pexels:39018582", "desde": 0.0, "hasta": 5.0, "nota": "Cocodrilo con la boca abierta, quieto"},
+    {"clave": "pexels:6423036", "desde": 4.5, "hasta": 8.0, "nota": "Mandíbulas de nuevo, cierre del bucle"}
+  ],
+  "titulo": "¿Abre un cocodrilo la boca para refrescarse? 🐊",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: sí, en parte. Los cocodrilos no pueden sudar y, al abrir la boca, la humedad de su interior se evapora y libera calor, algo parecido a lo que hace un perro al jadear. Aun así, no es la única explicación: la postura también podría tener otras funciones. #cocodrilo #reptiles #animales #curiosidades #fauna #shorts",
+  "etiquetas": ["cocodrilo", "reptiles", "animales", "curiosidades", "verdad o mentira"]
+}

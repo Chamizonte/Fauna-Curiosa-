@@ -1,0 +1,33 @@
+{
+  "id": "20261223-1-oso-pardo",
+  "formato": "momento",
+  "animal": "oso pardo",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que los osos pardos **juegan a pelear** en **silencio**? Forcejean y se muerden de mentira sin emitir un sonido, y se cree que así practican para los combates que tendrán de adultos.",
+  "datos": [
+    {
+      "afirmacion": "En osos pardos salvajes el juego social incluye forcejeo y mordiscos de juego, sin vocalizaciones durante los combates de juego.",
+      "fuentes": [
+        "https://research.cumbria.ac.uk/en/publications/social-play-in-wild-brown-bears-of-varying-age-sex-class/",
+        "https://bear.org/?p=169"
+      ],
+      "verificado": true,
+      "nota": "Clapham y Kitchin 2016, Acta Ethologica (Univ. de Cumbria) y North American Bear Center, dominios distintos. Se elimina del texto la comparación con peleas reales ruidosas, que solo tenía una fuente abierta."
+    },
+    {
+      "afirmacion": "Se cree que el juego les sirve para practicar habilidades de combate de adultos, aunque no hay consenso entre los expertos sobre su función.",
+      "fuentes": [
+        "https://bear.org/?p=169",
+        "https://insight.cumbria.ac.uk/id/eprint/2586/1/Kitchin_SocialPlayInWild.pdf"
+      ],
+      "verificado": true,
+      "nota": "Formulado como hipótesis ('se cree'), no como hecho; bear.org confirma que no hay consenso."
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:88010", "desde": 4.0, "hasta": 12.0, "nota": "Dos osos pardos de pie forcejeando como en una lucha amistosa (esp 7)"}
+  ],
+  "titulo": "Dos Osos Pardos Que Pelean En Silencio: ¿Es Un Juego? 🐻",
+  "descripcion": "Cuando dos osos pardos juegan a pelear, forcejean y se muerden de mentira, y lo hacen sin emitir sonidos. Se cree que este juego les sirve para practicar habilidades de combate que usarán de adultos, aunque los expertos no tienen consenso sobre su función. En pocas palabras: el juego del oso es una pelea en silencio. #osopardo #osos #animales #curiosidades #fauna #naturaleza #shorts",
+  "etiquetas": ["oso pardo", "osos", "animales", "curiosidades", "juego"]
+}
