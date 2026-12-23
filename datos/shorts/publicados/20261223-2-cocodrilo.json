@@ -32,11 +32,40 @@
     }
   ],
   "planos": [
-    {"clave": "pexels:6423036", "desde": 0.0, "hasta": 4.5, "nota": "Primer plano de la cabeza abriendo la boca (esp 6)"},
-    {"clave": "pexels:39018582", "desde": 0.0, "hasta": 5.0, "nota": "Cocodrilo con la boca abierta, quieto"},
-    {"clave": "pexels:6423036", "desde": 4.5, "hasta": 8.0, "nota": "Mandíbulas de nuevo, cierre del bucle"}
+    {
+      "clave": "pexels:6423036",
+      "desde": 0.0,
+      "hasta": 4.5,
+      "nota": "Primer plano de la cabeza abriendo la boca (esp 6)"
+    },
+    {
+      "clave": "pexels:39018582",
+      "desde": 0.0,
+      "hasta": 5.0,
+      "nota": "Cocodrilo con la boca abierta, quieto"
+    },
+    {
+      "clave": "pexels:6423036",
+      "desde": 4.5,
+      "hasta": 8.0,
+      "nota": "Mandíbulas de nuevo, cierre del bucle"
+    }
   ],
   "titulo": "¿Abre un cocodrilo la boca para refrescarse? 🐊",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: sí, en parte. Los cocodrilos no pueden sudar y, al abrir la boca, la humedad de su interior se evapora y libera calor, algo parecido a lo que hace un perro al jadear. Aun así, no es la única explicación: la postura también podría tener otras funciones. #cocodrilo #reptiles #animales #curiosidades #fauna #shorts",
-  "etiquetas": ["cocodrilo", "reptiles", "animales", "curiosidades", "verdad o mentira"]
+  "etiquetas": [
+    "cocodrilo",
+    "reptiles",
+    "animales",
+    "curiosidades",
+    "verdad o mentira"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=iPZymlNJfHE",
+    "fecha": "2026-12-24T12:00Z",
+    "subido": "2026-12-23T09:14Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
