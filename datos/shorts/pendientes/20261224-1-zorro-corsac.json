@@ -1,0 +1,32 @@
+{
+  "id": "20261224-1-zorro-corsac",
+  "formato": "momento",
+  "animal": "zorro corsac",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que el zorro corsac suele **dormir** en madrigueras que cavó otro animal? En Mongolia, más de la mitad de las veces descansaba en una **madriguera de marmota**, refugio frente a lobos y otros zorros.",
+  "datos": [
+    {
+      "afirmacion": "El zorro corsac suele ocupar madrigueras excavadas por otros animales, como las marmotas; las que cava él son simples y poco profundas.",
+      "fuentes": [
+        "https://animaldiversity.org/accounts/Vulpes_corsac",
+        "https://www.cambridge.org/core/product/B77AEF88A592073A1CD30260E2C96360/core-reader"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "En un estudio en Mongolia, los corsacs descansaron en madrigueras de marmota siberiana en el 53 % de las observaciones, y esas madrigueras les dan refugio frente a depredadores como lobos y zorros rojos.",
+      "fuentes": [
+        "https://www.cambridge.org/core/product/B77AEF88A592073A1CD30260E2C96360/core-reader",
+        "https://core-prod.cambridgecore.org/core/services/aop-cambridge-core/content/view/B77AEF88A592073A1CD30260E2C96360/S0030605309001100a.pdf/endangered_siberian_marmot_marmota_sibirica_as_a_keystone_species_observations_and_implications_of_burrow_use_by_corsac_foxes_vulpes_corsac_in_mongolia.pdf"
+      ],
+      "verificado": true,
+      "nota": "Las dos URLs son la misma publicación (Oryx); la segunda fuente independiente es Animal Diversity Web para el uso de madrigueras ajenas."
+    }
+  ],
+  "planos": [
+    {"clave": "vecteezy:35792371", "desde": 0.5, "hasta": 6.5, "nota": "El zorro camina con una presa y se mete en la madriguera"}
+  ],
+  "titulo": "El Zorro Corsac Que Se Mete En Una Madriguera Ajena 🦊",
+  "descripcion": "El zorro corsac suele ocupar madrigueras que cavaron otros animales, sobre todo marmotas. En un estudio en Mongolia, más de la mitad de las veces que se le vio descansar estaba en una madriguera de marmota, un refugio frente a lobos y otros zorros. En pocas palabras: el corsac prefiere casa ajena. #zorrocorsac #zorro #animales #fauna #madriguera #mongolia #curiosidades",
+  "etiquetas": ["zorro corsac", "zorro", "madriguera", "marmota", "animales", "curiosidades"]
+}
