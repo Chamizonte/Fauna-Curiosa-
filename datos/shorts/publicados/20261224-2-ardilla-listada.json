@@ -33,12 +33,47 @@
     }
   ],
   "planos": [
-    {"clave": "pexels:25860802", "desde": 0.0, "hasta": 6.0, "nota": "Ardilla comiendo con las mejillas llenas"},
-    {"clave": "pexels:25860802", "desde": 20.0, "hasta": 25.0, "nota": "Otro tramo del mismo clip"},
-    {"clave": "pexels:25860802", "desde": 50.0, "hasta": 55.0, "nota": "Otro tramo del mismo clip"},
-    {"clave": "pexels:25860663", "desde": 0.0, "hasta": 5.0, "nota": "Ardilla listada de pie sobre una roca"}
+    {
+      "clave": "pexels:25860802",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "nota": "Ardilla comiendo con las mejillas llenas"
+    },
+    {
+      "clave": "pexels:25860802",
+      "desde": 20.0,
+      "hasta": 25.0,
+      "nota": "Otro tramo del mismo clip"
+    },
+    {
+      "clave": "pexels:25860802",
+      "desde": 50.0,
+      "hasta": 55.0,
+      "nota": "Otro tramo del mismo clip"
+    },
+    {
+      "clave": "pexels:25860663",
+      "desde": 0.0,
+      "hasta": 5.0,
+      "nota": "Ardilla listada de pie sobre una roca"
+    }
   ],
   "titulo": "¿Duerme una ardilla listada todo el invierno sin comer?",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: mito a medias. La ardilla listada norteamericana llena su madriguera con una despensa de hasta medio celemín de frutos secos y entra en letargo hacia noviembre, pero despierta cada dos o tres semanas para comer de sus reservas. #ardillalistada #chipmunk #animales #invierno #curiosidades",
-  "etiquetas": ["ardilla listada", "chipmunk", "invierno", "letargo", "animales", "curiosidades"]
+  "etiquetas": [
+    "ardilla listada",
+    "chipmunk",
+    "invierno",
+    "letargo",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=9aSKo9Iwweo",
+    "fecha": "2026-12-25T12:00Z",
+    "subido": "2026-12-24T09:25Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
