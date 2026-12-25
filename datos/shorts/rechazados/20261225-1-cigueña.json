@@ -1,0 +1,17 @@
+{
+  "id": "20261225-1-cigueña",
+  "formato": "momento",
+  "animal": "cigüeña blanca",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que la cigüeña blanca casi no tiene **voz**? Conserva la siringe, pero ha perdido los músculos que la controlan, así que solo emite siseos y roncos. Para comunicarse en el nido usa el **crotoreo**: entrechoca las dos mitades del pico.",
+  "datos": [
+    {"afirmacion": "La cigüeña blanca conserva la siringe pero ha perdido los músculos que la controlan; su voz se limita a un siseo y un ronquido.", "fuentes": ["https://www.countryfile.com/msn-feed/white-storks-are-almost-voiceless", "https://en.wikipedia.org/wiki/Stork"], "verificado": true, "nota": "Las cigüeñas tienen siringe 'variablemente degenerada' (Wikipedia, como pista); Countryfile cita a la responsable de cigüeñas de Knepp. Redactado con prudencia: 'casi no tiene voz'."},
+    {"afirmacion": "El crotoreo (entrechocar el pico) es un modo de comunicación importante en el nido y sirve para defender territorio, saludar a la pareja y amenazar.", "fuentes": ["https://www.countryfile.com/msn-feed/white-storks-are-almost-voiceless", "https://en.wikipedia.org/wiki/Stork"], "verificado": true}
+  ],
+  "planos": [
+    {"clave": "pixabay:356653", "desde": 2.0, "hasta": 11.0, "nota": "Pareja de cigüeñas con polluelos en el nido; el texto habla del nido sin señalar acciones"}
+  ],
+  "titulo": "Cigüeña Blanca: El Ave Casi Sin Voz Que Habla Con El Pico",
+  "descripcion": "La cigüeña blanca conserva la siringe, pero ha perdido los músculos que la controlan. Por eso casi solo puede sisear y roncar, y se comunica entrechocando el pico (crotoreo), sobre todo en el nido. En pocas palabras: la cigüeña habla con el pico. #cigüeña #cigüeñablanca #aves #curiosidades #animales #naturaleza #fauna",
+  "etiquetas": ["cigüeña", "cigüeña blanca", "aves", "crotoreo", "curiosidades", "animales"]
+}
