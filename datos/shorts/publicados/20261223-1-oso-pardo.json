@@ -25,9 +25,28 @@
     }
   ],
   "planos": [
-    {"clave": "pixabay:88010", "desde": 4.0, "hasta": 12.0, "nota": "Dos osos pardos de pie forcejeando como en una lucha amistosa (esp 7)"}
+    {
+      "clave": "pixabay:88010",
+      "desde": 4.0,
+      "hasta": 12.0,
+      "nota": "Dos osos pardos de pie forcejeando como en una lucha amistosa (esp 7)"
+    }
   ],
   "titulo": "Dos Osos Pardos Que Pelean En Silencio: ¿Es Un Juego? 🐻",
   "descripcion": "Cuando dos osos pardos juegan a pelear, forcejean y se muerden de mentira, y lo hacen sin emitir sonidos. Se cree que este juego les sirve para practicar habilidades de combate que usarán de adultos, aunque los expertos no tienen consenso sobre su función. En pocas palabras: el juego del oso es una pelea en silencio. #osopardo #osos #animales #curiosidades #fauna #naturaleza #shorts",
-  "etiquetas": ["oso pardo", "osos", "animales", "curiosidades", "juego"]
+  "etiquetas": [
+    "oso pardo",
+    "osos",
+    "animales",
+    "curiosidades",
+    "juego"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=9lHDeLe9LIc",
+    "fecha": "2026-12-27T20:00Z",
+    "subido": "2026-12-26T16:24Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
 }
