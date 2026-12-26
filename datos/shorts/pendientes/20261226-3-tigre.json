@@ -1,0 +1,23 @@
+{
+  "id": "20261226-3-tigre",
+  "formato": "mito",
+  "animal": "tigre de bengala",
+  "gancho_pantalla": "Las rayas del tigre son solo pelo",
+  "guion": "Las rayas del tigre son solo pelo. Mira de cerca esa cara. Cada pelo nace de un folículo, y los folículos viven en la piel. Los científicos creen que el color de cada pelo depende de lo que hay justo debajo. Y cuando un veterinario tiene que afeitar a un tigre, lo que ve no es lo que esperas. ¿Las rayas del tigre son solo pelo? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "Los felinos grandes como el tigre tienen en la piel un patrón que refleja el del pelaje; los folículos de colores, incrustados en la piel, serían la causa.",
+      "fuentes": ["https://www.nationalgeographic.com/news/2017/03/animals-skin-colors-zebras-big-cats/", "https://theconversation.com/why-do-tigers-have-stripes-145223"],
+      "verificado": true,
+      "nota": "NatGeo (2017, Barsh y van der Merwe): patrón de la piel 'refleja' el del pelo; explicación por folículos. The Conversation (Cushing, 2020): al afeitar a un tigre se ve la piel rayada igual que el pelo. Redactado con prudencia ('los científicos creen')."
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:39005170", "desde": 5.0, "hasta": 7.5, "nota": "primer plano intenso de la cara y las rayas"},
+    {"clave": "pexels:39005180", "desde": 0.0, "hasta": 5.0, "nota": "detalle del ojo y el patrón de rayas"},
+    {"clave": "pexels:39005168", "desde": 1.0, "hasta": 6.0, "nota": "cara del tigre mirando fijamente"}
+  ],
+  "titulo": "¿Las rayas de un tigre son solo pelo?",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: no solo. La piel de un tigre también está rayada: si se afeita a uno, el patrón se ve igual sobre la piel, como un tatuaje. Los expertos lo atribuyen a los folículos pigmentados incrustados en la piel. #tigre #tigredebengala #felinos #animales #curiosidades #fauna",
+  "etiquetas": ["tigre", "tigre de bengala", "rayas", "animales", "curiosidades"]
+}

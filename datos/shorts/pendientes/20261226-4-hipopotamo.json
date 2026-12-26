@@ -1,0 +1,23 @@
+{
+  "id": "20261226-4-hipopotamo",
+  "formato": "mito",
+  "animal": "hipopótamo",
+  "gancho_pantalla": "Los hipopótamos sudan sangre",
+  "guion": "Los hipopótamos sudan sangre. Eso se dice de ellos. Bajo el sol, su piel suelta un líquido rojizo. Al salir es transparente y en unos minutos se vuelve de color carmesí. Dos moléculas lo producen, y esas moléculas absorben la luz ultravioleta. ¿Sangre? ¿Sudor? Los hipopótamos sudan sangre, ¿verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "La secreción roja del hipopótamo es transparente al salir y se vuelve carmesí en minutos; la causan dos moléculas (ácido hiposudórico y norhiposudórico); no es sangre ni sudor propiamente dicho; absorbe luz ultravioleta (protector solar) y es antibiótica.",
+      "fuentes": ["https://www.sciencehistory.org/stories/magazine/sweating-blood/", "https://www.nature.com/articles/429363a"],
+      "verificado": true,
+      "nota": "Science History Institute abierta y confirmada. Nature (Saikawa et al., 2004, 429:363) confirmada por el resumen en búsqueda; la página no se pudo abrir (503). Wikipedia (Hipposudoric acid, nivel C) abierta y coincide: 'ni sangre ni sudor'. Revisar antes de publicar si se puede."
+    }
+  ],
+  "planos": [
+    {"clave": "vecteezy:1626367", "desde": 0.0, "hasta": 5.0, "nota": "hipopótamo adulto y cría en el agua"},
+    {"clave": "vecteezy:1626367", "desde": 5.0, "hasta": 10.0, "nota": "el adulto abre las fauces mostrando los dientes"},
+    {"clave": "vecteezy:1626367", "desde": 10.0, "hasta": 15.0, "nota": "cierre con el hipopótamo en el agua"}
+  ],
+  "titulo": "¿Los hipopótamos sudan sangre de verdad?",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: ni sangre ni sudor exactamente. El líquido rojo de la piel del hipopótamo es una secreción con dos pigmentos (ácido hiposudórico y norhiposudórico) que es incolora al salir y se vuelve rojiza al aire; absorbe luz ultravioleta y tiene efecto antibiótico. #hipopotamo #animales #curiosidades #fauna #africa #mitos",
+  "etiquetas": ["hipopótamo", "sudor de sangre", "animales", "curiosidades", "mito"]
+}

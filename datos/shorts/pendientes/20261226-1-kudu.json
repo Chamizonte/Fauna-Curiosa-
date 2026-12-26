@@ -1,0 +1,26 @@
+{
+  "id": "20261226-1-kudu",
+  "formato": "momento",
+  "animal": "gran kudú",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que el kudú puede saltar **más de dos metros** de altura? Con esos cuernos en **espiral** y su cuerpo enorme, es uno de los mejores saltadores entre los antílopes.",
+  "datos": [
+    {
+      "afirmacion": "El kudú mayor puede saltar obstáculos de más de ocho pies (unos 2,4 m) de altura.",
+      "fuentes": ["https://www.columbuszoo.org/animals/greater-kudu", "https://milwaukeezoo.org/visit/meet-our-animals/greater-kudu/"],
+      "verificado": true,
+      "nota": "Columbus Zoo: más de 8 pies; Milwaukee Zoo: saltos registrados de más de 8,25 pies. En el texto se dice 'más de dos metros'. 'Uno de los mejores saltadores entre los antílopes' es valoración prudente."
+    },
+    {
+      "afirmacion": "Los machos tienen cuernos permanentes con giros en espiral.",
+      "fuentes": ["https://www.columbuszoo.org/animals/greater-kudu", "https://animals.sandiegozoo.org/node/213"],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {"clave": "pexels:37425425", "desde": 2.0, "hasta": 10.0, "nota": "primer plano del kudú macho con sus cuernos espirales junto a la piscina"}
+  ],
+  "titulo": "El Kudú Que Salta Más De Dos Metros 🦌",
+  "descripcion": "El kudú mayor es un antílope africano de cuernos en espiral que puede saltar obstáculos de más de dos metros de altura, según zoos acreditados como el de Columbus y el de Milwaukee. En pocas palabras: cuernos enormes y un salto de campeón. #kudu #antilope #animales #fauna #curiosidades #naturaleza #safari",
+  "etiquetas": ["kudú", "antílope", "animales", "curiosidades", "fauna africana"]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "20261226-2-pavo-real",
+  "formato": "momento",
+  "animal": "pavo real",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que el pavo real **pierde su gran abanico** una vez al año? Esas plumas con ojos miden más de un metro, se le caen tras la época de cría y le **vuelven a crecer** en pocos meses.",
+  "datos": [
+    {
+      "afirmacion": "Las plumas largas del macho (el 'tren') miden entre 1,2 y 1,6 m y se mudan una vez al año; las nuevas crecen en unos meses.",
+      "fuentes": ["https://animals.sandiegozoo.org/node/197", "https://animaldiversity.org/accounts/Pavo_cristatus/"],
+      "verificado": true,
+      "nota": "San Diego Zoo: 140-160 cm, se pierden una vez al año y crecen en pocos meses. ADW: ~1,2 m, se descartan en enero y rebrotan antes de la época de cría. Se dice 'más de un metro' y 'tras la época de cría' sin precisar meses."
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:112877", "desde": 2.0, "hasta": 10.0, "nota": "pavo real macho con el abanico desplegado y los ocelos visibles"}
+  ],
+  "titulo": "El Pavo Real Que Pierde Su Abanico Cada Año 🦚",
+  "descripcion": "El pavo real macho muda cada año las largas plumas de su abanico, de más de un metro, y le vuelven a crecer en pocos meses antes de la siguiente época de cortejo. En pocas palabras: su espectáculo se renueva cada temporada. #pavoreal #aves #animales #fauna #curiosidades #naturaleza",
+  "etiquetas": ["pavo real", "aves", "animales", "curiosidades", "plumas"]
+}
