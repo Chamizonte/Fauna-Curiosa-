@@ -24,9 +24,29 @@
     }
   ],
   "planos": [
-    {"clave": "vecteezy:35792371", "desde": 0.5, "hasta": 6.5, "nota": "El zorro camina con una presa y se mete en la madriguera"}
+    {
+      "clave": "vecteezy:35792371",
+      "desde": 0.5,
+      "hasta": 6.5,
+      "nota": "El zorro camina con una presa y se mete en la madriguera"
+    }
   ],
   "titulo": "El Zorro Corsac Que Se Mete En Una Madriguera Ajena 🦊",
   "descripcion": "El zorro corsac suele ocupar madrigueras que cavaron otros animales, sobre todo marmotas. En un estudio en Mongolia, más de la mitad de las veces que se le vio descansar estaba en una madriguera de marmota, un refugio frente a lobos y otros zorros. En pocas palabras: el corsac prefiere casa ajena. #zorrocorsac #zorro #animales #fauna #madriguera #mongolia #curiosidades",
-  "etiquetas": ["zorro corsac", "zorro", "madriguera", "marmota", "animales", "curiosidades"]
+  "etiquetas": [
+    "zorro corsac",
+    "zorro",
+    "madriguera",
+    "marmota",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=XHiQXQpFFpQ",
+    "fecha": "2026-12-28T12:00Z",
+    "subido": "2026-12-27T09:15Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
 }
