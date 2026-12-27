@@ -1,0 +1,34 @@
+{
+  "id": "20261227-2-suricata",
+  "formato": "mito",
+  "animal": "suricata",
+  "gancho_pantalla": "Las suricatas vigilan por generosidad",
+  "guion": "Las suricatas vigilan por pura generosidad. Una vigilante se sube a un punto alto o se alza sobre las patas traseras para buscar depredadores. Si ve uno, avisa al grupo con llamadas de alarma. Y cuando las crías empiezan a salir con el grupo, la vigilancia se dispara. Los científicos recuerdan que tampoco miran solo por los demás, también por su propia seguridad. ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "Las suricatas ayudantes se suben a un punto alto o se ponen de pie sobre las patas traseras para vigilar depredadores y dan llamadas de alarma si ven uno.",
+      "fuentes": ["https://www.cam.ac.uk/research/news/research-suggests-meerkat-predator-scanning-behaviour-is-altruistic", "https://sciencedaily.com/releases/2013/02/130204220845.htm"],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Su vigilancia aumentó de golpe cuando las crías de la hembra dominante empezaron a unirse a las salidas de forrajeo (estudio de Cambridge, Animal Behaviour, 2013).",
+      "fuentes": ["https://www.cam.ac.uk/research/news/research-suggests-meerkat-predator-scanning-behaviour-is-altruistic", "https://sciencedaily.com/releases/2013/02/130204220845.htm"],
+      "verificado": true,
+      "nota": "Dos divulgaciones del mismo estudio; revisar si se quiere reforzar con el artículo original."
+    },
+    {
+      "afirmacion": "Según los investigadores, los individuos no vigilan solo por su propia seguridad: proteger al grupo también es un motivo.",
+      "fuentes": ["https://www.cam.ac.uk/research/news/research-suggests-meerkat-predator-scanning-behaviour-is-altruistic", "https://sciencedaily.com/releases/2013/02/130204220845.htm"],
+      "verificado": true,
+      "nota": "Cita: «individuals are not just on the look-out for their own safety». Un estudio de 1999 (Clutton-Brock et al., Science) defendía que vigilar es sobre todo egoísta; la respuesta de la descripción lo matiza."
+    }
+  ],
+  "planos": [
+    {"clave": "pixabay:123476", "desde": 0.0, "hasta": 8.0, "nota": "Dos suricatas en alerta mirando en distintas direcciones (esp 6)"},
+    {"clave": "pixabay:120511", "desde": 4.0, "hasta": 11.0, "nota": "Adultas agrupadas protegiendo a una cría que asoma la cabeza; encaja con lo de las crías"},
+    {"clave": "pixabay:123476", "desde": 8.0, "hasta": 16.0, "nota": "Vigilancia sincronizada, para el cierre"}
+  ],
+  "titulo": "¿Vigilan las suricatas por generosidad o por su propio bien?",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: ni una cosa ni la otra del todo. Un estudio de Cambridge (2013) vio que las suricatas ayudantes vigilan más cuando las crías empiezan a salir con el grupo, lo que apunta a que protegen también a los demás; pero los investigadores subrayan que no vigilan solo por su propia seguridad, es decir, ambos motivos cuentan. Un trabajo anterior (1999) defendía que era sobre todo una conducta egoísta. #suricata #suricatas #animales #fauna #curiosidades",
+  "etiquetas": ["suricata", "animales", "curiosidades", "fauna", "verdad o mentira"]
+}
