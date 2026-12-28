@@ -753,7 +753,8 @@
         "tipo": "titular",
         "texto": "Palos sobre el hocico",
         "subtitulo": "Cocodrilos mugger en la India"
-      }
+      },
+      "sin_material": true
     },
     {
       "narracion": "Eran cocodrilos mugger, y lo hacían justo en la época de cría de las aves acuáticas, cuando las aves buscan ramas para construir sus nidos. Las ramas, de pronto, estaban donde menos esperaban.",
@@ -768,7 +769,8 @@
         "tipo": "titular",
         "texto": "La época de los nidos",
         "subtitulo": "Las aves buscan ramas"
-      }
+      },
+      "sin_material": true
     },
     {
       "narracion": "La idea es esta: el cocodrilo se queda casi sumergido con ramas sobre el hocico, las aves se acercan a por material para el nido, y de pronto están demasiado cerca.",
@@ -798,7 +800,21 @@
         "tipo": "titular",
         "texto": "Un cebo natural",
         "subtitulo": "Una interpretación a partir de lo observado"
-      }
+      },
+      "planos": [
+        {
+          "clave": "pexels:39474956",
+          "url": "https://videos.pexels.com/video-files/39474956/16814172_1920_1080_25fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Magda Ehlers en Pexels (https://www.pexels.com/video/duck-standing-on-crocodile-near-waterfall-39474956/)",
+          "desde": 0.0,
+          "hasta": 23.96,
+          "duracion_clip": 23.0,
+          "posicion_x": 0.6,
+          "descripcion": "Una oca del Nilo está de pie sobre una roca junto a un cocodrilo que descansa en el agua cerca de una pequeña cascada.",
+          "encaja": 10
+        }
+      ]
     },
     {
       "narracion": "El hallazgo se publicó en 2013. Tras verlo en la India en 2007, Dinets y su equipo hicieron un año entero de observaciones sistemáticas en cuatro sitios de Luisiana, en Estados Unidos.",
@@ -838,7 +854,21 @@
         "tipo": "titular",
         "texto": "De marzo a mayo",
         "subtitulo": "Aligátores con palos en Luisiana"
-      }
+      },
+      "planos": [
+        {
+          "clave": "pexels:32747323",
+          "url": "https://videos.pexels.com/video-files/32747323/13960770_1920_1080_60fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Alvin David en Pexels (https://www.pexels.com/video/close-up-of-alligator-in-natural-habitat-32747323/)",
+          "desde": 0.25,
+          "hasta": 7.51,
+          "duracion_clip": 7.0,
+          "posicion_x": 0.5,
+          "descripcion": "Un aligátor americano reposa parcialmente sobre el agua y rocas, mostrando su cabeza y parte del cuerpo.",
+          "encaja": 7
+        }
+      ]
     },
     {
       "narracion": "Lo que sabemos hasta ahora: se ha visto en cocodrilos mugger en la India y en aligátores en Luisiana, solo en época de nidos, y los científicos lo interpretan como un cebo.",
@@ -869,7 +899,21 @@
         "tipo": "titular",
         "texto": "Primero, espera",
         "subtitulo": "Quieto, camuflado y sumergido"
-      }
+      },
+      "planos": [
+        {
+          "clave": "pexels:20443910",
+          "url": "https://videos.pexels.com/video-files/20443910/20443910-hd_1920_1080_25fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Floating Rabbit en Pexels (https://www.pexels.com/video/basking-crocodile-20443910/)",
+          "desde": 0.0,
+          "hasta": 13.8,
+          "duracion_clip": 13.0,
+          "posicion_x": 0.5,
+          "descripcion": "Un cocodrilo inmóvil descansando en la orilla arenosa de un río.",
+          "encaja": 7
+        }
+      ]
     },
     {
       "narracion": "Después, siente. Su piel, más sensible que la yema de tus dedos, le avisa de las ondas y las vibraciones de cualquier animal que se acerca al agua.",
@@ -884,7 +928,21 @@
         "tipo": "titular",
         "texto": "Después, siente",
         "subtitulo": "La piel como radar"
-      }
+      },
+      "planos": [
+        {
+          "clave": "pexels:7722932",
+          "url": "https://videos.pexels.com/video-files/7722932/7722932-hd_1920_1080_25fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Mikhail Nilov en Pexels (https://www.pexels.com/video/a-alligator-in-the-water-7722932/)",
+          "desde": 0.0,
+          "hasta": 17.0,
+          "duracion_clip": 17.0,
+          "posicion_x": 0.6,
+          "descripcion": "La cabeza de un cocodrilo se asoma parcialmente sumergida cerca de una estructura rocosa.",
+          "encaja": 7
+        }
+      ]
     },
     {
       "narracion": "Y por último, ataca: sale del agua, muerde con la fuerza más alta registrada en un animal y gira para desgarrar. Esos son los tres tiempos de su caza.",
@@ -914,7 +972,21 @@
         "tipo": "titular",
         "texto": "Un cazador que no necesita correr",
         "subtitulo": "Paciencia y sorpresa"
-      }
+      },
+      "planos": [
+        {
+          "clave": "pexels:6423036",
+          "url": "https://videos.pexels.com/video-files/6423036/6423036-hd_1920_1080_25fps.mp4",
+          "tipo": "video",
+          "atribucion": "Vídeo de Mohan Mx en Pexels (https://www.pexels.com/video/close-up-video-of-a-crocodile-6423036/)",
+          "desde": 0.0,
+          "hasta": 7.94,
+          "duracion_clip": 8.0,
+          "posicion_x": 0.5,
+          "descripcion": "Primer plano de la cabeza de un cocodrilo abriendo y cerrando las mandíbulas.",
+          "encaja": 10
+        }
+      ]
     },
     {
       "narracion": "Si te ha sorprendido cómo caza el cocodrilo, en el canal tienes más historias sobre cómo cazan, se defienden y sobreviven otros animales. Suscríbete y nos vemos en el siguiente vídeo.",
@@ -929,7 +1001,8 @@
         "tipo": "titular",
         "texto": "Suscríbete a Curiosa Fauna",
         "subtitulo": "Más historias de animales"
-      }
+      },
+      "sin_material": true
     }
   ],
   "datos": [
