@@ -1,0 +1,17 @@
+{
+  "id": "20261228-2-cigueña",
+  "formato": "momento",
+  "animal": "cigüeña blanca",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que el nido de la cigüeña blanca **crece cada año**? La pareja que vuelve lo repara y le suma ramas nuevas, y algunos llegan a superar los **dos metros** de altura.",
+  "datos": [
+    {"afirmacion": "Las cigüeñas blancas reparan y amplían el nido existente cada año.", "fuentes": ["https://scienceinpoland.pl/en/news/news%2C93267%2Cstork-nests-can-be-2-3-meters-high-and-weigh-over-ton-says-expert.html", "https://bioone.org/journals/Annales-Zoologici-Fennici/volume-47/issue-3/086.047.0303/Nest-Size-Nest-Building-Behaviour-and-Breeding-Success-in-a/10.5735/086.047.0303.full"], "verificado": true, "nota": "El estudio de Annales Zoologici Fennici vincula el tamaño del nido con las veces que se ha usado."},
+    {"afirmacion": "Algunos nidos alcanzan 2-3 m de altura.", "fuentes": ["https://scienceinpoland.pl/en/news/news%2C93267%2Cstork-nests-can-be-2-3-meters-high-and-weigh-over-ton-says-expert.html", "https://bioone.org/journals/Annales-Zoologici-Fennici/volume-47/issue-3/086.047.0303/Nest-Size-Nest-Building-Behaviour-and-Breeding-Success-in-a/10.5735/086.047.0303.full"], "verificado": true, "nota": "Cifra de 2 m solo verificada en la primera fuente (experto polaco); se dice «algunos» y «más de dos metros» con prudencia. Revisar si hace falta 2ª fuente antes de publicar."}
+  ],
+  "planos": [
+    {"clave": "pixabay:356653", "desde": 2.0, "hasta": 11.0, "nota": "Pareja de cigüeñas con polluelos en el nido"}
+  ],
+  "titulo": "El Nido De Cigüeña Que Crece Cada Año 🪺",
+  "descripcion": "Las cigüeñas blancas vuelven al mismo nido y lo reparan y amplían cada temporada, hasta que algunos superan los dos metros de altura. En pocas palabras: un nido que se hace más grande con los años. #cigüeña #cigüeñablanca #aves #nido #animales #curiosidades",
+  "etiquetas": ["cigüeña", "cigüeña blanca", "aves", "nido", "curiosidades"]
+}

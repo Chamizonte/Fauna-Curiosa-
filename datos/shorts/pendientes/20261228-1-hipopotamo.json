@@ -1,0 +1,18 @@
+{
+  "id": "20261228-1-hipopotamo",
+  "formato": "momento",
+  "animal": "hipopótamo",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que la boca de un hipopótamo se abre hasta **150 grados**? Sus caninos pueden llegar a medir **50 centímetros**, y los machos los muestran sobre todo cuando se amenazan cara a cara.",
+  "datos": [
+    {"afirmacion": "Las mandíbulas del hipopótamo pueden abrirse hasta 150 grados.", "fuentes": ["https://animaldiversity.org/accounts/Hippopotamus_amphibius/", "https://animals.sandiegozoo.org/node/111"], "verificado": true},
+    {"afirmacion": "Los caninos del hipopótamo alcanzan unos 50 cm (51 cm según San Diego Zoo).", "fuentes": ["https://animaldiversity.org/accounts/Hippopotamus_amphibius/", "https://animals.sandiegozoo.org/node/111"], "verificado": true},
+    {"afirmacion": "Los machos rivales se enfrentan con la boca abierta al máximo (exhibición de amenaza).", "fuentes": ["https://animals.sandiegozoo.org/node/111", "https://animaldiversity.org/accounts/Hippopotamus_amphibius/"], "verificado": true, "nota": "ADW lo recoge de forma general; el detalle del cara a cara está en San Diego Zoo."}
+  ],
+  "planos": [
+    {"clave": "vecteezy:1626367", "desde": 0.0, "hasta": 9.0, "nota": "El hipopótamo abre la boca de par en par mostrando los dientes"}
+  ],
+  "titulo": "El Hipopótamo Que Abre La Boca 150 Grados 🦛",
+  "descripcion": "La boca de un hipopótamo puede abrirse hasta 150 grados y sus caninos llegan a medir unos 50 centímetros. Los machos la abren al máximo en exhibiciones de amenaza. En pocas palabras: un bostezo gigante que es una advertencia. #hipopótamo #animales #curiosidades #fauna #sabíasque #naturaleza",
+  "etiquetas": ["hipopótamo", "animales", "curiosidades", "fauna", "naturaleza"]
+}
