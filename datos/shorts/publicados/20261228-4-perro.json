@@ -1,0 +1,63 @@
+{
+  "id": "20261228-4-perro",
+  "formato": "mito",
+  "animal": "perro",
+  "gancho_pantalla": "Un año de perro son siete nuestros",
+  "guion": "Un año de perro equivale a siete años humanos. Lo hemos oído toda la vida. Los veterinarios llevan años discutiendo esa cuenta. Unos científicos midieron la edad del ADN de más de cien labradores, y vieron que el reloj biológico del perro no avanza igual durante toda su vida. ¿Un año de perro son siete nuestros? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "Los veterinarios rechazan la regla de 1 año humano = 7 años de perro; el envejecimiento del perro no sigue una proporción fija.",
+      "fuentes": [
+        "https://www.genome.gov/news/news-release/nhgri-researchers-reframe-dog-to-human-aging-comparisons",
+        "https://today.ucsd.edu/story/how-old-is-your-dog-in-human-years-scientists-develop-better-method-than-multiply-by-7"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Un estudio de 2020 (Cell Systems, UC San Diego) usó la metilación del ADN en labradores como reloj de edad.",
+      "fuentes": [
+        "https://today.ucsd.edu/story/how-old-is-your-dog-in-human-years-scientists-develop-better-method-than-multiply-by-7",
+        "https://www.genome.gov/news/news-release/nhgri-researchers-reframe-dog-to-human-aging-comparisons"
+      ],
+      "verificado": true,
+      "nota": "Nº de perros ligeramente distinto según fuente (104/105): se dice «más de cien». Respuesta: es falso; un perro de un año equivale aprox. a una persona de 30; fórmula 16·ln(edad)+31, basada sobre todo en labradores."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pexels:13933369",
+      "desde": 0.0,
+      "hasta": 8.0,
+      "nota": "Chihuahua sentado limpiándose las patas"
+    },
+    {
+      "clave": "pexels:13933369",
+      "desde": 10.0,
+      "hasta": 18.0,
+      "nota": "Mismo clip, otro tramo"
+    },
+    {
+      "clave": "pexels:13933369",
+      "desde": 20.0,
+      "hasta": 28.0,
+      "nota": "Cierre"
+    }
+  ],
+  "titulo": "¿Un Año De Perro Son Siete Años Humanos? 🐶",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: No. Un estudio de 2020 con ADN de labradores mostró que los perros envejecen más rápido al principio: un perro de un año se parece a una persona de unos 30. La regla de multiplicar por siete no se sostiene, y la fórmula propuesta (16·ln(edad)+31) se basa sobre todo en una raza. #perro #animales #curiosidades #verdadomentira",
+  "etiquetas": [
+    "perro",
+    "animales",
+    "curiosidades",
+    "mito",
+    "edad"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=LYKwD9_z8Qs",
+    "fecha": "2026-12-30T12:00Z",
+    "subido": "2026-12-29T10:24Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
+}
