@@ -7,15 +7,37 @@
   "datos": [
     {
       "afirmacion": "Los cocodrilos pueden impulsarse fuera del agua gracias a su cola, muy fuerte.",
-      "fuentes": ["https://time.com/4034475/crocodile-leap-water", "https://www.cbsnews.com/news/gravity-defying-crocodile-uses-tail-to-leap-out-of-water"],
+      "fuentes": [
+        "https://time.com/4034475/crocodile-leap-water",
+        "https://www.cbsnews.com/news/gravity-defying-crocodile-uses-tail-to-leap-out-of-water"
+      ],
       "verificado": true,
       "nota": "Time recoge la cita del fotógrafo de National Geographic Trevor Frost («incredibly strong tails»). CBS atribuye al gobierno del Territorio del Norte (Australia) que la cola es músculo sólido y fuente principal de potencia (no abierta con WebFetch, solo vista en la búsqueda). Sin cifras de altura por prudencia."
     }
   ],
   "planos": [
-    {"clave": "pexels:35076399", "desde": 0.0, "hasta": 9.0, "nota": "Frenesí de cocodrilos; varios emergen en vertical con la boca abierta (esp 8)"}
+    {
+      "clave": "pexels:35076399",
+      "desde": 0.0,
+      "hasta": 9.0,
+      "nota": "Frenesí de cocodrilos; varios emergen en vertical con la boca abierta (esp 8)"
+    }
   ],
   "titulo": "Los Cocodrilos Que Saltan Fuera Del Agua 🐊",
   "descripcion": "Un cocodrilo puede impulsarse fuera del agua con la fuerza de su cola, que es músculo sólido, y así atrapar la comida. En pocas palabras: la cola es su trampolín. #cocodrilo #cocodrilos #animales #fauna #curiosidades #naturaleza #shorts",
-  "etiquetas": ["cocodrilo", "animales", "curiosidades", "fauna", "naturaleza"]
+  "etiquetas": [
+    "cocodrilo",
+    "animales",
+    "curiosidades",
+    "fauna",
+    "naturaleza"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=PwrQVAnD8OM",
+    "fecha": "2026-12-30T20:00Z",
+    "subido": "2026-12-29T18:04Z",
+    "programado": true,
+    "con_voz": false,
+    "privacidad": "public"
+  }
 }
