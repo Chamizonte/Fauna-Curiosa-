@@ -57,7 +57,11 @@
           "unidad": "newtons",
           "texto": "la mordida más fuerte registrada en un animal vivo"
         }
-      }
+      },
+      "t": [
+        0.0,
+        18.74
+      ]
     },
     {
       "narracion": "Porque para un cocodrilo lo difícil no es morder: es llegar hasta su presa sin que ella lo note. Y para eso ha perfeccionado algo mucho más sutil que la fuerza: la paciencia.",
@@ -86,6 +90,10 @@
           "descripcion": "Un cocodrilo grande se encuentra en la orilla de un río y luego se desplaza por el agua.",
           "encaja": 7
         }
+      ],
+      "t": [
+        18.74,
+        34.34
       ]
     },
     {
@@ -108,7 +116,11 @@
           "Cazadores con cebo"
         ]
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        34.34,
+        50.12
+      ]
     },
     {
       "narracion": "Esto es cómo cazan los cocodrilos: una mezcla de espera, sensores, una mordida récord y, a veces, trampas con palos. Empezamos por lo más importante: la emboscada.",
@@ -119,7 +131,11 @@
           "texto": "Cómo cazan los cocodrilos",
           "subtitulo": "Emboscada, sensores y una mordida récord"
         }
-      }
+      },
+      "t": [
+        50.12,
+        65.32
+      ]
     },
     {
       "narracion": "El cocodrilo marino es el mayor de todos los cocodrilos. Un macho adulto mide de media unos cinco metros, más que un coche pequeño. Un animal así podría perseguir a cualquiera, pero no lo hace.",
@@ -131,7 +147,11 @@
           "unidad": "metros",
           "texto": "mide de media un cocodrilo marino macho adulto"
         }
-      }
+      },
+      "t": [
+        65.32,
+        78.72
+      ]
     },
     {
       "narracion": "Su táctica favorita es mucho más sencilla: se queda quieto en el agua, cerca de la orilla, casi invisible, y espera a que un animal se acerque a beber.",
@@ -147,7 +167,11 @@
         "texto": "No persigue. Espera.",
         "subtitulo": "Quieto, camuflado y sumergido"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        78.72,
+        90.38
+      ]
     },
     {
       "narracion": "Puede permanecer inmóvil en el agua durante mucho rato. Con el camuflaje de su piel, parece un tronco más a la deriva. Y mientras tanto, la presa sigue a lo suyo.",
@@ -176,6 +200,10 @@
           "descripcion": "Un cocodrilo permanece inmóvil y parcialmente camuflado en aguas turbias mientras un pez nada cerca.",
           "encaja": 10
         }
+      ],
+      "t": [
+        90.38,
+        103.89
       ]
     },
     {
@@ -192,7 +220,11 @@
             "Atrapar a la presa con las mandíbulas"
           ]
         }
-      }
+      },
+      "t": [
+        103.89,
+        117.93
+      ]
     },
     {
       "narracion": "Cuando el animal llega a la orilla, el cocodrilo estalla desde el agua con un latigazo de cola. En un instante, lo que parecía un tronco se convierte en un depredador.",
@@ -221,6 +253,10 @@
           "descripcion": "Un grupo de cocodrilos se apiña y emerge parcialmente del agua compitiendo por comida.",
           "encaja": 8
         }
+      ],
+      "t": [
+        117.93,
+        131.81
       ]
     },
     {
@@ -236,7 +272,11 @@
             "Sorpresa"
           ]
         }
-      }
+      },
+      "t": [
+        131.81,
+        149.17
+      ]
     },
     {
       "narracion": "¿Y cómo sabe cuándo atacar, si la presa está en la orilla y él casi todo dentro del agua? La respuesta no está en los ojos ni en los oídos: está en su propia piel.",
@@ -252,7 +292,11 @@
         "texto": "La respuesta está en su piel",
         "subtitulo": "¿Cómo sabe cuándo atacar?"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        149.17,
+        164.88
+      ]
     },
     {
       "narracion": "Su piel no es solo una armadura. Es un sensor, más sensible a la presión y a las vibraciones que la yema de tus dedos. Ahora vas a ver cómo funciona.",
@@ -263,7 +307,11 @@
           "texto": "Su piel es un sensor",
           "subtitulo": "Más sensible que la yema de tus dedos"
         }
-      }
+      },
+      "t": [
+        164.88,
+        178.01
+      ]
     },
     {
       "narracion": "Si miras de cerca la cara de un cocodrilo, verás unas pequeñas cúpulas oscuras repartidas por la piel. Parecen simples manchas, pero cada una guarda un racimo de receptores del tacto.",
@@ -292,6 +340,10 @@
           "descripcion": "Primer plano detallado de la cabeza y la piel escamosa de un cocodrilo descansando.",
           "encaja": 10
         }
+      ],
+      "t": [
+        178.01,
+        192.32
       ]
     },
     {
@@ -308,7 +360,11 @@
             "Más sensibles que un dedo humano"
           ]
         }
-      }
+      },
+      "t": [
+        192.32,
+        206.67
+      ]
     },
     {
       "narracion": "En los aligátores, los más sensibles de todos están en la boca, junto a los dientes. Es como si cada diente tuviera su propio dedo, atento a lo que toca.",
@@ -324,7 +380,11 @@
         "texto": "Dientes con sentido del tacto",
         "subtitulo": "Sensores junto a los dientes"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        206.67,
+        221.04
+      ]
     },
     {
       "narracion": "Se cree que, cuando algo toca la superficie del agua, las ondas llegan hasta esos sensores y el cocodrilo gira la cabeza hacia su origen. Es una hipótesis, pero hay pruebas a favor.",
@@ -339,7 +399,11 @@
             "El cocodrilo gira la cabeza hacia el origen"
           ]
         }
-      }
+      },
+      "t": [
+        221.04,
+        234.95
+      ]
     },
     {
       "narracion": "En pruebas con luz infrarroja y ruido blanco, cocodrilos y aligátores se orientaron hacia las perturbaciones del agua y barrieron con la cabeza hasta localizar de dónde venían.",
@@ -368,6 +432,10 @@
           "descripcion": "Superficie de agua con pequeñas ondas y vegetación difuminada al fondo.",
           "encaja": 10
         }
+      ],
+      "t": [
+        234.95,
+        248.02
       ]
     },
     {
@@ -379,7 +447,11 @@
           "texto": "20 a 35 hercios",
           "subtitulo": "Las vibraciones que mejor captan sus receptores"
         }
-      }
+      },
+      "t": [
+        248.02,
+        260.67
+      ]
     },
     {
       "narracion": "Ese rango encaja con lo que haría una presa al acercarse al agua o moverse en ella. La piel del cocodrilo funciona casi como un radar de contacto que nunca duerme.",
@@ -395,7 +467,11 @@
         "texto": "Un radar de contacto",
         "subtitulo": "Sentir antes de atacar"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        260.67,
+        273.87
+      ]
     },
     {
       "narracion": "Con la emboscada y los sensores a punto, solo falta la mayor prueba: una manada entera cruzando un río. Vamos a África oriental, donde cada cruce es un duelo entre miles contra pocos.",
@@ -411,7 +487,11 @@
         "texto": "Un río, una manada, los cocodrilos",
         "subtitulo": "África oriental"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        273.87,
+        289.43
+      ]
     },
     {
       "narracion": "El río Mara está en África oriental. Es uno de los lugares donde los ñus tienen que cruzar el agua, y también uno de los lugares donde los esperan los cocodrilos del Nilo.",
@@ -434,7 +514,11 @@
           ],
           "rutas": []
         }
-      }
+      },
+      "t": [
+        289.43,
+        304.43
+      ]
     },
     {
       "narracion": "Los ñus tienen que llegar a la otra orilla. Dudan, se amontonan, retroceden. Saben que el agua es peligrosa, y la seguridad está en el número: cuantos más cruzan, menos riesgo para cada uno.",
@@ -450,7 +534,11 @@
         "texto": "Seguridad en el número",
         "subtitulo": "La manada duda antes de cruzar"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        304.43,
+        324.2
+      ]
     },
     {
       "narracion": "Los cocodrilos del Nilo se desplazan hacia los puntos de cruce y esperan a que llegue la manada. No tienen que perseguir a nadie: el alimento viene hacia ellos.",
@@ -466,7 +554,11 @@
         "texto": "El alimento viene hacia ellos",
         "subtitulo": "Los cocodrilos esperan en el cruce"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        324.2,
+        337.51
+      ]
     },
     {
       "narracion": "La secuencia es clara: los cocodrilos se sitúan en los puntos de cruce, la manada entra al agua, ellos se deslizan hacia los animales y van escogiendo una víctima.",
@@ -482,7 +574,11 @@
             "Cada uno escoge una víctima"
           ]
         }
-      }
+      },
+      "t": [
+        337.51,
+        350.15
+      ]
     },
     {
       "narracion": "Cuando la manada ya está en el agua, los cocodrilos se deslizan hacia ella y van atacando a los animales de uno en uno. El resto sigue nadando hacia la orilla.",
@@ -498,7 +594,11 @@
         "texto": "Uno a uno",
         "subtitulo": "Los cocodrilos eligen a sus víctimas"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        350.15,
+        360.94
+      ]
     },
     {
       "narracion": "A veces, un cocodrilo salta fuera del agua y atrapa a un ñu en plena travesía. Es una de las escenas más duras de la naturaleza africana, y se repite en cada cruce.",
@@ -514,7 +614,11 @@
         "texto": "Un salto desde el agua",
         "subtitulo": "El ataque en pleno cruce"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        360.94,
+        373.51
+      ]
     },
     {
       "narracion": "Fíjate en lo que no hace el cocodrilo: no corre, no persigue, no se agota. Pone la trampa en el sitio donde la presa tiene que pasar, y deja que sea ella quien llegue.",
@@ -525,7 +629,11 @@
           "texto": "No persigue. Espera.",
           "subtitulo": "La emboscada, su mejor arma"
         }
-      }
+      },
+      "t": [
+        373.51,
+        388.92
+      ]
     },
     {
       "narracion": "Pero hay un momento todavía más impactante: el instante en que por fin cierra las mandíbulas. Y para entenderlo hay que hablar de la mordida más fuerte jamás medida.",
@@ -554,6 +662,10 @@
           "descripcion": "Primer plano lateral de la cabeza de un cocodrilo reposando con las mandíbulas abiertas mostrando sus dientes afilados.",
           "encaja": 10
         }
+      ],
+      "t": [
+        388.92,
+        404.92
       ]
     },
     {
@@ -565,7 +677,11 @@
           "texto": "La mordida más fuerte medida",
           "subtitulo": "Cocodrilo marino de 5,2 metros: 16.460 newtons"
         }
-      }
+      },
+      "t": [
+        404.92,
+        419.45
+      ]
     },
     {
       "narracion": "Se trataba de un cocodrilo marino de unos cinco metros. Su mordida alcanzó los dieciséis mil cuatrocientos sesenta newtons, algo más de tres mil setecientas libras de fuerza.",
@@ -582,7 +698,11 @@
         "unidad": "libras de fuerza",
         "texto": "de mordida de un cocodrilo marino de 5,2 metros"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        419.45,
+        434.45
+      ]
     },
     {
       "narracion": "Una vez que cierra las mandíbulas, el cocodrilo sujeta a su presa con firmeza. Pero un animal grande no se traga entero, así que necesita una segunda herramienta: girar el cuerpo.",
@@ -611,6 +731,10 @@
           "descripcion": "Un cocodrilo espera en la orilla del río y ataca repentinamente a su presa en el agua generando un gran chapuzón.",
           "encaja": 10
         }
+      ],
+      "t": [
+        434.45,
+        451.08
       ]
     },
     {
@@ -627,7 +751,11 @@
             "Desgarra pedazos"
           ]
         }
-      }
+      },
+      "t": [
+        451.08,
+        468.18
+      ]
     },
     {
       "narracion": "Al girar, el cocodrilo arranca partes de su presa: el movimiento puede separar las extremidades y la carne del hueso. Por eso, cuando lo ves, la escena parece una batidora viva.",
@@ -643,7 +771,11 @@
         "texto": "El giro de la muerte",
         "subtitulo": "Girar para desgarrar"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        468.18,
+        483.57
+      ]
     },
     {
       "narracion": "Un estudio probó el giro en las veinticinco especies vivas de cocodrilianos. Veinticuatro lo hicieron. Solo una, el caimán enano de Cuvier, no giró en las pruebas.",
@@ -655,7 +787,11 @@
           "unidad": "de 25 especies",
           "texto": "de cocodrilianos hicieron el giro de la muerte en un estudio"
         }
-      }
+      },
+      "t": [
+        483.57,
+        495.42
+      ]
     },
     {
       "narracion": "Los investigadores creen que ese caimán simplemente no quiso cooperar en el experimento. Eso no significa que nunca gire, solo que no lo hizo en esas pruebas.",
@@ -671,7 +807,11 @@
         "texto": "El único que no giró",
         "subtitulo": "El caimán enano de Cuvier, en las pruebas"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        495.42,
+        507.19
+      ]
     },
     {
       "narracion": "Y hubo otra sorpresa: los gaviales, de hocico muy fino, que se creía que no giraban porque comen peces pequeños, también giraron. El giro no sirve solo para comer.",
@@ -700,6 +840,10 @@
           "descripcion": "Un gavial con su característico hocico largo y fino se encuentra sumergido en el agua clara de un río.",
           "encaja": 10
         }
+      ],
+      "t": [
+        507.19,
+        521.74
       ]
     },
     {
@@ -711,7 +855,11 @@
           "texto": "¿Un giro nacido para pelear?",
           "subtitulo": "Quizá empezó como movimiento de combate"
         }
-      }
+      },
+      "t": [
+        521.74,
+        538.23
+      ]
     },
     {
       "narracion": "De hecho, los cocodrilianos también giran en sus peleas, cuando se disputan el dominio o a una hembra. El mismo movimiento que desgarra una presa sirve para imponerse a un rival.",
@@ -727,7 +875,11 @@
         "texto": "También gira en las peleas",
         "subtitulo": "Dominio y competencia por las hembras"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        538.23,
+        553.05
+      ]
     },
     {
       "narracion": "Tenemos un cazador paciente, con sensores en la piel y una mordida récord. Pero queda lo más sorprendente: algunos cocodrilos no se limitan a esperar. Ponen cebos.",
@@ -738,7 +890,11 @@
           "texto": "¿Un cocodrilo con cebo?",
           "subtitulo": "Palos sobre el hocico"
         }
-      }
+      },
+      "t": [
+        553.05,
+        566.89
+      ]
     },
     {
       "narracion": "El investigador Vladimir Dinets vio por primera vez algo extraño en la India, en 2007: cocodrilos tumbados en aguas poco profundas, con palos y ramas colocados sobre el hocico.",
@@ -754,7 +910,11 @@
         "texto": "Palos sobre el hocico",
         "subtitulo": "Cocodrilos mugger en la India"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        566.89,
+        582.05
+      ]
     },
     {
       "narracion": "Eran cocodrilos mugger, y lo hacían justo en la época de cría de las aves acuáticas, cuando las aves buscan ramas para construir sus nidos. Las ramas, de pronto, estaban donde menos esperaban.",
@@ -770,7 +930,11 @@
         "texto": "La época de los nidos",
         "subtitulo": "Las aves buscan ramas"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        582.05,
+        598.01
+      ]
     },
     {
       "narracion": "La idea es esta: el cocodrilo se queda casi sumergido con ramas sobre el hocico, las aves se acercan a por material para el nido, y de pronto están demasiado cerca.",
@@ -785,7 +949,11 @@
             "Se acercan demasiado al cocodrilo"
           ]
         }
-      }
+      },
+      "t": [
+        598.01,
+        611.91
+      ]
     },
     {
       "narracion": "Los investigadores creen que los cocodrilos usan esas ramas como cebo. Una interpretación a partir de observaciones, no de un experimento, pero encaja con lo que ocurre en la naturaleza.",
@@ -814,6 +982,10 @@
           "descripcion": "Una oca del Nilo está de pie sobre una roca junto a un cocodrilo que descansa en el agua cerca de una pequeña cascada.",
           "encaja": 10
         }
+      ],
+      "t": [
+        611.91,
+        625.83
       ]
     },
     {
@@ -839,7 +1011,11 @@
           ],
           "destacado": 0
         }
-      }
+      },
+      "t": [
+        625.83,
+        641.61
+      ]
     },
     {
       "narracion": "En Luisiana, los aligátores americanos llevaron palos sobre el hocico sobre todo de marzo a mayo, justo cuando las aves construyen sus nidos. Fuera de esa época, casi no lo hacían.",
@@ -868,6 +1044,10 @@
           "descripcion": "Un aligátor americano reposa parcialmente sobre el agua y rocas, mostrando su cabeza y parte del cuerpo.",
           "encaja": 7
         }
+      ],
+      "t": [
+        641.61,
+        656.04
       ]
     },
     {
@@ -884,7 +1064,11 @@
             "Se interpreta como un cebo"
           ]
         }
-      }
+      },
+      "t": [
+        656.04,
+        669.43
+      ]
     },
     {
       "narracion": "Así que, volviendo a la pregunta del principio, ¿cómo caza un cocodrilo? Primero, espera. Quieto, camuflado y casi sumergido, deja que sea la presa quien se acerque a él.",
@@ -913,6 +1097,10 @@
           "descripcion": "Un cocodrilo inmóvil descansando en la orilla arenosa de un río.",
           "encaja": 7
         }
+      ],
+      "t": [
+        669.43,
+        685.91
       ]
     },
     {
@@ -942,6 +1130,10 @@
           "descripcion": "La cabeza de un cocodrilo se asoma parcialmente sumergida cerca de una estructura rocosa.",
           "encaja": 7
         }
+      ],
+      "t": [
+        685.91,
+        698.55
       ]
     },
     {
@@ -957,7 +1149,11 @@
             "Muerde y gira"
           ]
         }
-      }
+      },
+      "t": [
+        698.55,
+        710.75
+      ]
     },
     {
       "narracion": "Y a veces, para completar su repertorio, hasta pone un cebo de palos sobre el hocico. Un cazador que no necesita correr: le basta con la paciencia y con saber esperar.",
@@ -986,6 +1182,10 @@
           "descripcion": "Primer plano de la cabeza de un cocodrilo abriendo y cerrando las mandíbulas.",
           "encaja": 10
         }
+      ],
+      "t": [
+        710.75,
+        724.66
       ]
     },
     {
@@ -1002,7 +1202,11 @@
         "texto": "Suscríbete a Curiosa Fauna",
         "subtitulo": "Más historias de animales"
       },
-      "sin_material": true
+      "sin_material": true,
+      "t": [
+        724.66,
+        739.57
+      ]
     }
   ],
   "datos": [
@@ -1077,5 +1281,11 @@
       "verificado": true,
       "nota": "Smithsonian confirma muggers y la época de nidos; ScienceDaily añade aligátores, fechas y cuatro sitios. Interpretación a partir de observaciones, no de experimento: se dice «los investigadores creen»."
     }
-  ]
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=trTMR6YATt0",
+    "subido": "2026-12-30T14:26Z",
+    "duracion": 739.7,
+    "programado": "2027-01-01T09:00:00Z"
+  }
 }
