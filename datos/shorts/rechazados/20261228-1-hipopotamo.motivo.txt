@@ -1,0 +1,21 @@
+montaje: ast):
+  File "/home/runner/work/Fauna-Curiosa-/Fauna-Curiosa-/cf/programar_shorts.py", line 132, in programar_uno
+    mp4, con_voz = montar(f)
+                   ^^^^^^^^^
+  File "/home/runner/work/Fauna-Curiosa-/Fauna-Curiosa-/cf/montaje_short.py", line 170, in montar
+    props, composicion = montar_tarjeta(brief, bib, tmp)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Fauna-Curiosa-/Fauna-Curiosa-/cf/montaje_short.py", line 151, in montar_tarjeta
+    planos = preparar_planos(brief, bib, duracion, tmp, 1000, 760)  # ANCHO_MEDIA x ALTO_MEDIA de Tarjeta.tsx
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Fauna-Curiosa-/Fauna-Curiosa-/cf/montaje_short.py", line 103, in preparar_planos
+    descargar(m["url"], dst)
+  File "/home/runner/work/Fauna-Curiosa-/Fauna-Curiosa-/cf/util.py", line 62, in descargar
+    url = vecteezy_url(url.split(":", 1)[1])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Fauna-Curiosa-/Fauna-Curiosa-/cf/fuentes.py", line 194, in vecteezy_url
+    r = get_json(f"{VECTEEZY}/{cuenta}/resources/{recurso_id}/download",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Fauna-Curiosa-/Fauna-Curiosa-/cf/util.py", line 49, in get_json
+    raise RuntimeError(f"Fallo al consultar {url.split('?')[0]}: {ultimo}")
+RuntimeError: Fallo al consultar https://api.vecteezy.com/v2/249037/resources/1626367/download: HTTPError
