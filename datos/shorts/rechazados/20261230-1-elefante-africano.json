@@ -1,0 +1,16 @@
+{
+  "id": "20261230-1-elefante-africano",
+  "formato": "momento",
+  "animal": "elefante africano",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que el barro es la **crema solar** de los elefantes? Al cubrirse la piel les hace de **escudo** contra el sol y les ayuda a quitarse garrapatas e insectos, y por eso los baños de barro son tan importantes.",
+  "datos": [
+    {"afirmacion": "Los elefantes se echan arena o barro sobre el cuerpo, lo que los protege de las quemaduras solares y mantiene alejados a los insectos.", "fuentes": ["https://www.smithsonianmag.com/science-nature/ask-an-expert-do-animals-get-sunburned-28218217/", "https://www.nationalgeographic.com/photo-of-the-day/media-spotlight/elephants-mud-kenya-tsavo"], "verificado": true, "nota": "Smithsonian habla de arena/polvo lanzado sobre el lomo; National Geographic dice que el barro protege del sol y ayuda a quitar garrapatas e insectos. No se afirma enfriamiento."}
+  ],
+  "planos": [
+    {"clave": "pexels:11760754", "desde": 0.0, "hasta": 9.0, "nota": "Elefante africano cubierto de barro negro en la sabana; el clip muestra el barro que explica el dato"}
+  ],
+  "titulo": "El Barro, La Crema Solar De Los Elefantes ☀️🐘",
+  "descripcion": "Los elefantes se cubren de barro y arena para protegerse del sol y de los insectos. Según el Smithsonian y National Geographic, esa capa los protege de las quemaduras y les ayuda a quitarse garrapatas. En pocas palabras: el barro es su crema solar y su repelente. #elefante #elefanteafricano #barro #animales #curiosidades #fauna #sabanaafricana",
+  "etiquetas": ["elefante", "elefante africano", "barro", "animales", "curiosidades", "fauna"]
+}

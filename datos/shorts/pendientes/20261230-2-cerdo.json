@@ -1,0 +1,20 @@
+{
+  "id": "20261230-2-cerdo",
+  "formato": "mito",
+  "animal": "cerdo doméstico",
+  "gancho_pantalla": "Los cerdos son sucios",
+  "guion": "Los cerdos son animales sucios. Eso dice todo el mundo. Pero escucha: un cerdo casi no puede sudar, y el barro lo refresca durante más tiempo que el agua. Además, esa capa lo protege del sol y de las moscas. Eso sí: si no tiene una charca, puede acabar tumbándose en su propia orina. ¿Verdad o mentira? Los cerdos son sucios. Escríbelo en comentarios.",
+  "datos": [
+    {"afirmacion": "Los cerdos tienen muy pocas glándulas sudoríparas y se revuelcan en barro sobre todo para regular la temperatura; el barro enfría durante más tiempo que el agua porque se evapora más despacio.", "fuentes": ["https://phys.org/news/2011-05-wallowing-mud-temperature.html", "https://kb.rspca.org.au/knowledge-base/why-is-wallowing-important-for-pig-welfare"], "verificado": true},
+    {"afirmacion": "La capa de barro protege del sol, las moscas y los parásitos externos.", "fuentes": ["https://kb.rspca.org.au/knowledge-base/why-is-wallowing-important-for-pig-welfare", "https://www.smithsonianmag.com/science-nature/ask-an-expert-do-animals-get-sunburned-28218217/"], "verificado": true},
+    {"afirmacion": "Sin una charca de barro, los cerdos buscan otras superficies mojadas o se tumban en sus propios excrementos u orina.", "fuentes": ["https://kb.rspca.org.au/knowledge-base/why-is-wallowing-important-for-pig-welfare", "https://phys.org/news/2011-05-wallowing-mud-temperature.html"], "verificado": true, "nota": "La segunda fuente solo respalda que los cerdos sin revolcadero tienen problemas de bienestar; el detalle de excrementos viene de RSPCA. Se redacta con prudencia («puede acabar»)."}
+  ],
+  "planos": [
+    {"clave": "pexels:39477085", "desde": 0.0, "hasta": 3.0, "nota": "Cerda con lechones en paja; cerdos domésticos como protagonistas, sin señalar acciones"},
+    {"clave": "pexels:39477085", "desde": 3.0, "hasta": 6.0, "nota": "Misma primera escena, tramo siguiente"},
+    {"clave": "pexels:39477085", "desde": 6.0, "hasta": 8.0, "nota": "Segunda escena del mismo clip (el clip dura 8 s)"}
+  ],
+  "titulo": "¿Son Los Cerdos Realmente Animales Sucios? 🐖",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: no son sucios por gusto. Los cerdos casi no sudan y se revuelcan en barro para refrescarse y protegerse del sol y de los parásitos; sin charca, pueden acabar tumbándose en sus propios excrementos u orina. #cerdo #animales #curiosidades #granja",
+  "etiquetas": ["cerdo", "animales", "curiosidades", "mito", "granja"]
+}
