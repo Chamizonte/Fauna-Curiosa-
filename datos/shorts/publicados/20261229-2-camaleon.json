@@ -1,0 +1,71 @@
+{
+  "id": "20261229-2-camaleon",
+  "formato": "mito",
+  "animal": "camaleón",
+  "gancho_pantalla": "Cambian de color para esconderse",
+  "guion": "Un camaleón cambia de color para esconderse. Eso piensa casi todo el mundo. Y es cierto que muchos se mimetizan muy bien con las hojas. Pero un estudio con camaleones enanos de África comparó cuánto cambian de color con la variedad de fondos donde viven. Además, los machos se colorean con fuerza cuando se enfrentan entre ellos. ¿Cambian de color para esconderse? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "Un estudio de 2008 con 21 linajes de camaleones enanos sudafricanos (Bradypodion) no halló relación entre la capacidad de cambiar de color y la variedad de fondos del hábitat; los resultados apoyan que el cambio intenso evolucionó sobre todo para la señalización social.",
+      "fuentes": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2214816",
+        "https://www.aip.org/inside-science/for-aggressive-chameleons-color-changes-outshine-camouflage"
+      ],
+      "verificado": true,
+      "nota": "Estudio de camaleones enanos; no se generaliza a todos los camaleones. Los autores admiten que el color limitado pudo surgir para camuflaje o termorregulación."
+    },
+    {
+      "afirmacion": "Los camaleones se mimetizan con su entorno, aunque con un rango limitado de colores, y no dejan de usar el camuflaje.",
+      "fuentes": [
+        "https://www.aip.org/inside-science/for-aggressive-chameleons-color-changes-outshine-camouflage",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2214816"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Los machos exhiben colores muy contrastados en los enfrentamientos de dominancia.",
+      "fuentes": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2214816",
+        "https://www.aip.org/inside-science/for-aggressive-chameleons-color-changes-outshine-camouflage"
+      ],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pexels:3191352",
+      "desde": 0.0,
+      "hasta": 6.0,
+      "nota": "Primer plano del ojo y la cabeza del camaleón"
+    },
+    {
+      "clave": "pexels:3191352",
+      "desde": 8.0,
+      "hasta": 14.0,
+      "nota": "Otro tramo del mismo camaleón"
+    },
+    {
+      "clave": "pexels:3191352",
+      "desde": 16.0,
+      "hasta": 22.0,
+      "nota": "Tramo final"
+    }
+  ],
+  "titulo": "¿Cambian de color los camaleones para esconderse?",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: en gran parte, no. Un estudio de 2008 con camaleones enanos de África concluyó que el cambio de color llamativo evolvió sobre todo para comunicarse (por ejemplo, en peleas entre machos) y no para esconderse. Aun así, se mimetizan con su entorno dentro de un rango limitado de colores. #camaleón #reptiles #animales #curiosidades #mito",
+  "etiquetas": [
+    "camaleón",
+    "reptiles",
+    "animales",
+    "curiosidades",
+    "verdad o mentira"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=YTv0gIpoYqA",
+    "fecha": "2026-12-31T12:00Z",
+    "subido": "2026-12-30T09:54Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
+}
