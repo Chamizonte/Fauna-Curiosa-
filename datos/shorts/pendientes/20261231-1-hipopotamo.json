@@ -1,0 +1,28 @@
+{
+  "id": "20261231-1-hipopotamo",
+  "formato": "momento",
+  "animal": "hipopótamo",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que un hipopótamo puede abrir la boca hasta **150 grados**? Es la mayor apertura de mandíbula de cualquier mamífero y deja a la vista unos **colmillos** enormes.",
+  "datos": [
+    {
+      "afirmacion": "El hipopótamo común puede abrir las mandíbulas hasta unos 150 grados, la mayor apertura de boca de un mamífero.",
+      "fuentes": [
+        "https://www.guinnessworldrecords.com/world-records/511789-widest-gape-for-a-mammal",
+        "https://animaldiversity.org/accounts/Hippopotamus_amphibius/"
+      ],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {
+      "clave": "vecteezy:1626367",
+      "desde": 2.0,
+      "hasta": 10.0,
+      "nota": "el hipopótamo abre la boca de par en par, esp 7"
+    }
+  ],
+  "titulo": "El Hipopótamo Que Abre La Boca 150 Grados 🦛",
+  "descripcion": "El hipopótamo común puede abrir las mandíbulas hasta unos 150 grados, la mayor apertura de boca registrada en un mamífero. Así deja a la vista sus enormes colmillos. En pocas palabras: ningún mamífero abre tanto la boca. #hipopótamo #animales #fauna #curiosidades #mamíferos #áfrica #shorts",
+  "etiquetas": ["hipopótamo", "boca", "mamíferos", "animales", "curiosidades"]
+}

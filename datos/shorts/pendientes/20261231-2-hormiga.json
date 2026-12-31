@@ -1,0 +1,29 @@
+{
+  "id": "20261231-2-hormiga",
+  "formato": "momento",
+  "animal": "hormiga",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que una hormiga puede cargar entre **10 y 50 veces** su propio peso? Al ser tan pequeñas, sus músculos son muy gruesos para su tamaño, y **en equipo** arrastran presas enormes.",
+  "datos": [
+    {
+      "afirmacion": "Las hormigas pueden cargar aproximadamente entre 10 y 50 veces su peso; su pequeño tamaño hace que sus músculos sean relativamente gruesos.",
+      "fuentes": [
+        "https://askabiologist.asu.edu/content/ant-factoids",
+        "https://www.mcgill.ca/bioengineering-hyperbook/article/physics-superorganisms-2024/ants"
+      ],
+      "verificado": true,
+      "nota": "Cifra aproximada y variable según especie; se presenta como rango."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pexels:13137386",
+      "desde": 5.0,
+      "hasta": 13.0,
+      "nota": "hormigas arrastrando una araña mucho mayor en equipo, esp 7"
+    }
+  ],
+  "titulo": "Las Hormigas Que Arrastran Una Araña Gigante 🐜",
+  "descripcion": "Una hormiga puede cargar entre 10 y 50 veces su peso. Al ser tan pequeña, sus músculos son gruesos en relación con su cuerpo, y trabajando en equipo mueven presas mucho mayores. En pocas palabras: pequeñas, pero muy fuertes. #hormiga #animales #insectos #fauna #curiosidades #naturaleza #shorts",
+  "etiquetas": ["hormiga", "insectos", "fuerza", "animales", "curiosidades"]
+}

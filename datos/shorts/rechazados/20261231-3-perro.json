@@ -1,0 +1,48 @@
+{
+  "id": "20261231-3-perro",
+  "formato": "mito",
+  "animal": "perro",
+  "gancho_pantalla": "Los perros ven en blanco y negro",
+  "guion": "Los perros ven el mundo en blanco y negro. Eso dice la creencia popular. Sus ojos tienen conos, las células que captan el color, aunque solo de dos tipos: los humanos tenemos tres. Y el rojo y el verde les parecen tonos muy parecidos. ¿Ven entonces los perros en blanco y negro? ¿Verdad o mentira? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "Los perros tienen dos tipos de conos (los humanos, tres) y el rojo y el verde les resultan similares.",
+      "fuentes": [
+        "https://www.akc.org/expert-advice/health/are-dogs-color-blind/",
+        "https://zmescience.com/feature-post/natural-sciences/animals/pets/are-dogs-color-blind"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Respuesta: falso; los perros ven azules y amarillos y algunos grises, no solo blanco y negro.",
+      "fuentes": [
+        "https://www.akc.org/expert-advice/health/are-dogs-color-blind/",
+        "https://zmescience.com/feature-post/natural-sciences/animals/pets/are-dogs-color-blind"
+      ],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pixabay:222838",
+      "desde": 0.0,
+      "hasta": 7.0,
+      "nota": "dos cachorros jugando en la hierba, esp 6"
+    },
+    {
+      "clave": "pixabay:222838",
+      "desde": 10.0,
+      "hasta": 17.0,
+      "nota": "otro tramo del juego"
+    },
+    {
+      "clave": "pixabay:178030",
+      "desde": 0.0,
+      "hasta": 8.0,
+      "nota": "cachorros de distinto color sobre el césped"
+    }
+  ],
+  "titulo": "¿Ven Los Perros En Blanco Y Negro? 🐶",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: es un mito. Los perros tienen dos tipos de conos en lugar de tres, así que distinguen sobre todo azules y amarillos, y el rojo y el verde les parecen tonos grisáceos parecidos; pero no ven solo en blanco y negro. #perro #animales #curiosidades #fauna #shorts",
+  "etiquetas": ["perro", "visión", "mitos", "animales", "curiosidades"]
+}
