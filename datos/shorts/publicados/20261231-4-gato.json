@@ -36,5 +36,19 @@
   ],
   "titulo": "¿Cae Siempre De Pie Un Gato? 🐱",
   "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: es solo en parte cierto. Los gatos tienen un reflejo de enderezamiento que los hace girar en el aire, pero no siempre aterrizan sobre las patas y las caídas pueden causar lesiones como dientes rotos. #gato #animales #curiosidades #fauna #shorts",
-  "etiquetas": ["gato", "reflejo", "mitos", "animales", "curiosidades"]
+  "etiquetas": [
+    "gato",
+    "reflejo",
+    "mitos",
+    "animales",
+    "curiosidades"
+  ],
+  "publicacion": {
+    "url": "https://youtube.com/watch?v=4utOB1oP8y0",
+    "fecha": "2027-01-02T12:00Z",
+    "subido": "2027-01-01T10:15Z",
+    "programado": true,
+    "con_voz": true,
+    "privacidad": "public"
+  }
 }
