@@ -1,0 +1,48 @@
+{
+  "id": "20270101-3-buho",
+  "formato": "mito",
+  "animal": "búho real",
+  "gancho_pantalla": "Un búho gira la cabeza entera",
+  "guion": "Un búho gira la cabeza entera. Su cuello tiene catorce vértebras. Las arterias pasan por huecos de hueso diez veces más anchos que ellas, con bolsas de aire para amortiguar. Y hay quien dice que tanto giro cortaría la sangre al cerebro. ¿Verdad o mentira? ¿Gira un búho la cabeza entera? Escríbelo en comentarios.",
+  "datos": [
+    {
+      "afirmacion": "Los búhos tienen 14 vértebras cervicales y los orificios óseos por donde pasa la arteria vertebral son unas diez veces más anchos que la arteria, con bolsas de aire que la amortiguan.",
+      "fuentes": [
+        "https://www.eurekalert.org/news-releases/469762",
+        "https://www.smithsonianmag.com/science-nature/solving-the-mystery-of-owls-head-turning-abilities-9561557/"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "Los búhos pueden girar la cabeza hasta 270 grados en cada dirección (no los 360), sin dañar los vasos ni cortar el riego al cerebro, gracias a reservorios de sangre y conexiones entre arterias.",
+      "fuentes": [
+        "https://www.eurekalert.org/news-releases/469762",
+        "https://www.smithsonianmag.com/science-nature/solving-the-mystery-of-owls-head-turning-abilities-9561557/"
+      ],
+      "verificado": true
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pixabay:116657",
+      "desde": 0.0,
+      "hasta": 5.0,
+      "nota": "búho real girando la cabeza, primer plano, esp 6"
+    },
+    {
+      "clave": "pixabay:116657",
+      "desde": 5.0,
+      "hasta": 10.0,
+      "nota": "mismo clip, otro tramo: perfil con ojo naranja"
+    },
+    {
+      "clave": "pixabay:116657",
+      "desde": 10.0,
+      "hasta": 16.0,
+      "nota": "final del giro de cabeza"
+    }
+  ],
+  "titulo": "¿Puede un búho girar la cabeza entera?",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: casi. Los búhos pueden girar la cabeza unos 270 grados hacia cada lado, no los 360 completos. Lo logran porque sus arterias pasan por huecos óseos diez veces más anchos que ellas, con bolsas de aire que las amortiguan, y porque tienen conexiones entre vasos y reservorios de sangre que mantienen el riego al cerebro. #búho #animales #fauna #curiosidades #aves #verdadomentira #shorts",
+  "etiquetas": ["búho", "aves", "cuello", "animales", "curiosidades"]
+}

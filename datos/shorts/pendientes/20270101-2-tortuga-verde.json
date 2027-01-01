@@ -1,0 +1,38 @@
+{
+  "id": "20270101-2-tortuga-verde",
+  "formato": "momento",
+  "animal": "tortuga marina verde",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que la tortuga verde adulta es casi **vegetariana**? Se alimenta sobre todo de **algas** y pastos marinos, y se cree que esa dieta da a su grasa el tono verdoso que le da nombre.",
+  "datos": [
+    {
+      "afirmacion": "Las tortugas verdes adultas son herbívoras: comen sobre todo pastos marinos y algas.",
+      "fuentes": [
+        "https://www.fisheries.noaa.gov/species/green-turtle",
+        "https://oceanservice.noaa.gov/facts/green-turtle.html"
+      ],
+      "verificado": true,
+      "nota": "Se dice 'casi vegetariana' porque pueden comer esponjas, invertebrados o pescado descartado; los juveniles son omnívoros."
+    },
+    {
+      "afirmacion": "Su nombre viene del color verdoso de su grasa, que se cree resultado de su dieta.",
+      "fuentes": [
+        "https://oceanservice.noaa.gov/facts/green-turtle.html",
+        "https://www.fisheries.noaa.gov/species/green-turtle"
+      ],
+      "verificado": true,
+      "nota": "Se formula con 'se cree' (NOAA Ocean Service: 'is thought to')."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "pexels:34193401",
+      "desde": 0.0,
+      "hasta": 10.0,
+      "nota": "tortuga marina verde mordisqueando algas de las rocas, esp 6"
+    }
+  ],
+  "titulo": "La Tortuga Verde Que Come Algas Del Fondo 🐢",
+  "descripcion": "La tortuga verde adulta se alimenta sobre todo de pastos marinos y algas; se cree que esa dieta da a su grasa el tono verdoso que le da nombre. Los juveniles, en cambio, comen también animales. En pocas palabras: de mayor, casi vegetariana. #tortugaverde #tortuga #animales #fauna #océano #curiosidades #shorts",
+  "etiquetas": ["tortuga verde", "tortuga marina", "algas", "animales", "curiosidades"]
+}

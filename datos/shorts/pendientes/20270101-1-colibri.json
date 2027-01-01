@@ -1,0 +1,37 @@
+{
+  "id": "20270101-1-colibri",
+  "formato": "momento",
+  "animal": "colibrí",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que el colibrí se queda quieto en el aire gracias a un aleteo casi **simétrico**? Así genera sustentación tanto al subir como al bajar las alas, y su corazón puede superar los **mil latidos** por minuto.",
+  "datos": [
+    {
+      "afirmacion": "Los colibríes generan lift en la subida y en la bajada del ala (movimiento casi simétrico) y pueden mantenerse en vuelo estático.",
+      "fuentes": [
+        "https://www.nationalgeographic.com/magazine/2017/07/hummingbird-secrets-speed-worlds-smallest-bird/",
+        "https://www.sciencefocus.com/nature/how-the-hummingbird-evolved-the-animal-kingdoms-most-remarkable-flying-abilities"
+      ],
+      "verificado": true
+    },
+    {
+      "afirmacion": "El corazón del colibrí puede superar los mil latidos por minuto.",
+      "fuentes": [
+        "https://www.nationalgeographic.com/magazine/2017/07/hummingbird-secrets-speed-worlds-smallest-bird/",
+        "https://www.sciencefocus.com/nature/how-the-hummingbird-evolved-the-animal-kingdoms-most-remarkable-flying-abilities"
+      ],
+      "verificado": true,
+      "nota": "Se dice 'puede superar' por prudencia: las cifras varían según especie y situación."
+    }
+  ],
+  "planos": [
+    {
+      "clave": "vecteezy:48869417",
+      "desde": 0.0,
+      "hasta": 9.0,
+      "nota": "colibrí suspendido en el aire libando, esp 7"
+    }
+  ],
+  "titulo": "El Colibrí Que Se Queda Quieto En El Aire 🐦",
+  "descripcion": "El colibrí puede mantenerse en el aire porque su aleteo es casi simétrico y genera sustentación tanto al subir como al bajar las alas. Además, su corazón puede superar los mil latidos por minuto. En pocas palabras: vuela parado. #colibrí #animales #fauna #curiosidades #aves #vuelo #shorts",
+  "etiquetas": ["colibrí", "aves", "vuelo", "animales", "curiosidades"]
+}
