@@ -1,0 +1,17 @@
+{
+  "id": "20270102-2-abejaruco",
+  "formato": "momento",
+  "animal": "abejaruco europeo",
+  "gancho_pantalla": "¿Sabías que…?",
+  "texto_tarjeta": "¿Sabías que el abejaruco **se come las abejas** sin que le piquen? Antes de tragarlas, las golpea y las frota contra la rama para **vaciar el veneno** y arrancarles el aguijón.",
+  "datos": [
+    {"afirmacion": "El abejaruco europeo golpea el aguijón de la abeja contra la percha para arrancarlo antes de comérsela.", "fuentes": ["https://animaldiversity.org/site/accounts/information/Merops_apiaster.html", "https://www.birdwords.co.uk/?p=4482"], "verificado": true},
+    {"afirmacion": "Frota el abdomen del insecto contra la percha hasta unas diez veces, lo que expulsa el veneno.", "fuentes": ["https://www.birdwords.co.uk/?p=4482", "https://en.wikipedia.org/wiki/European_bee-eater"], "verificado": true, "nota": "Wikipedia solo como apoyo; fuentes B: ADW y birdwords. Redactado sin cifra."}
+  ],
+  "planos": [
+    {"clave": "pexels:13456098", "desde": 0.0, "hasta": 9.0, "nota": "Abejarucos con insectos en el pico (esp 7); comprobar tramo"}
+  ],
+  "titulo": "El Abejaruco Que Se Come Abejas Sin Que Le Piquen 🐝",
+  "descripcion": "El abejaruco europeo caza abejas y avispas, pero antes de comérselas las golpea y las frota contra una rama para quitarles el aguijón y expulsar el veneno. En pocas palabras: cocina el insecto antes de tragarlo. #abejaruco #aves #animales #fauna #curiosidades #naturaleza #shorts",
+  "etiquetas": ["abejaruco", "aves", "animales", "curiosidades", "fauna"]
+}

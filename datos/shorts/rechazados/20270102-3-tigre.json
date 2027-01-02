@@ -1,0 +1,21 @@
+{
+  "id": "20270102-3-tigre",
+  "formato": "mito",
+  "animal": "tigre",
+  "gancho_pantalla": "Bostezar es señal de sueño",
+  "guion": "Un tigre bosteza y todos pensamos lo mismo: tiene sueño. Pero los científicos han medido bostezos en más de cien especies de mamíferos y aves, y cuanto más grande es el cerebro, más largo es el bostezo. Varios estudios apuntan, además, a que bostezar ayuda a enfriar el cerebro cuando se calienta. ¿Bostezar es señal de sueño? Escríbelo en comentarios.",
+  "datos": [
+    {"afirmacion": "En más de cien especies de mamíferos y aves, la duración del bostezo aumenta con el tamaño y el número de neuronas del cerebro.", "fuentes": ["https://www.uu.nl/en/news/the-longer-the-yawn-the-bigger-the-brain", "https://www.pbs.org/wgbh/nova/article/big-yawns-are-a-sign-of-a-big-brain"], "verificado": true, "nota": "NOVA solo confirmado por título; el cuerpo no se pudo abrir. Estudio original: Gallup, Biology Letters."},
+    {"afirmacion": "Varios estudios apuntan a que el bostezo enfría el cerebro.", "fuentes": ["https://www.uu.nl/en/news/the-longer-the-yawn-the-bigger-the-brain", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800375"], "verificado": true, "nota": "Redactado con prudencia («apuntan»): hipótesis con críticos; el estudio PMC es de periquitos."},
+    {"afirmacion": "Respuesta (descripción): el bostezo no está demostrado como señal de sueño; la hipótesis mejor apoyada es la termorregulación cerebral, y también se asocia a activación y cambio de estado.", "fuentes": ["https://www.uu.nl/en/news/the-longer-the-yawn-the-bigger-the-brain", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800375"], "verificado": true}
+  ],
+  "planos": [
+    {"clave": "pixabay:109826", "desde": 0.0, "hasta": 5.5, "nota": "Primer plano del tigre bostezando con la boca abierta (esp 7)"},
+    {"clave": "pixabay:143892", "desde": 3.0, "hasta": 9.0, "nota": "Otro tigre bostezando en primer plano, lengua extendida (esp 6)"},
+    {"clave": "pixabay:109826", "desde": 5.5, "hasta": 10.0, "nota": "El tigre gira la cabeza hacia la cámara tras el bostezo"},
+    {"clave": "pixabay:143892", "desde": 16.0, "hasta": 22.0, "nota": "Mismo clip, tramo distinto, el tigre gira la cabeza"}
+  ],
+  "titulo": "¿Bosteza un tigre porque tiene sueño? 🐯",
+  "descripcion": "👇 Vota en comentarios antes de leer.\n\nRespuesta: no está demostrado que bostezar sea solo cosa de sueño. Un estudio con más de cien especies de mamíferos y aves halló que los bostezos duran más cuanto mayor es el cerebro, y varias investigaciones apuntan a que bostezar ayuda a enfriar el cerebro; también se relaciona con la activación y el cambio de estado. Es una hipótesis aún debatida. #tigre #bostezo #animales #curiosidades #fauna #shorts",
+  "etiquetas": ["tigre", "bostezo", "animales", "curiosidades", "fauna"]
+}
